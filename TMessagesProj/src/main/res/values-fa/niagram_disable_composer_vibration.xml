@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramDisableComposerVibration">غیرفعال کردن لرزش کادر پیام</string>
+    <string name="NiagramDisableComposerVibrationInfo">لرزش دکمه‌ها و خطاهای کادر نوشتن پیام را خاموش کن.</string>
+</resources>

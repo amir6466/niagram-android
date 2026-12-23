@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramPreferProfileGroups">اولویت با تب گروه‌های مشترک</string>
+    <string name="NiagramPreferProfileGroupsInfo">اگر پروفایلی گروه مشترک دارد و قرار است با تب هدیه‌ها باز شود، تب گروه‌های مشترک را باز کن.</string>
+</resources>

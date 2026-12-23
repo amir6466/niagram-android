@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramShowQuickRepliesShortcut">Show Quick Replies in Bot Commands</string>
+    <string name="NiagramShowQuickRepliesShortcutInfo">Show the slash shortcut in private chats when this account has Quick Replies.</string>
+</resources>

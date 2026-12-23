@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramGhostControls">Ghost Mode options</string>
+    <string name="NiagramGhostLocked">Locked</string>
+    <string name="NiagramGhostRead">Hide message read receipts</string>
+    <string name="NiagramGhostStoryRead">Hide story view receipts</string>
+    <string name="NiagramGhostOnline">Suppress online status</string>
+    <string name="NiagramGhostTyping">Suppress typing status</string>
+    <string name="NiagramGhostOffline">Go offline automatically</string>
+    <string name="NiagramGhostInteract">Read on interaction</string>
+    <string name="NiagramGhostInteractInfo">After a successful text, media, forward or reaction in an ordinary private chat, group or channel, send read receipts only for previously observed messages. Scheduled, topic, secret and timed interactions are excluded.</string>
+    <string name="NiagramGhostSchedule">Auto-schedule private messages</string>
+    <string name="NiagramGhostScheduleInfo">Uses Telegram’s scheduled queue for ordinary text, photos, videos, files and voice messages in existing private chats. Media dates refresh after upload. Interrupted media needs Retry after restarting the app. Secret, timed and special messages stay native.</string>
+    <string name="NiagramGhostSilent">Send silently</string>
+    <string name="SendWithSound">Send with sound</string>
+    <string name="NiagramGhostSilentNever">Never</string>
+    <string name="NiagramGhostSilentAlways">Always</string>
+    <string name="NiagramGhostSilentWhenActive">Only in Ghost Mode</string>
+    <string name="NiagramGhostStoryAlert">Warn before viewing stories</string>
+    <string name="NiagramGhostStoryViewTitle">Before viewing stories</string>
+    <string name="NiagramGhostStoryViewMessage">Ghost Mode hides the viewing request from this app when its story option is on. A reaction or reply may reveal that you viewed the story.</string>
+    <string name="NiagramGhostStoryLikeTitle">React to this story?</string>
+    <string name="NiagramGhostStoryLikeMessage">Reacting may reveal that you viewed this story.</string>
+    <string name="NiagramGhostReset">Reset Ghost Mode</string>
+    <string name="NiagramGhostResetInfo">Restore Ghost Mode options and locks to their defaults for this account? Receipts already recorded on Telegram stay recorded.</string>
+    <string name="NiagramLoginCodeGuard">Cancel new login codes automatically</string>
+    <string name="NiagramLoginCodeGuardOn">On</string>
+    <string name="NiagramLoginCodeGuardOff">Off</string>
+    <string name="NiagramLoginCodeGuardConfirm">Codes you request yourself will also be invalidated. Turn this off before signing in on a new device.</string>
+    <string name="NiagramLoginCodeWaiting">On - awaiting a new code</string>
+    <string name="NiagramLoginCodePending">Invalidation pending</string>
+    <string name="NiagramLoginCodeConfirmed">Last request confirmed</string>
+    <string name="NiagramLoginCodeRejected">Last request rejected</string>
+    <string name="NiagramLoginCodeNetworkError">Last request: connection error</string>
+    <string name="NiagramLoginCodeServerError">Last request: server error</string>
+    <string name="NiagramLoginCodeRateLimited">Last request: wait required</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_xf_inapp_notification_title">Niagram background connection</string>
+    <string name="niagram_xf_inapp_notification_text">Background connection is enabled. Tap to open Niagram.</string>
+</resources>

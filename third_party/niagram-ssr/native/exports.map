@@ -1,0 +1,8 @@
+{
+  global:
+    Java_org_telegram_messenger_niagram_ssr_NiagramSsrNative_startNative;
+    Java_org_telegram_messenger_niagram_ssr_NiagramSsrNative_statusNative;
+    Java_org_telegram_messenger_niagram_ssr_NiagramSsrNative_awaitReadyNative;
+    Java_org_telegram_messenger_niagram_ssr_NiagramSsrNative_stopAwaitNative;
+  local: *;
+};

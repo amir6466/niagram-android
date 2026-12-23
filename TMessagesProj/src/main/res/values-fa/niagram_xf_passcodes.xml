@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramXfAccountCodeTitle">رمز حساب</string>
+    <string name="NiagramXfPanicCodeTitle">رمز خروج اضطراری</string>
+    <string name="NiagramXfAccountCodeInfo">این رمز جداگانه، ورود به حساب انتخاب‌شده را پس از قفل یا راه‌اندازی دوبارهٔ برنامه محافظت می‌کند و جایگزین رمز اصلی برنامه نیست. برای تغییر یا حذف آن، رمز اصلی را وارد کنید. تغییر یا حذف رمز اصلی، این رمز را بی‌اعتبار می‌کند.</string>
+    <string name="NiagramXfPanicCodeInfo">حساب‌هایی را انتخاب کنید که با وارد کردن این رمز جداگانه در صفحهٔ قفل برنامه، از آن‌ها خارج می‌شوید. خروج عادی و پاک‌سازی محلی آن، از جمله داده‌های محلی کیف پول، اجرا می‌شود. این رمز برنامه را باز نمی‌کند. لغو نشست در سرور به اتصال شبکه وابسته است. تغییر رمز اصلی، این رمز را بی‌اعتبار می‌کند.</string>
+    <string name="NiagramXfHideLockedAccount">پنهان کردن حساب تا باز شدن قفل ورود آن</string>
+    <string name="NiagramXfNewCode">رمز جداگانهٔ جدید</string>
+    <string name="NiagramXfRepeatCode">تکرار رمز</string>
+    <string name="NiagramXfEnterAccountCode">رمز ورود به حساب</string>
+    <string name="NiagramXfManageAccountCode">مدیریت با رمز اصلی</string>
+    <string name="NiagramXfPanicEnableConfirm">خروج اضطراری برای این حساب‌ها فعال شود؟ با وارد کردن رمز اضطراری در صفحهٔ قفل برنامه، از آن‌ها خارج می‌شوید و پاک‌سازی عادی محلی، از جمله داده‌های محلی کیف پول، اجرا می‌شود. حساب‌های تلگرام شما حذف نمی‌شوند. هنگام ذخیرهٔ این تنظیم، خروجی انجام نمی‌شود.</string>
+    <string name="NiagramXfPanicDisableConfirm">تنظیم خروج اضطراری برای این حساب‌ها حذف شود؟ فقط رمز اضطراری محلی حذف می‌شود.</string>
+    <string name="NiagramXfCodeCollision">رمز دیگری انتخاب کنید. این رمز برای نوع دیگری از باز کردن قفل استفاده شده است.</string>
+    <string name="NiagramXfCodeError">رمز پذیرفته یا ذخیره نشد. تکرار رمز را بررسی و دوباره تلاش کنید. اگر رمز اصلی پین است، ۴ رقم وارد کنید؛ اگر گذرواژه است، ۴ تا ۱۲۸ نویسه وارد کنید.</string>
+    <string name="NiagramXfCodeRetry">پیش از تلاش دوباره برای رمز حساب، کمی صبر کنید.</string>
+    <string name="NiagramXfSendWithPangu">ارسال با فاصله‌گذاری پانگو</string>
+    <string name="NiagramXfSendWithoutPangu">ارسال بدون فاصله‌گذاری پانگو</string>
+</resources>

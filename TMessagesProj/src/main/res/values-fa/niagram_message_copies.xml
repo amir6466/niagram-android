@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramKeepDeleted">نگه‌داشتن پیام‌های حذف‌شده</string>
+    <string name="NiagramKeepDeletedInfo">پیام‌های عادی و عکس، ویدئو و صدای دریافت‌شده را در همان گفتگو با نشان سطل زباله نگه می‌دارد.</string>
+    <string name="NiagramDeletedArchive">پیام‌های حذف‌شده</string>
+    <string name="NiagramDeletedMarker">حذف‌شده</string>
+    <string name="NiagramDeletedEmpty">هنوز پیام حذف‌شده‌ای برای این حساب ذخیره نشده است.</string>
+    <string name="NiagramDeletedMore">نمایش پیام‌های قدیمی‌تر</string>
+    <string name="NiagramDeletedClear">پاک‌کردن آرشیو</string>
+    <string name="NiagramDeletedClearConfirm">تمام پیام‌ها و رسانه‌های محلیِ نگهداری‌شده در آرشیو حذف‌شده‌های این حساب پاک شوند؟</string>
+    <string name="NiagramDeletedAttachment">فایل کامل این رسانه پیش از حذف دریافت نشده یا اکنون روی این دستگاه در دسترس نیست.</string>
+    <string name="NiagramProtectedSaveCopy">ذخیرهٔ کپی در پیام‌های ذخیره‌شده</string>
+    <string name="NiagramProtectedSendCopy">ارسال یک کپی</string>
+    <string name="NiagramCopyDownloadFirst">پیش از کپی‌کردن، این پیوست را در گفتگو دانلود کن.</string>
+    <string name="NiagramCopyDestinationUnavailable">این مقصد امکان دریافت این کپی را ندارد.</string>
+    <string name="NiagramCopyPreparing">در حال آماده‌کردن کپی…</string>
+    <string name="NiagramCopyQueued">کپی به صف ارسال اضافه شد</string>
+</resources>

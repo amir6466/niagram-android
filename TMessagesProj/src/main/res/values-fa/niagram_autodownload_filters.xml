@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramSkipWindowsExecutableAutodownload">ردکردن فایل‌های اجرایی ویندوز در دانلود خودکار</string>
+    <string name="NiagramSkipWindowsExecutableAutodownloadHelp">دانلود دستی فایل‌های اجرایی و نصبی ویندوز در دسترس می‌ماند.</string>
+    <string name="NiagramSkipArchiveAutodownload">ردکردن فایل‌های فشرده در دانلود خودکار</string>
+    <string name="NiagramSkipArchiveAutodownloadHelp">دانلود دستی فایل‌های فشرده مانند ZIP، RAR و 7z در دسترس می‌ماند.</string>
+</resources>

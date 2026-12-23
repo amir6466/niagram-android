@@ -1,0 +1,8 @@
+<resources><string name="BiftorQuotation">نقل و قول</string>
+    <string name="BiftorReply">پاسخ</string>
+    <string name="BiftorSelectMessText">انتخاب متن پیام</string>
+    <string name="BiftorMentionMsg">منشن کردن این پیام</string>
+    <string name="BiftorMentionMsgGoto">برو به:</string>
+    <string name="BiftorApplyFontFile">اعمال فایل فونت</string>
+    <string name="BiftorApplyBackUpFile">بازگردانی فایل بک آپ</string>
+    </resources>

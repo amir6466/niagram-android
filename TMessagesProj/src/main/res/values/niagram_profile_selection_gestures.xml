@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramSelectedCacheTitle">Clear selected media cache</string>
+    <string name="NiagramSelectedCacheConfirm">Remove Niagram’s cached copies of the selected media? The media can be downloaded again.</string>
+    <string name="NiagramSelectedCacheNothing">No downloaded copies were found in Niagram’s own storage.</string>
+    <string name="NiagramSelectedCacheDone">Removed %1$d cached files.</string>
+</resources>

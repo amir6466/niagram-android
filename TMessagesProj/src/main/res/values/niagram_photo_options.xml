@@ -1,0 +1,4 @@
+<resources><string name="BiftorFullWidthMsgs">Full width photos</string>
+    <string name="BiftorFullWidthThreshold">Full width threshold</string>
+    <string name="BiftorSendingPhotoQuality">Sending photo quality</string>
+    </resources>

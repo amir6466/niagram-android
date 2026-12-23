@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramChatExport_title">Export chat history</string>
+    <string name="NiagramChatExport_format">Format</string>
+    <string name="NiagramChatExport_from">From date</string>
+    <string name="NiagramChatExport_to">To date</string>
+    <string name="NiagramChatExport_beginning">Beginning</string>
+    <string name="NiagramChatExport_latest">Latest message</string>
+    <string name="NiagramChatExport_media">Include media</string>
+    <string name="NiagramChatExport_photos">Photos</string>
+    <string name="NiagramChatExport_videos">Videos and animations</string>
+    <string name="NiagramChatExport_audio">Music and voice messages</string>
+    <string name="NiagramChatExport_files">Files and stickers</string>
+    <string name="NiagramChatExport_limit">Maximum size per media file</string>
+    <string name="NiagramChatExport_download">Download missing selected media</string>
+    <string name="NiagramChatExport_migrated">Include earlier group history</string>
+    <string name="NiagramChatExport_notice">Export available ordinary messages to a ZIP file. Secret, disappearing, view-once and protected content is excluded. Keep this chat open until the save picker appears.</string>
+    <string name="NiagramChatExport_start">Prepare export</string>
+    <string name="NiagramChatExport_dates">Choose a valid date range.</string>
+    <string name="NiagramChatExport_saved">Chat export saved: %1$d messages, %2$d media files. %3$d media files unavailable or excluded.</string>
+    <string name="NiagramChatExport_failed">Export stopped. No complete archive was saved.</string>
+    <string name="NiagramChatExport_partial">Export stopped. A partial file may remain at the save location. Remove it before trying again.</string>
+    <string name="NiagramChatExport_flood">Telegram requested a wait. Export stopped. Try again later.</string>
+</resources>

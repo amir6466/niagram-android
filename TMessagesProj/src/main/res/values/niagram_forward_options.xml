@@ -1,0 +1,5 @@
+<resources><string name="BiftorForwardAsAlbum">Send as album</string>
+    <string name="BiftorForwardIndividually">Send individually</string>
+    <string name="BiftorShowForwardConfirm">Show recipients before sending</string>
+    <string name="BiftorShowForwardConfirmsSub">Show the list of recipients on a special panel before sending.</string>
+    </resources>

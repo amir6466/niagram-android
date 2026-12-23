@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramRemoveMessageTail">Remove message tails</string>
+    <string name="NiagramRemoveMessageTailInfo">Round off the small tail on message bubbles in chats.</string>
+</resources>

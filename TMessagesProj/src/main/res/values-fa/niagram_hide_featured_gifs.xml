@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramHideFeaturedGifs">پنهان‌کردن گیف‌های پرطرفدار</string>
+    <string name="NiagramHideFeaturedGifsInfo">گیف‌های پرطرفدار را در صفحه‌کلید پنهان کن. گیف‌های اخیر و جستجو همچنان در دسترس‌اند.</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="BiftorRemoveExtraIconWarning">Are you sure you want to delete **%1$s** icon?</string>
+    <string name="BiftorTabIcon">Tab Icon</string>
+    <string name="BiftorTabIconSize">Tab icon size</string>
+    <string name="BiftorTabIconTextIcon">Text icon</string>
+    <string name="BiftorTabIconTextIconEnter">Enter your text</string>
+    </resources>

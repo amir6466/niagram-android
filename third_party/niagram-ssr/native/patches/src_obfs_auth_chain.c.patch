@@ -1,0 +1,11 @@
+--- a/src/obfs/auth_chain.c
++++ b/src/obfs/auth_chain.c
+@@ -1509,7 +1509,7 @@
+                 delim2 = strchr(delim1, '\0');
+             }
+             l = delim2 - delim1;
+-            if (l > 2) {
++            if (l > 0) {
+                 long long n = strtoll(delim1, &delim2, 0);
+                 if (n != 0 && n != LLONG_MAX && n != LLONG_MIN && n > 0) {
+                     key_change_interval = (uint64_t)n;

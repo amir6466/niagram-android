@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramSelectedCacheTitle">پاک‌کردن کش رسانه‌های انتخاب‌شده</string>
+    <string name="NiagramSelectedCacheConfirm">نسخه‌های کش‌شدهٔ رسانه‌های انتخاب‌شده از فضای خود نیاگرام پاک شود؟ رسانه‌ها دوباره قابل دانلود هستند.</string>
+    <string name="NiagramSelectedCacheNothing">نسخهٔ دانلودشده‌ای در فضای خود نیاگرام پیدا نشد.</string>
+    <string name="NiagramSelectedCacheDone">%1$d فایل کش پاک شد.</string>
+</resources>

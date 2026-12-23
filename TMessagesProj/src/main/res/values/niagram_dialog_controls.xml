@@ -1,0 +1,8 @@
+<resources><string name="BiftorButtonsCat">Buttons</string>
+    <string name="BiftorHideChannelMuteButton">Hide bottom panel in channels</string>
+    <string name="BiftorContextMenuCat">Context menu</string>
+    <string name="BiftorHideChatPreViewClearButton">Hide Clear History button</string>
+    <string name="BiftorHideChatPreViewClearButtonSub">Hide clear history button for Saved Messages, own groups and channels.</string>
+    <string name="BiftorHideChatPreViewDeleteButton">Hide Delete Chat button</string>
+    <string name="BiftorHideChatPreViewDeleteButtonSub">Hide delete button for Saved Messages, own groups and channels.</string>
+    </resources>

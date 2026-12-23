@@ -1,0 +1,27 @@
+<resources><string name="BiftorAbout">درباره</string>
+    <string name="BiftorAppearance">ظاهر</string>
+    <string name="BiftorChatListCat">منوی چت</string>
+    <string name="BiftorHideSponsorProxy">مخفی کردن اسپانسر</string>
+    <string name="BiftorHideSponsorProxySub">مخفی کردن کانال اسپانسر پروکسی در صفحه چت</string>
+    <string name="BiftorChatting">چت</string>
+    <string name="BiftorDisableVoiceProximitySensor">غیر فعال کردن سنسور تشخیص نزدیکی</string>
+    <string name="BiftorDisableVoiceProximitySensorSub">غیر فعال کردن سنسور تشخیص نزدیکی در زمان پخش پخش صدا</string>
+    <string name="BiftorDrawerShowNameType">نحوه اسم در منوی کشویی</string>
+    <string name="BiftorDrawerShowPhoneType">نحوه شماره در منوی کشویی</string>
+    <string name="BiftorHide">مخفی کردن</string>
+    <string name="BiftorHideOffAccounts">مخفی کردن اکانت های خاموش</string>
+    <string name="BiftorHideOffAccountsSub">با این امکان شما میتوانید همه ی اکانت های خاموش شده را در برنامه مخفی کنید(برای دسترسی سریع تر به فعال/غیرفعال کردن این گزینه در منوی کشویی برنامه روی اضافه کردن اکانت جدید لمس طولانی کنید)</string>
+    <string name="BiftorKeepScreenOn">روشن نگه داشتن صفحه</string>
+    <string name="BiftorKeepScreenOnSub">جلوگیری از خاموش شده صفحه نمایش وقتی که برنامه باز است.</string>
+    <string name="BiftorMain">اصلی</string>
+    <string name="BiftorName">اسم</string>
+    <string name="BiftorOthersCat">دیگر تنظیمات</string>
+    <string name="BiftorPhone">شماره</string>
+    <string name="BiftorShowTabsAtBottom">نمایش در پایین</string>
+    <string name="BiftorShowTabsAtTop">نمایش در بالا</string>
+    <string name="BiftorSidebarCat">منوی کشویی</string>
+    <string name="BiftorTabsStyle">حالت تب ها</string>
+    <string name="BiftorUserId">ای دی کاربر</string>
+    <string name="BiftorUserName">یوزرنیم(اگر باشد)</string>
+    <string name="BiftorUserPhotoAsProfileCellBG">استفاده از عکس پروفایل در منوی کشویی</string>
+    </resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="BiftorRemoveExtraIconWarning">آیا از پاک کردن **%1$s** ایکون اضافه شده اطمینان دارید؟</string>
+    <string name="BiftorTabIcon">ایکون تب</string>
+    <string name="BiftorTabIconSize">سایز ایکون تب ها</string>
+    <string name="BiftorTabIconTextIcon">ایکون نوشته</string>
+    <string name="BiftorTabIconTextIconEnter">متن خود را وارد کنید</string>
+    </resources>

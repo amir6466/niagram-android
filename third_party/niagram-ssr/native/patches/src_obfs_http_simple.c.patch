@@ -1,0 +1,32 @@
+--- a/src/obfs/http_simple.c
++++ b/src/obfs/http_simple.c
+@@ -187,7 +187,7 @@
+     char * phost[128];
+     int host_num = 0;
+     int pos;
+-    char hostport[128];
++    char hostport[1024];
+     size_t head_size;
+     size_t outlength;
+     char * out_buffer;
+@@ -248,9 +248,9 @@
+     }
+     host_num = (int)(xorshift128plus() % (uint64_t)host_num);
+     if (obfs->server_info.port == 80) {
+-        sprintf(hostport, "%s", phost[host_num]);
++        snprintf(hostport, sizeof(hostport), "%s", phost[host_num]);
+     } else {
+-        sprintf(hostport, "%s:%d", phost[host_num], obfs->server_info.port);
++        snprintf(hostport, sizeof(hostport), "%s:%d", phost[host_num], obfs->server_info.port);
+     }
+     fake_path = fake_request_data(buffer_get_data(local->encode_buffer));
+ 
+@@ -448,7 +448,7 @@
+     char * phost[128];
+     int host_num = 0;
+     int pos;
+-    char hostport[128];
++    char hostport[1024];
+     size_t head_size;
+     size_t outlength;
+     char * out_buffer;

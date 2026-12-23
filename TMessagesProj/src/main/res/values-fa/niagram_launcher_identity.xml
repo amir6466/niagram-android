@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramLauncherWeather">آب‌وهوا</string>
+    <string name="NiagramLauncherClock">ساعت</string>
+    <string name="NiagramLauncherCalculator">ماشین‌حساب</string>
+    <string name="NiagramLauncherCustomShortcut">میان‌بر صفحهٔ اصلی با نام دلخواه</string>
+    <string name="NiagramLauncherIdentityHelp">آب‌وهوا، ساعت و ماشین‌حساب آیکون و نام آمادهٔ لانچر را عوض می‌کنند و همچنان نیاگرام را باز می‌کنند. نام برنامه در تنظیمات اندروید نیاگرام می‌ماند. نام دلخواه با تأیید لانچر، یک میان‌بر جدا روی صفحهٔ اصلی می‌سازد.</string>
+    <string name="NiagramLauncherShortcutHelp">نامی تا ۴۰ نویسه بنویس. میان‌بر با آیکون انتخاب‌شده نیاگرام را باز می‌کند و حساب یا گفتگویی را انتخاب نمی‌کند. لانچر ممکن است نام را کوتاه کند یا نشان برنامه اضافه کند. این کار نام برنامه در تنظیمات اندروید یا فهرست برنامه‌ها را عوض نمی‌کند.</string>
+    <string name="NiagramLauncherShortcutName">نام میان‌بر</string>
+    <string name="NiagramLauncherShortcutRequest">درخواست افزودن از لانچر</string>
+    <string name="NiagramLauncherShortcutRequested">درخواست به لانچر فرستاده شد؛ برای افزودن میان‌بر آنجا تأیید کن.</string>
+    <string name="NiagramLauncherShortcutUnavailable">این لانچر افزودن میان‌بر از اینجا را پشتیبانی نمی‌کند. اندروید ۸ یا بالاتر و لانچر سازگار لازم است.</string>
+    <string name="NiagramLauncherShortcutInvalid">از ۱ تا ۴۰ نویسهٔ قابل نمایش در یک خط استفاده کن. نام فارسی و راست‌به‌چپ پشتیبانی می‌شود.</string>
+    <string name="NiagramLauncherShortcutFailed">لانچر درخواست را نپذیرفت؛ افزودن میان‌بر تأیید نشده است.</string>
+</resources>

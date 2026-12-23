@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_hide_language_suggestion">Hide automatic language suggestions</string>
+    <string name="niagram_hide_optional_update_prompts">Hide optional client update prompts</string>
+    <string name="niagram_hide_optional_update_prompts_info">Required updates and manual checks remain available.</string>
+    <string name="niagram_open_release_page">Check Niagram releases</string>
+    <string name="niagram_open_release_page_info">Open the release page in your browser. The private repository requires GitHub access.</string>
+</resources>

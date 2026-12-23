@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramKeepRoundCameraZoom">Static Zoom in Round Videos</string>
+    <string name="NiagramKeepRoundCameraZoomInfo">Keep the zoom when you release your fingers while recording a round video message.</string>
+</resources>

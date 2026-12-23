@@ -1,0 +1,7 @@
+<resources><string name="BiftorSetMarkOnMsg">علامت زدن بر روی این پیام</string>
+    <string name="BiftorRemoveMarkedMsg">ریست کردن پیام علامت زده</string>
+    <string name="BiftorShowInChat">نمایش در چت</string>
+    <string name="BiftorUpdateMarkMessages">بروزرسانی پیام های علامت زده</string>
+    <string name="BiftorRemoveAllMarkedMsg">ریست کردن تمام پیام های علامت زده</string>
+    <string name="BiftorRemoveAllMarkedMsgConfirm">آیا از پاک کردن تمام پیام های علامت زده شده اطمینان دارید؟</string>
+    </resources>

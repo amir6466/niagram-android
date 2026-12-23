@@ -1,0 +1,13 @@
+{
+  "publisher_connector": "org.unifiedpush.android:connector:3.3.2",
+  "publisher_stdlib": "2.3.0",
+  "publisher_tink": "1.20.0",
+  "retained_existing_stdlib": "2.2.21",
+  "retained_existing_tink": "tink-android1.5.0",
+  "change": "Only connector transitive edges excluded; no global dependency upgrades. Not exact publisher runtime closure.",
+  "checks": "PASS 17 actual SDK crypto assertions on baseline tink-android1.5.0; independent RFC8291 full message, RFC5869 vector, roundtrips and tamper/auth failures; no Android runtime or network",
+  "sdk_D8_min_api23": 0,
+  "full_app_AAR_resources_R8": "NOT_BUILT",
+  "Android_runtime": "NOT_TESTED",
+  "known_vector_source": "https://www.rfc-editor.org/rfc/rfc8291.html#section-5"
+}

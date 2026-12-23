@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramKeepRoundCameraZoom">زوم ثابت پیام ویدیویی گرد</string>
+    <string name="NiagramKeepRoundCameraZoomInfo">هنگام ضبط پیام ویدیویی گرد، با برداشتن انگشت‌ها بزرگ‌نمایی در همان مقدار می‌ماند.</string>
+</resources>

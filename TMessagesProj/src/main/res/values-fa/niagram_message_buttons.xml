@@ -1,0 +1,10 @@
+<resources><string name="BiftorShowDirectSaveToCloud">نمایش دکمه ذخیره پیام</string>
+    <string name="BiftorShowDirectEdit">نمایش دکمه ویرایش پیام</string>
+    <string name="BiftorShowDirectShare">نمایش دکمه انتشار سریع</string>
+    <string name="SaveToCloud">ذخیره پیام</string>
+    <string name="SaveToCloudAlert">چگونه پیام را می خواهید ذخیره کنید؟ با نقل و قول یا بدونه نقل و قول؟</string>
+    <string name="BiftorSaveToCloudDefaultAction">حالت پیش فرض ذخیره سازی</string>
+    <string name="BiftorSaveToCloudAskAlways">همیشه بپرس</string>
+    <string name="BiftorSaveWithQuot">با نقل و قول</string>
+    <string name="BiftorSaveWithOutQuot">بدونه نقل و قول</string>
+    </resources>

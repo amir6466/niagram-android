@@ -1,0 +1,19 @@
+<resources><string name="BGramChangeLog">تغییرات برنامه</string>
+    <string name="BGramOfficialChannel">کانال رسمی برنامه</string>
+    <string name="BGramOfficialChannelSub">بازکردن کانال رسمی برنامه</string>
+    <string name="BGramOfficialGroups">گروهای رسمی برنامه</string>
+    <string name="BGramOfficialGroupsAR">عربی</string>
+    <string name="BGramOfficialGroupsEN">انگلیسی</string>
+    <string name="BGramOfficialGroupsES">اسپانیایی</string>
+    <string name="BGramOfficialGroupsFA">فارسی</string>
+    <string name="BGramOfficialGroupsIT">ایتالیایی</string>
+    <string name="BGramOfficialGroupsRU">روسی</string>
+    <string name="BGramOfficialGroupsSub">برای گزارش کردن مشکلات و ایده های جدید به این گروه مراجعه کنید.</string>
+    <string name="BGramOfficialGroupsUZ">اُزبکی</string>
+    <string name="BGramRateApp">امتیاز دادن به برنامه</string>
+    <string name="BGramRateAppSub">اگر این برنامه را دوست دارید به برنامه در گوگل پلی امتیاز دهید.</string>
+    <string name="BiftorAppCredits">تشکر ها</string>
+    <string name="BiftorAppCreditsSub">لیست تشکر از کسانی که در ساخت این برنامه کمک کرده اند</string>
+    <string name="BiftorAppHintsSub">راهنمایی ها و ویدیوهای برای استفاه از اپشن های برنامه</string>
+    <string name="BiftorSupport">ساپورت</string>
+    <string name="niagram_support_version">نیاگرام</string><string name="niagram_support_unavailable">این بخش پشتیبانی بارگیری نشد. لطفاً بعداً دوباره تلاش کنید.</string><string name="niagram_support_original_store">این گزینه صفحهٔ بی‌گرام اصلی را در گوگل پلی باز می‌کند. نیاگرام فعلاً صفحه‌ای در گوگل پلی ندارد.</string></resources>

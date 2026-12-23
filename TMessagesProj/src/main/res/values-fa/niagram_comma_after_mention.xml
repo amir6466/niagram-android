@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramAddCommaAfterMention">ویرگول بعد از منشن</string>
+    <string name="NiagramAddCommaAfterMentionInfo">بعد از انتخاب شخص یا کانال از فهرست منشن، یک ویرگول و فاصله بگذار.</string>
+</resources>

@@ -1,0 +1,5 @@
+<resources><string name="BiftorMergeMsgsIntoOne">یکی کردن پیام های من</string>
+    <string name="BiftorMergeMsgsIntoOneSub">یکی کردن پیام های کوتاه و یک خطی یا چند کلمه ای برای جلوگیری از شلوغ شدن صفحه چت</string>
+    <string name="BiftorMergeMsgsTime">محدویت زمانی یکی کردن پیام ها</string>
+    <string name="BiftorMergeMsgsChars">محدودیت کاراکتری یکی کردن پیام ها</string>
+    </resources>

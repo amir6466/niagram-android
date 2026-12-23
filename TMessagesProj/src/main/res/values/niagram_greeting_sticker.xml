@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramDisableGreetingSticker">Disable Greeting Sticker</string>
+    <string name="NiagramDisableGreetingStickerInfo">Hide the greeting sticker suggestion in empty chats.</string>
+</resources>

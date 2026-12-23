@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramCopyPublicSource">کپی با پیوند منبع عمومی</string>
+    <string name="NiagramCopyPublicSourceHelp">هنگام کپی متن از گروه یا کانال عمومی، پیوند پیام را زیر متن اضافه می‌کند.</string>
+    <string name="NiagramQuietAttachedStickerErrors">بی‌صدا کردن خطاهای موقت استیکر پیوست</string>
+    <string name="NiagramQuietAttachedStickerErrorsHelp">اعلان خطای موقت سرور هنگام پیدا کردن بستهٔ استیکرهای پیوست‌شده به رسانه را پنهان می‌کند.</string>
+</resources>

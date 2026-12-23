@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramShowSenderUnderHint">Show Sender Under Message Hint</string>
+    <string name="NiagramShowSenderUnderHintInfo">Show the active sending identity below the composer hint.</string>
+</resources>

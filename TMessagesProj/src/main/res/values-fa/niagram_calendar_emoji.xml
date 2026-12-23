@@ -1,0 +1,5 @@
+<resources><string name="BiftorEmojiSize">تنظیم اموجی</string>
+    <string name="BiftorEmojiPreview">تنظیم سایز %1$s این اموجی</string>
+    <string name="BiftorVerticalAlignmentBottom">اموجی تراز پایین</string>
+    <string name="BiftorAlwaysUsePersianCalendar">همیشه از تقویم فارسی استفاده کن</string>
+    </resources>

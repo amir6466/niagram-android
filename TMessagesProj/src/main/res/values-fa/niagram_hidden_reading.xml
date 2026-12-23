@@ -1,0 +1,18 @@
+<resources><string name="BiftorGhostMod">حالت روح</string>
+    <string name="BiftorGhostModSub">"فرستنده پیام تیک دوم مبنی بر خوانده شدن پیام را نمی بیند، این یعنی اینکه فقط شما پیام را میخوانید و تا زمانی که به پیام های آن چت پاسخ ندهید تیک دوم مبنی بر خوانده شدن پیام ها ارسال نمی شود، 
+و همچنین شما میتوانید با نگه داشتن سربرگ برنامه این امکان را خاموش یا روشن کنید."</string>
+    <string name="BiftorGhostModDisabled">حالت خواندن مخفی غیر فعال شد.</string>
+    <string name="BiftorGhostModIsEnable">حالت روح فعال است</string>
+    <string name="BiftorGhostModHeaderLongClick">خاموش یا روشن کردن با لمس طولانی</string>
+    <string name="BiftorGhostModHeaderLongClickSub">خاموش یا روشن کردن با لمس طولانی بر روی سربرگ</string>
+    <string name="BiftorGhostModHideStatus">مخفی کردن وضعیت آنلاینی</string>
+    <string name="BiftorGhostModHideStatusSub">"نگه داشت وضعیت در حالت آفلاین وقتی که حالت خواندن مخفی پیام ها فعال است. 
+همچنین درنظر داشته باشید که شما با ارسال پیام حتی در قسمت پیام های خودتان حتما برای لحظاتی آنلاین می شوید."</string>
+    <string name="BiftorGhostModIndicator">نمایش ایکون حالت خواندن مخفی</string>
+    <string name="BiftorGhostModHideTyping">مخفی کردن وضعیت نوشتن</string>
+    <string name="BiftorGhostModHideTypingSub">مخفی کردن حالت درحال نوشتن، ارسال فایل و…</string>
+    <string name="NiagramConfirmStoryFeed">تأیید پیش از باز کردن استوری‌ها</string>
+    <string name="NiagramConfirmStoryFeedInfo">پیش از باز کردن استوری دیگران از عکس پروفایل یا نوار استوری‌ها، از من بپرس.</string>
+    <string name="NiagramOpenStoryFeedTitle">استوری‌ها باز شوند؟</string>
+    <string name="NiagramOpenStoryFeedMessage">صاحب هر استوری ممکن است نام شما را در فهرست بینندگان ببیند.</string>
+</resources>

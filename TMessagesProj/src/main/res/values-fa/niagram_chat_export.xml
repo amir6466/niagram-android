@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramChatExport_title">خروجی تاریخچهٔ گفتگو</string>
+    <string name="NiagramChatExport_format">قالب</string>
+    <string name="NiagramChatExport_from">از تاریخ</string>
+    <string name="NiagramChatExport_to">تا تاریخ</string>
+    <string name="NiagramChatExport_beginning">ابتدای گفتگو</string>
+    <string name="NiagramChatExport_latest">آخرین پیام</string>
+    <string name="NiagramChatExport_media">رسانه‌های خروجی</string>
+    <string name="NiagramChatExport_photos">عکس‌ها</string>
+    <string name="NiagramChatExport_videos">ویدیوها و پویانمایی‌ها</string>
+    <string name="NiagramChatExport_audio">موسیقی و پیام‌های صوتی</string>
+    <string name="NiagramChatExport_files">فایل‌ها و استیکرها</string>
+    <string name="NiagramChatExport_limit">حداکثر حجم هر فایل رسانه</string>
+    <string name="NiagramChatExport_download">دانلود رسانه‌های انتخاب‌شده‌ای که در گوشی موجود نیستند</string>
+    <string name="NiagramChatExport_migrated">تاریخچهٔ گروه پیش از ارتقا نیز ذخیره شود</string>
+    <string name="NiagramChatExport_notice">پیام‌های عادیِ در دسترس در یک فایل ZIP ذخیره می‌شوند. محتوای محرمانه، ناپدیدشونده، یک‌بارمشاهده و محافظت‌شده کنار گذاشته می‌شود. تا نمایش پنجرهٔ ذخیره، این گفتگو را باز نگه دارید.</string>
+    <string name="NiagramChatExport_start">آماده‌سازی خروجی</string>
+    <string name="NiagramChatExport_dates">بازهٔ تاریخی معتبری انتخاب کنید.</string>
+    <string name="NiagramChatExport_saved">خروجی ذخیره شد: %1$d پیام و %2$d فایل رسانه. %3$d فایل رسانه در دسترس نبود یا کنار گذاشته شد.</string>
+    <string name="NiagramChatExport_failed">خروجی متوقف شد. فایل خروجی کاملی ذخیره نشد.</string>
+    <string name="NiagramChatExport_partial">خروجی متوقف شد. ممکن است فایلی ناقص در محل ذخیره باقی مانده باشد. پیش از تلاش دوباره آن را پاک کنید.</string>
+    <string name="NiagramChatExport_flood">تلگرام درخواست انتظار داد. خروجی متوقف شد. بعداً دوباره امتحان کنید.</string>
+</resources>

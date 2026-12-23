@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramKeepDeleted">Keep deleted messages</string>
+    <string name="NiagramKeepDeletedInfo">Keep ordinary messages and already downloaded photos, videos and audio in the same chat with a trash marker.</string>
+    <string name="NiagramDeletedArchive">Deleted messages</string>
+    <string name="NiagramDeletedMarker">Deleted</string>
+    <string name="NiagramDeletedEmpty">No deleted messages have been saved for this account.</string>
+    <string name="NiagramDeletedMore">Load older messages</string>
+    <string name="NiagramDeletedClear">Clear archive</string>
+    <string name="NiagramDeletedClearConfirm">Remove all locally retained messages and media in this account’s deleted-message archive?</string>
+    <string name="NiagramDeletedAttachment">The complete attachment was not received before deletion or is no longer available on this device.</string>
+    <string name="NiagramProtectedSaveCopy">Save a copy to Saved Messages</string>
+    <string name="NiagramProtectedSendCopy">Send a copy</string>
+    <string name="NiagramCopyDownloadFirst">Download this attachment in the chat before copying it.</string>
+    <string name="NiagramCopyDestinationUnavailable">This destination cannot receive this copy.</string>
+    <string name="NiagramCopyPreparing">Preparing a copy…</string>
+    <string name="NiagramCopyQueued">Copy added to the send queue</string>
+</resources>

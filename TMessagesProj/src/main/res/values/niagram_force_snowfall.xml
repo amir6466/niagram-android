@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramForceSnowfall">Snowfall all year</string>
+    <string name="NiagramForceSnowfallInfo">Show snowfall in the chat list header, drawer and chat background all year.</string>
+</resources>

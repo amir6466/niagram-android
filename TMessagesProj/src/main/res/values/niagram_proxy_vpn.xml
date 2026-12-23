@@ -1,0 +1,3 @@
+<resources><string name="BiftorDisableProxyWhenVpn">Disable proxies while VPN is active</string>
+    <string name="BiftorDisableProxyWhenVpnSub">Turn off Niagram proxies, including Tor, whenever Android routes Niagram through a VPN. Enable a proxy manually after disconnecting.</string>
+    </resources>

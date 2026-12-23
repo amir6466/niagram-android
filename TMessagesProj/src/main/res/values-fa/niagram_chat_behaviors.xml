@@ -1,0 +1,7 @@
+<resources><string name="BiftorShowExactNumberOfMembers">نمایش تعداد دقیق</string>
+    <string name="BiftorShowExactNumberOfMembersSub">نمایش تعداد کامل اعضا، مشترکان، بازدیدها و پیام‌های علامت‌زده</string>
+    <string name="BiftorSyncChatTheme">همگامسازی تم چت</string>
+    <string name="BiftorSyncChatThemeSub">اعمال تم چت انتخاب شده برای هر دو طرف</string>
+    <string name="BiftorGoToNextChannel">رفتن به کانال بعدی</string>
+    <string name="BiftorGoToNextChannelSub">رفتن به کانال بعدی با کشیدن به بالا</string>
+    </resources>

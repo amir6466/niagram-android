@@ -1,0 +1,4 @@
+<resources><string name="BiftorId">id: </string>
+    <string name="NiagramNumericId">شناسهٔ عددی</string>
+    <string name="NiagramNumericIdWithDc">شناسهٔ عددی · مرکز دادهٔ %1$d</string>
+</resources>

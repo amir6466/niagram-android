@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramCopyPublicSource">Copy with public source link</string>
+    <string name="NiagramCopyPublicSourceHelp">Add a public message link below text copied from a public group or channel.</string>
+    <string name="NiagramQuietAttachedStickerErrors">Mute temporary attached sticker errors</string>
+    <string name="NiagramQuietAttachedStickerErrorsHelp">Hide temporary server error notices when looking up sticker packs attached to media.</string>
+</resources>

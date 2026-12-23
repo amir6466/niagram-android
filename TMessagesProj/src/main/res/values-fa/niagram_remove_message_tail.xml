@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramRemoveMessageTail">حذف دنبالهٔ حباب پیام</string>
+    <string name="NiagramRemoveMessageTailInfo">گوشهٔ دنباله‌دار حباب پیام‌ها را در گفتگوها گرد کن.</string>
+</resources>

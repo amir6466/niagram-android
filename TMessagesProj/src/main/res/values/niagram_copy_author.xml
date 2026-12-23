@@ -1,0 +1,9 @@
+<resources><string name="BiftorCopyMsgOwnerName">Quoting when copy message</string>
+    <string name="BiftorCopyMsgWithOwnerName">"With author's name"</string>
+    <string name="BiftorCopyMsgWithOutOwnerName">"Without author's name"</string>
+    <string name="BiftorCopyMsgAlwaysAsk">Always ask</string>
+    <string name="BiftorCopyMsgTitle">Copy message</string>
+    <string name="BiftorCopyMsgAsk">Copy with author name?</string>
+    <string name="BiftorCopyMsgWith">Yes</string>
+    <string name="BiftorCopyOnlyText">Only Text</string>
+    </resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramHideHomeBotOpenButton">Hide Bot Open Button</string>
+    <string name="NiagramHideHomeBotOpenButtonInfo">Hide the mini app shortcut beside eligible bots in the main chat list.</string>
+</resources>

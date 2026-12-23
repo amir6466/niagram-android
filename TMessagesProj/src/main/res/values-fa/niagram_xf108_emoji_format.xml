@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_xf_emoji_sticker_static_title">استیکر ثابت فرستاده شود؟</string>
+    <string name="niagram_xf_emoji_sticker_static_confirm">این ایموجی ویدیویی با استفاده از یک فریم به استیکر ثابت تبدیل می‌شود. پویانمایی فرستاده نمی‌شود.</string>
+</resources>

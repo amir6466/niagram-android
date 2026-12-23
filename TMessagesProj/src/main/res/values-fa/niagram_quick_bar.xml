@@ -1,0 +1,16 @@
+<resources><string name="QuickBarCat">دسترسی سریع</string>
+    <string name="ShowQuickBar">نشان دادن نوار منوی سریع</string>
+    <string name="VerticalQuickBar">منوی سریع عمودی</string>
+    <string name="CenterQuickBarButton">دکمه منوی سریع در وسط</string>
+    <string name="DoNotCloseQuickBar">منوی سریع را نبند</string>
+    <string name="AlwaysBackToMain">همیشه به صفحه اصلی برگرد</string>
+    <string name="HideQuickBarOnScroll">منوی سریع را هنگام پیمایش مخفی کن</string>
+    <string name="ShowMembersOnQuickBar">اعضای گروه را نشان بده</string>
+    <string name="BiftorQuickBarClickAction">پیش فرض کلیک بر روی منوی سریع</string>
+    <string name="BiftorQuickBarLongClickAction">پیش فرض کلیک طولانی بر روی منوی سریع</string>
+    <string name="BiftorQuickBarLongClickActionOnMembersList">پیش فرض کلیک طولانی بر روی منوی سریع (فقط لیست اعضا)</string>
+    <string name="BiftorMention">تگ کردن</string>
+    <string name="ShowUserMessages">نشان دادن پیام های کاربر</string>
+    <string name="ShowUserMedia">نشان دادن مدیا کاربر</string>
+    <string name="NiagramChooseAction">پرسیدن هنگام لمس طولانی</string><string name="Favorites">برگزیده‌ها</string>
+    </resources>

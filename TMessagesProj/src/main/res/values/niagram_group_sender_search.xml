@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramGroupSenderSearch">User’s messages and media</string>
+    <string name="NiagramGroupSenderSearchHint">Numeric user ID or @username</string>
+    <string name="NiagramGroupSenderSearchUnavailable">Could not find this username.</string>
+    <string name="NiagramGroupSenderIdUnavailable">This ID is unavailable. Try the user’s @username.</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramPersianCalendarLatinDigits">ارقام لاتین در تقویم شمسی</string>
+    <string name="NiagramPersianCalendarLatinDigitsInfo">در تاریخ و ساعتِ تقویم شمسی از رقم‌های 0 تا 9 استفاده کن. نام ماه‌ها و روزهای هفته فارسی می‌ماند.</string>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+<string name="BiftorDisableProxyWhenVpn">غیرفعال‌کردن پروکسی هنگام استفاده از VPN</string>
+<string name="BiftorDisableProxyWhenVpnSub">وقتی نیاگرام از VPN گوشی استفاده کند، پروکسی‌های برنامه از جمله تور خاموش می‌شوند. پس از قطع VPN می‌توانید پروکسی را دستی روشن کنید.</string>
+</resources>

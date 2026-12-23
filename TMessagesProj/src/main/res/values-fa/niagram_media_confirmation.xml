@@ -1,0 +1,5 @@
+<resources><string name="BiftorConfirmToSendSticker">تایید قبل از ارسال استیکر</string>
+    <string name="BiftorConfirmToSendGIF">تایید قبل از ارسال گیف</string>
+    <string name="BiftorSendGif">ارسال گیف</string>
+    <string name="BiftorVibrationSwipeReply">فعال کردن ویبره پاسخ</string>
+    </resources>

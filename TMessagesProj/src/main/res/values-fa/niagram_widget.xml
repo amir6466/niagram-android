@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="AttachWidget">ویجت</string>
+    <string name="WidgetStopped">اجرای ویجت متوقف شد</string>
+    <string name="WidgetLoading">در حال بارگیری ویجت…</string>
+    <string name="WidgetLoadFailed">ویجت بارگیری نشد</string>
+    <string name="WidgetOpenLinkTitle">باز کردن پیوند</string>
+    <string name="WidgetOpenLinkText">ویجت می‌خواهد این پیوند را باز کند\n%1$s</string>
+    <string name="WidgetTextCopied">رونوشت شد %1$s</string>
+</resources>

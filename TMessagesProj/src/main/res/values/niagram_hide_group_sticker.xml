@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramHideGroupSticker">Hide Group Sticker Pack</string>
+    <string name="NiagramHideGroupStickerInfo">Hides the group sticker section in the sticker panel.</string>
+</resources>

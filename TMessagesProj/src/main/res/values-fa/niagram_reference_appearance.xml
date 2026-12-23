@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramAvatarCorners">گوشه‌های آواتار</string>
+    <string name="NiagramAvatarCornerSharp">تیز</string>
+    <string name="NiagramAvatarCornerRound">گرد</string>
+    <string name="NiagramAvatarCornerSharpBadge">تیز</string>
+    <string name="NiagramAvatarCornerRoundBadge">گرد</string>
+    <string name="NiagramUnifiedAvatarCorners">گردی یکسان گوشه‌ها</string>
+    <string name="NiagramUnifiedAvatarCornersInfo">شکل آواتار گروه‌های موضوع‌دار مانند آواتار پیام‌های گفتگو می‌شود.</string>
+    <string name="NiagramAppearanceDialogs">گفتگوها</string>
+    <string name="NiagramCenterDialogTitle">عنوان در وسط</string>
+    <string name="NiagramFolderNameAsTitle">نام پوشه به‌عنوان عنوان</string>
+    <string name="NiagramUserNicknameAsTitle">نام حساب به‌عنوان عنوان</string>
+    <string name="NiagramCustomDialogTitle">عنوان دلخواه</string>
+    <string name="NiagramSortDialogsByUnread">مرتب‌سازی بر پایهٔ خوانده‌نشده‌ها</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramKeepAttachmentCameraZoom">حفظ زوم دوربین پیوست</string>
+    <string name="NiagramKeepAttachmentCameraZoomInfo">وقتی پس از ثبت عکس یا بستن پیش‌نمایش به دوربین پیوست برمی‌گردید، زوم فعلی حفظ می‌شود.</string>
+</resources>

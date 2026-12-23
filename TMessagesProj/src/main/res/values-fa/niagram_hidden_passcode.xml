@@ -1,0 +1,7 @@
+<resources><string name="BiftorChangePasscodeInfo">"وقتی شما از قفل برای چت های مخفی خود استفاده میکنید هر سری برای دست رسی به قسمت چت های مخفی از شما پسورد میخواد. 
+
+اگر شما پسورد خود را فراموش کنید دیگر به چت های مخفی دسترسی نخواهید داشت و نیاز دارید که برنامه را پاک و دوباره نصب کنید که تمام چت های ایمن شده شما پاک می شود."</string>
+    <string name="BiftorHiddenChatsPass">قفل چت های مخفی</string>
+    <string name="BiftorPrivacyCat">حریم خصوصی</string>
+    <string name="BiftorSetPassCodeForHiddenChats">پسورد چت های مخفی</string>
+    </resources>

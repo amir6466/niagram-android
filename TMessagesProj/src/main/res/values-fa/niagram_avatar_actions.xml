@@ -1,0 +1,9 @@
+<resources><string name="BiftorDialogsAvatarDefClickAction">پیشفرض کلیک بر روی آواتار لیست چت ها</string>
+    <string name="BiftorDialogsAvatarDefLongClickAction">پیشفرض کلیک طولانی بر رو آواتار لیست چت ها</string>
+    <string name="BiftorChatPreViewCat">پیش نمایش چت</string>
+    <string name="BiftorOpenAvatar">باز کردن آواتار</string>
+    <string name="BiftorOpenOrChat">باز کردن یا چت</string>
+    <string name="BiftorCopyUsername">کپی یوزرنیم</string>
+    <string name="BiftorCopiedToClipBoard">در کلیپ بورد کپی شد</string>
+    <string name="ShowProfile">پروفایل</string>
+    </resources>

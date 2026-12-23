@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_hide_sticker_timestamp">پنهان کردن ساعت استیکرها</string>
+    <string name="niagram_stop_next_voice_autoplay">توقف پخش خودکار پیام صوتی بعدی</string>
+</resources>

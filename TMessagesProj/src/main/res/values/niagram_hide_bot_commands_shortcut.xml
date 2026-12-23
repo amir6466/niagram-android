@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramHideBotCommandsShortcut">Hide bot shortcut in input field</string>
+    <string name="NiagramHideBotCommandsShortcutInfo">Hide the slash shortcut for bot commands and quick replies. The bot menu and reply keyboard remain available.</string>
+</resources>

@@ -1,0 +1,23 @@
+[package]
+name = "niagram_rust"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[lib]
+crate-type = ["staticlib"]
+path = "src/lib.rs"
+
+[dependencies]
+tinyasr = { path = "../tinyasr", default-features = false, features = ["std", "c-api"] }
+tinylid = { path = "../tinylid", default-features = false, features = ["std", "c-api"] }
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+lto = "thin"
+panic = "abort"
+debug = false
+incremental = false

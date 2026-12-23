@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramReactionsBulk">واکنش سریع به تاریخچه</string>
+    <string name="NiagramReactionsMine">پیام‌های دارای واکنش من در این گفتگو</string>
+    <string name="NiagramReactionsHelp">از واکنش سریع تنظیم‌شده و هویت شخصی شما استفاده می‌شود. ابتدا وضعیت هر پیام خوانده می‌شود؛ واکنش‌های قبلی حفظ و ظرفیت پر رد می‌شود. توقف، تغییرات انجام‌شده را برنمی‌گرداند. محدودیت تلگرام یا تغییر در دستگاه دیگر می‌تواند کار را متوقف کند. واکنش پولی ارسال نمی‌شود.</string>
+    <string name="NiagramReactionsMineHelp">پس از شروع، فقط تاریخچهٔ قابل‌خواندن همین گفتگو یا موضوع بررسی می‌شود. واکنش‌های غیرپولی انتخاب‌شدهٔ شما که در این بررسی تأیید شوند، همراه زمان و محدودهٔ شناسه نمایش داده می‌شوند. این فهرست تاریخچهٔ کامل همهٔ گفتگوها نیست. «قدیمی‌تر» بررسی را در صفحه‌های حداکثر ۱۰۰ نتیجه ادامه می‌دهد.</string>
+    <string name="NiagramReactionsOrigin">حساب: %1$s\nگفتگو: %2$s\nشناسهٔ موضوع: %3$d</string>
+    <string name="NiagramReactionsQuick">واکنش سریع تنظیم‌شده: %1$s</string>
+    <string name="NiagramReactionsEntire">تمام تاریخچهٔ قابل‌خواندن (تا زمان شروع)</string>
+    <string name="NiagramReactionsRange">محدودهٔ شناسهٔ پیام در همین گفتگو</string>
+    <string name="NiagramReactionsFrom">شناسهٔ پیام آغاز (شامل خود پیام)</string>
+    <string name="NiagramReactionsTo">شناسهٔ پیام پایان (شامل خود پیام)</string>
+    <string name="NiagramReactionsScan">بررسی همین گفتگو</string>
+    <string name="NiagramReactionsStart">شروع</string>
+    <string name="NiagramReactionsStop">توقف</string>
+    <string name="NiagramReactionsOlder">نتایج قدیمی‌تر</string>
+    <string name="NiagramReactionsReady">آماده است. هیچ کاری خودکار آغاز نمی‌شود.</string>
+    <string name="NiagramReactionsUnavailable">واکنش سریع در دسترس یا مجاز نیست، یا هویت شخصی ارسال فعال نیست. تنظیمات اصلی گفتگو را بررسی کنید. هویت و تنظیمات پرمیوم تغییر نکرده‌اند.</string>
+    <string name="NiagramReactionsBadRange">شناسه‌های مثبت وارد کنید؛ شناسهٔ آغاز نباید از پایان بزرگ‌تر باشد.</string>
+    <string name="NiagramReactionsConfirm">گفتگو: %1$s\nواکنش سریع: %2$s\nمحدوده: %3$s\n\nاین واکنش به‌ترتیب به پیام‌های مجاز ارسال شود؟ انتخاب‌های قبلی حفظ می‌شوند. تغییرات انجام‌شده پس از توقف باقی می‌مانند. درخواست با نتیجهٔ نامشخص ممکن است به تلگرام رسیده باشد. حفاظت اتمی از تغییر هم‌زمان دستگاه‌های دیگر ممکن نیست.</string>
+    <string name="NiagramReactionsRunning">در حال اجرا — این صفحه را باز نگه دارید</string>
+    <string name="NiagramReactionsDone">این بررسی به پایان رسید. این نتیجه تضمین کامل بودن تاریخچهٔ همهٔ گفتگوها نیست.</string>
+    <string name="NiagramReactionsPage">نتایج تأییدشدهٔ این صفحه. برای ادامه «قدیمی‌تر» را بزنید.</string>
+    <string name="NiagramReactionsStopped">متوقف شد. تغییرات انجام‌شده باقی می‌مانند.</string>
+    <string name="NiagramReactionsProgress">خوانده‌شده: %1$d · افزوده و تأییدشده: %2$d · از قبل انتخاب‌شده: %3$d\nردشده: %4$d · ارسال با نتیجهٔ نامشخص: %5$d\nشناسه‌های بررسی‌شده: %6$d تا %7$d</string>
+    <string name="NiagramReactionsRow">شمارهٔ %1$d · %2$s\nتاریخ پیام: %3$s · زمان بررسی: %4$s</string>
+    <string name="NiagramReactionsFlood">تلگرام درخواست انتظار داد. بدون تلاش مجدد خودکار متوقف شد.</string>
+    <string name="NiagramReactionsCancelled">لغو شد. کارهای در انتظار کنار گذاشته شدند؛ درخواست‌های از قبل ارسال‌شده ممکن است تکمیل شوند.</string>
+    <string name="NiagramReactionsStale">حساب، قفل، گفتگو، مجوز یا واکنش سریع تغییر کرده است. پس از بررسی، اجرای تازه را از گفتگو آغاز کنید.</string>
+    <string name="NiagramReactionsError">به علت خطا، وضعیت ناقص یا تغییر هم‌زمان متوقف شد. تلاش مجدد خودکار انجام نمی‌شود. پیش از شروع دوباره، گفتگوی اصلی را بررسی کنید.</string>
+</resources>

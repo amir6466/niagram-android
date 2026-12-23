@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramSkipWindowsExecutableAutodownload">Skip Windows executables in auto-download</string>
+    <string name="NiagramSkipWindowsExecutableAutodownloadHelp">Windows executables and installers can still be downloaded manually.</string>
+    <string name="NiagramSkipArchiveAutodownload">Skip archives in auto-download</string>
+    <string name="NiagramSkipArchiveAutodownloadHelp">Archives such as ZIP, RAR and 7z can still be downloaded manually.</string>
+</resources>

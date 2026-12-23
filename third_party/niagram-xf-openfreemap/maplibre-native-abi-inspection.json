@@ -1,0 +1,107 @@
+{
+  "status": "PASS_STATIC_ELF_INSPECTION_ONLY",
+  "jni": [
+    {
+      "path": "jni/arm64-v8a/libmaplibre.so",
+      "bytes": 10521768,
+      "sha256": "38a10c49d15e685a2890b766d8ea03a5e6ac3be2a189267115f3ac43492b0f74",
+      "elf_bits": 64,
+      "machine": 183,
+      "load_alignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "all_load_segments_16KiB_aligned": true,
+      "needed": [
+        "libEGL.so",
+        "libGLESv3.so",
+        "libandroid.so",
+        "libjnigraphics.so",
+        "liblog.so",
+        "libz.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ]
+    },
+    {
+      "path": "jni/armeabi-v7a/libmaplibre.so",
+      "bytes": 7622144,
+      "sha256": "6d183e0cb998eb9402a218010def16ef1f8f85512d28f86dc44eb8cc57fbdd0b",
+      "elf_bits": 32,
+      "machine": 40,
+      "load_alignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "all_load_segments_16KiB_aligned": false,
+      "needed": [
+        "libEGL.so",
+        "libGLESv3.so",
+        "libandroid.so",
+        "libjnigraphics.so",
+        "liblog.so",
+        "libz.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ]
+    },
+    {
+      "path": "jni/x86/libmaplibre.so",
+      "bytes": 10572996,
+      "sha256": "0e26299f9afb81336f84388edea8da1e7f2f342f1957bd849c61159804680c6e",
+      "elf_bits": 32,
+      "machine": 3,
+      "load_alignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "all_load_segments_16KiB_aligned": false,
+      "needed": [
+        "libEGL.so",
+        "libGLESv3.so",
+        "libandroid.so",
+        "libjnigraphics.so",
+        "liblog.so",
+        "libz.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ]
+    },
+    {
+      "path": "jni/x86_64/libmaplibre.so",
+      "bytes": 10820168,
+      "sha256": "ec051e9ca9dbab4edc7cc3b47ee9fd16e629d37c6effa9791a392124c011bdb9",
+      "elf_bits": 64,
+      "machine": 62,
+      "load_alignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "all_load_segments_16KiB_aligned": true,
+      "needed": [
+        "libEGL.so",
+        "libGLESv3.so",
+        "libandroid.so",
+        "libjnigraphics.so",
+        "liblog.so",
+        "libz.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ]
+    }
+  ],
+  "manifest": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<manifest xmlns:android=\"http://schemas.android.com/apk/res/android\"\n    package=\"org.maplibre.android\" >\n\n    <uses-sdk android:minSdkVersion=\"23\" />\n\n    <uses-feature\n        android:name=\"android.hardware.wifi\"\n        android:required=\"false\" /> <!-- Implied by ACCESS_WIFI_STATE. -->\n\n    <uses-permission android:name=\"android.permission.INTERNET\" />\n    <uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\" />\n    <uses-permission android:name=\"android.permission.ACCESS_WIFI_STATE\" />\n    <uses-permission android:name=\"android.permission.ACCESS_COARSE_LOCATION\" />\n    <uses-permission android:name=\"android.permission.ACCESS_FINE_LOCATION\" />\n\n</manifest>",
+  "consumer_rules": [
+    "proguard.txt"
+  ],
+  "Android_JNI_loading": "NOT_EXECUTED",
+  "full_Gradle_merge": "NOT_BUILT"
+}

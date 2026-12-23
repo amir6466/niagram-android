@@ -1,0 +1,16 @@
+<resources>
+  <string name="BiftorBackUpAndRestoreCat">Backup and restore</string>
+  <string name="BiftorBackUp">Backup</string>
+  <string name="BiftorRestore">Restore</string>
+  <string name="BiftorRestoreToDef">Restore to default</string>
+  <string name="BiftorBackUpGlobal">Global settings</string>
+  <string name="BiftorBackUpMain">Main settings</string>
+  <string name="BiftorBackUpFav">Favorite chats</string>
+  <string name="BiftorBackUpHidden">Hidden chats</string>
+  <string name="BiftorBackUpUnSuccessful">Backup failed</string>
+  <string name="BiftorRestoreSuccessful">Restored successfully</string>
+  <string name="NiagramBackupSaved">Backup saved</string>
+  <string name="NiagramBackupInvalid">The backup could not be read or applied. No login data was imported.</string>
+  <string name="NiagramBackupWrongAccount">This backup belongs to another account.</string>
+  <string name="NiagramBackupConfirm">Apply to this account? Current lock passcodes, account availability and logged-in accounts are kept.</string>
+</resources>

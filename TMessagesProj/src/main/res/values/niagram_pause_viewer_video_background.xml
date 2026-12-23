@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramPauseViewerVideoBackground">Pause media-viewer video in background</string>
+    <string name="NiagramPauseViewerVideoBackgroundInfo">Pause videos in the media viewer when the screen locks or the app goes to the background. Resume when you return to the same unlocked video.</string>
+</resources>

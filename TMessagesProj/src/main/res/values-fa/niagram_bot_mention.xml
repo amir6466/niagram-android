@@ -1,0 +1,11 @@
+<resources><string name="BiftorChatBotButton">وضعیت دکمه ربات</string>
+    <string name="BiftorChatBotShow">نمایش ربات</string>
+    <string name="BiftorReplaceBotWithMentionBtn">نمایش منشن</string>
+    <string name="BiftorChatBotHide">مخفی کردن</string>
+    <string name="BiftorUserMentionListLongTap">لمس طولانی بر روی لیست منشن</string>
+    <string name="BiftorUserMentionListLongTapSub">لمس طولانی بر روی لیست اعضا بعد از تایپ @</string>
+    <string name="BiftorUserMentionInsertName">قراردادن شخص با اسم اصلی</string>
+    <string name="BiftorUserMentionInsertCustomName">امکان ویرایش اسم</string>
+    <string name="BiftorCustomUserMention">منشن کردن شخصی افراد</string>
+    <string name="BiftorCustomUserMentionName">نام شخص را وارد کنید</string>
+    </resources>

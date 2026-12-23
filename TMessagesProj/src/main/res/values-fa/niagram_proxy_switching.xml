@@ -1,0 +1,7 @@
+<resources><string name="BiftorAutoProxySwitching">تعویض پروکسی ها</string>
+    <string name="BiftorProxySwitchingManual">دستی</string>
+    <string name="BiftorProxySwitchingPing">تعویض خودکار براساس پینگ</string>
+    <string name="BiftorProxySwitchingPingSpeed">تعویض خودکار براساس سرعت کانکشن و پینگ</string>
+    <string name="BiftorProxySwitchingSpeed">تعویض خودکار براساس سرعت کانکشن</string>
+    <string name="BiftorProxySwitchingToBest">تعویض خودکار به بهترین پروکسی</string>
+    </resources>

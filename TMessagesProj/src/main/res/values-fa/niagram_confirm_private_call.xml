@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramAskBeforeCalling">تأیید پیش از تماس</string>
+    <string name="NiagramAskBeforeCallingInfo">برای شروع تماس صوتی یا تصویری خصوصی تأیید بگیر.</string>
+    <string name="NiagramConfirmPrivateVoiceCall">تماس صوتی با %1$s شروع شود؟</string>
+    <string name="NiagramConfirmPrivateVideoCall">تماس تصویری با %1$s شروع شود؟</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="BGramSettings">Niagram Settings</string>
+    <string name="BiftorAppHints">B-Guide</string>
+    <string name="BiftorDrawerContactAndGroup">Chats</string>
+    <string name="BiftorMarkedMsg">Bookmarks</string>
+    <string name="NiagramPrivateNote">Private Note</string>
+</resources>

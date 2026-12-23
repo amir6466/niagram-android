@@ -1,0 +1,10 @@
+<resources>
+  <string name="BiftorVerticalRightSideBar">نمایش بصورت عمودی</string>
+  <string name="BiftorVerticalRightSideRoundSize">سایزه دایره ها</string>
+  <string name="BiftorRightSideAlwaysOpen">همیشه باز</string>
+  <string name="BiftorRightSideHideWhenScroll">مخفی کردن دایره ها با اسکرول</string>
+  <string name="BiftorTabsCenterEachTabs">کم کردن سایز هر تب</string>
+  <string name="HeaderTabCounterCountChats">شمارش تعداد چت ها به جای تعداد پیام ها</string>
+  <string name="HeaderTabCounterCountNotMuted">فقط شمارش چت های ساکت نشده</string>
+  <string name="NiagramHideAllTab">پنهان‌کردن زبانهٔ همهٔ گفتگوها</string>
+</resources>

@@ -1,0 +1,6 @@
+Niagram XF DNS resolver
+
+Constructed Java port of G12 behavior from public Nagram XF 14a29dd81f119cb88eb91b90fcef46932ab54030 (GPLv2 or later), DnsFactory.kt and ConnectionsManager.java.
+Native default unchanged. Four canonical choices DnsType=0/1/2/3 and CustomDoH.
+Public DoH: Cloudflare 1.1.1.1 and Google 8.8.8.8. Custom HTTPS endpoints are user supplied. All DoH queries run on native DNS background tasks, limited to DNS wire content and bounded time/body/alias depth. System fallback is explicit; not a DNS privacy guarantee.
+dnsjava3.6.4 BSD-3-Clause publisher JAR/source/POM included. Exact SLF4J API1.7.36 JAR from installed Gradle8.13 distribution, embedded publisher POM and QOS.ch MIT license notice included. Owned Maven metadata for SLF4J is flattened (no parent/build/test inputs); original POM retained in companion. No SLF4J source JAR was available locally (MIT does not require source distribution). No live DNS requests made during host verification.

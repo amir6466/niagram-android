@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="BiftorSortAccounts">Accounts order</string>
+    <string name="BiftorLongClickSetDefault">Long press to reset to default.</string>
+    <string name="BiftorLongClickOnEachOneToReset">Long press to reset to default</string>
+    <string name="BiftorRestoredToDef">Restored to default.</string>
+</resources>

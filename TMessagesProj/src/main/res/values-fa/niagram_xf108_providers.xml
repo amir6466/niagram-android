@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="niagram_xf_open_map_provider">ارائه‌دهندهٔ نقشهٔ تعاملی</string>
+  <string name="niagram_xf_open_dns">حل نام DNS</string>
+  <string name="niagram_xf_open_push">سرویس اعلان</string>
+</resources>

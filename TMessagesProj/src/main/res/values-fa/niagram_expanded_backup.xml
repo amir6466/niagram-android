@@ -1,0 +1,6 @@
+<resources><string name="BiftorBackUpFonts">Custom fonts</string>
+    <string name="BiftorBackUpFolders">پوشه ها</string>
+    <string name="BiftorBackUpMarkedMessages">Marked messages</string>
+    <string name="BiftorBackUpAllAndSaveToCloud">پشتیبانگیری از همه و ذخیره در فضای ابری</string>
+    <string name="BiftorRestoreMarkedMessagesToDef">Restore marked messages to default</string>
+    </resources>

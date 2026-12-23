@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramHideInstantCameraTile">Hide Instant Camera Tile</string>
+    <string name="NiagramHideInstantCameraTileInfo">Move the camera from the attachment gallery grid to a floating button.</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramHideStickerActivity">پنهان‌کردن وضعیت انتخاب استیکر</string>
+    <string name="NiagramHideStickerActivityHelp">دیگران وضعیت «در حال انتخاب استیکر» شما را نمی‌بینند. تنظیم نمایش تایپ جداگانه است.</string>
+</resources>

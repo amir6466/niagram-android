@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramAskBeforeSendingBotCommand">تأیید پیش از ارسال فرمان بات</string>
+    <string name="NiagramBotCommandConfirmTitle">فرمان بات ارسال شود؟</string>
+    <string name="NiagramBotCommandConfirmText">فرمان ‎%1$s‎ ارسال شود؟</string>
+</resources>

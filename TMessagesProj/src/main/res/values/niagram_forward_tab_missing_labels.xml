@@ -1,0 +1,5 @@
+<resources><string name="All">All</string>
+    <string name="Channels">Channels</string>
+    <string name="BiftorTabsFitToScreen">Fit tabs to screen</string>
+    <string name="BiftorTabsFitToScreenSub">Disable tabs attracting to center.</string>
+    </resources>

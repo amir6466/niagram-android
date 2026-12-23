@@ -1,0 +1,8 @@
+<resources><string name="BiftorQuotation">Quote</string>
+    <string name="BiftorReply">Reply</string>
+    <string name="BiftorSelectMessText">Select text</string>
+    <string name="BiftorMentionMsg">Mention</string>
+    <string name="BiftorMentionMsgGoto">›› </string>
+    <string name="BiftorApplyFontFile">Apply font file</string>
+    <string name="BiftorApplyBackUpFile">Apply backup file</string>
+    </resources>

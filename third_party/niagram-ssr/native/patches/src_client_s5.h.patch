@@ -1,0 +1,9 @@
+--- a/src/client/s5.h
++++ b/src/client/s5.h
+@@ -89,4 +89,6 @@
+ const uint8_t * s5_parse_upd_package(const uint8_t *pkg, size_t len, struct socks5_address *dst_addr, size_t *frag_number, size_t *payload_len);
+ uint8_t * s5_build_udp_datagram(struct socks5_address *dst_addr, const uint8_t *payload, size_t payload_len, void*(*allocator)(size_t size), size_t *size);
+ 
++bool niagram_s5_verify_password(struct s5_ctx *cx,const uint8_t *user,size_t user_length,const uint8_t *password,size_t password_length);
++
+ #endif  /* __S5_H__ */

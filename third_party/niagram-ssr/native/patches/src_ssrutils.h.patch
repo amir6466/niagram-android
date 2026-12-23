@@ -1,0 +1,17 @@
+--- a/src/ssrutils.h
++++ b/src/ssrutils.h
+@@ -33,7 +33,13 @@
+ #define PORTSTRLEN 16
+ #define SS_ADDRSTRLEN (INET6_ADDRSTRLEN + PORTSTRLEN + 1)
+ 
+-#if ANDROID
++#if defined(NIAGRAM_SSR_OWNED)
++#define USE_TTY() ((void)0)
++#define USE_SYSLOG(ident) ((void)0)
++#define LOGI(...) ((void)0)
++#define LOGW(...) ((void)0)
++#define LOGE(...) ((void)0)
++#elif ANDROID
+ 
+ #include <android/log.h>
+ 

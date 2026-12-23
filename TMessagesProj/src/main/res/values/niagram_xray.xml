@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramXray">V2Ray (VMess / VLESS / Trojan)</string>
+    <string name="NiagramXrayImport">Import V2Ray link</string>
+    <string name="NiagramXrayProfile">Shared connection profile</string>
+    <string name="NiagramXrayNoProfile">Not imported</string>
+    <string name="NiagramXrayProfileUnavailable">Could not read the saved V2Ray profile</string>
+    <string name="NiagramXrayEnable">Connect with V2Ray</string>
+    <string name="NiagramXrayStatus">Status</string>
+    <string name="NiagramXrayConnected">Local connection ready</string>
+    <string name="NiagramXrayStarting">Starting</string>
+    <string name="NiagramXrayStopping">Stopping</string>
+    <string name="NiagramXrayFailed">Connection interrupted</string>
+    <string name="NiagramXrayOff">Off</string>
+    <string name="NiagramXrayStop">Stop</string>
+    <string name="NiagramXrayStopOnClose">Stop when removing Niagram from recent apps</string>
+    <string name="NiagramXrayRunAsService">Run as a foreground service</string>
+    <string name="NiagramXrayInfo">Import your vmess://, vless:// or trojan:// link, then turn on the connection. TCP/TLS, WebSocket, gRPC and XHTTP links are supported. VLESS also supports REALITY over TCP, gRPC and XHTTP. Certificate verification remains enabled. The profile and connection are shared across Niagram’s accounts. Stop Tor or Shadowsocks before starting it. A foreground service keeps the transport independent of the app screen; the separate stop-on-close option controls removal from recent apps.</string>
+    <string name="NiagramXrayImportFirst">Import a valid V2Ray link first.</string>
+    <string name="NiagramXrayInvalid">This V2Ray link is invalid.</string>
+    <string name="NiagramXrayUnsupported">This link uses an unsupported transport, encryption, or security option. Certificate-verification bypasses are not supported.</string>
+    <string name="NiagramXrayStoreFailed">The encrypted connection profile could not be saved.</string>
+    <string name="NiagramXrayStopBeforeImport">Stop the current V2Ray connection before importing another link.</string>
+    <string name="NiagramXrayOtherTransport">Stop Tor and Shadowsocks before connecting with V2Ray.</string>
+    <string name="NiagramXrayDelete">Remove saved connection</string>
+    <string name="NiagramXrayDeleteConfirm">Remove the shared V2Ray profile from all Niagram accounts?</string>
+    <string name="NiagramXrayBlockedByVpn">Disabled by the proxy policy while VPN is active</string>
+    <string name="NiagramXrayActive">V2Ray is active. Stop it before starting another local connection.</string>
+    <string name="NiagramXrayTestRoute">Test Telegram through this proxy</string>
+    <string name="NiagramXrayTestingRoute">Checking Telegram through the proxy…</string>
+    <string name="NiagramXrayRouteReachable">Telegram responded through the proxy</string>
+    <string name="NiagramXrayRouteUnreachable">The local proxy started, but Telegram did not respond through it</string>
+</resources>

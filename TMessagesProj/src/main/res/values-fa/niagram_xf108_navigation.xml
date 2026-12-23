@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_xf_navigation_animation">پویانمایی جابه‌جایی صفحه</string>
+    <string name="niagram_xf_navigation_native">پیش‌فرض بومی</string>
+    <string name="niagram_xf_navigation_classic">کلاسیک</string>
+    <string name="niagram_xf_navigation_spring">فنری</string>
+    <string name="niagram_xf_navigation_predictive">بازگشت پیش‌بینانه (اندروید ۱۴ به بالا)</string>
+    <string name="niagram_xf_navigation_animation_info">پس از بستن کامل و بازکردن نیاگرام اعمال می‌شود. پیش‌فرض بومی، حرکت‌های فعلی از جمله بازگشت پیش‌بینانهٔ اندروید ۱۴ به بالا را حفظ می‌کند. در حالت فنری، پویانمایی اختصاصی صفحه‌ها بومی می‌ماند.</string>
+    <string name="niagram_xf_navigation_crossfade">محو شدن متقابل سربرگ‌ها در حالت فنری</string>
+    <string name="niagram_xf_navigation_crossfade_info">فقط همراه حالت فنری و پس از بازکردن دوبارهٔ نیاگرام اعمال می‌شود. سربرگ‌های عادی با هم محو می‌شوند. سربرگ دارای عکس یا دکمهٔ کپسولی، جست‌وجو، انتخاب پیام، استوری و پیش‌نمایش، ظاهر فعلی را حفظ می‌کنند.</string>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="NiagramDialogBookmarks">نشانک‌های این گفتگو</string>
+    <string name="NiagramRemoveDialogBookmarks">حذف نشانک‌های این گفتگو</string>
+    <string name="NiagramRemoveDialogBookmarksConfirm">نشانک‌های معمولی و محلی این گفتگو حذف شوند؟ نشانک‌های گفتگوهای دیگر و رسانه‌های محافظت‌شده یا ناپدیدشونده حفظ می‌شوند. پیام‌های گفتگو تغییری نمی‌کنند.</string>
+</resources>

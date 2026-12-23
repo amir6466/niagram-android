@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_xf_emoji_sticker_static_title">Send a static sticker?</string>
+    <string name="niagram_xf_emoji_sticker_static_confirm">This video emoji will be converted to a static sticker using its first frame. Animation will not be sent.</string>
+</resources>

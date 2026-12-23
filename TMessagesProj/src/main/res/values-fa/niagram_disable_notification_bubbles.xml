@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramDisableNotificationBubbles">غیرفعال کردن حباب اعلان‌ها</string>
+    <string name="NiagramDisableNotificationBubblesInfo">اعلان‌های این حساب نمایش داده می‌شوند و برایشان حباب ساخته نمی‌شود.</string>
+</resources>

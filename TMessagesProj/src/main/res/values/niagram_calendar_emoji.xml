@@ -1,0 +1,5 @@
+<resources><string name="BiftorEmojiSize">Emoji size</string>
+    <string name="BiftorEmojiPreview">"Adjust emoji's %1$s size"</string>
+    <string name="BiftorVerticalAlignmentBottom">Emoji bottom alignment</string>
+    <string name="BiftorAlwaysUsePersianCalendar">Always use Persian calendar</string>
+    </resources>

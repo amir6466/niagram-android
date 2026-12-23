@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramXfAccountCodeTitle">Account passcode</string>
+    <string name="NiagramXfPanicCodeTitle">Emergency logout code</string>
+    <string name="NiagramXfAccountCodeInfo">This separate code protects entry to the selected account after app lock or restart. It does not replace your main app passcode. Use your main passcode to change or remove it. Changing or removing the main app passcode invalidates this code.</string>
+    <string name="NiagramXfPanicCodeInfo">Choose the accounts to log out when this separate emergency code is entered on the app lock screen. This performs normal logout and its local cleanup, including local wallet data. The code never opens the app. Remote session revocation depends on the network. Changing the main app passcode invalidates this code.</string>
+    <string name="NiagramXfHideLockedAccount">Hide this account while its entry code is locked</string>
+    <string name="NiagramXfNewCode">New separate code</string>
+    <string name="NiagramXfRepeatCode">Repeat the code</string>
+    <string name="NiagramXfEnterAccountCode">Account entry code</string>
+    <string name="NiagramXfManageAccountCode">Manage with main passcode</string>
+    <string name="NiagramXfPanicEnableConfirm">Enable emergency logout for these accounts? Entering the emergency code on the app lock screen will log them out and run normal local cleanup, including local wallet data. This does not delete your Telegram accounts. No logout occurs while saving this setting.</string>
+    <string name="NiagramXfPanicDisableConfirm">Remove emergency logout protection for these configured accounts? This only removes the local emergency code.</string>
+    <string name="NiagramXfCodeCollision">Choose a different code. This code is already used for another unlock purpose.</string>
+    <string name="NiagramXfCodeError">The code was not accepted or could not be saved. Check the repeated code and try again. Codes must contain 4 digits when the main app uses a PIN, or 4 to 128 characters when it uses a password.</string>
+    <string name="NiagramXfCodeRetry">Wait before trying the account code again.</string>
+    <string name="NiagramXfSendWithPangu">Send with Pangu spacing</string>
+    <string name="NiagramXfSendWithoutPangu">Send without Pangu spacing</string>
+</resources>

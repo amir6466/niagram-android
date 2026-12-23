@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramKeepAttachmentCameraZoom">Keep attachment camera zoom</string>
+    <string name="NiagramKeepAttachmentCameraZoomInfo">Retain the current zoom when the in-app attachment camera resumes after a capture or after you close its preview.</string>
+</resources>

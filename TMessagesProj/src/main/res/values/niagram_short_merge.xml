@@ -1,0 +1,5 @@
+<resources><string name="BiftorMergeMsgsIntoOne">Merge my messages</string>
+    <string name="BiftorMergeMsgsIntoOneSub">Concatenate text messages sent in a row to not flood and annoy others.</string>
+    <string name="BiftorMergeMsgsTime">Merging time limit</string>
+    <string name="BiftorMergeMsgsChars">Message chars limit</string>
+    </resources>

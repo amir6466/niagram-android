@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_show_forwarded_message_date">نمایش تاریخ اصلی پیام‌های فورواردشده</string>
+    <string name="niagram_forwarded_date_short_title">فوروارد</string>
+</resources>

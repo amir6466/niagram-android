@@ -1,0 +1,8 @@
+<resources>
+  <string name="BiftorDirectChatsReset">Reset Direct Chats</string>
+  <string name="BiftorSetAsDirectChats">Set as Direct Chats</string>
+  <string name="BiftorDisplayDirectChats">Display Direct Chats at</string>
+  <string name="BiftorDisplayDirectChatsSide">Sidebar</string>
+  <string name="BiftorDisplayDirectChatsTab">Tabs</string>
+  <string name="BiftorDisplayDirectChatsSideTab">Sidebar and tabs</string>
+</resources>

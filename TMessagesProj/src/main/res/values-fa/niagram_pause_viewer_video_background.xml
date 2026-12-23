@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramPauseViewerVideoBackground">مکث ویدیو در نمایشگر رسانه هنگام خروج</string>
+    <string name="NiagramPauseViewerVideoBackgroundInfo">هنگام قفل صفحه یا رفتن برنامه به پس‌زمینه، ویدیو مکث می‌کند. اگر به همان ویدیو در برنامهٔ باز برگردی، پخش ادامه می‌یابد.</string>
+</resources>

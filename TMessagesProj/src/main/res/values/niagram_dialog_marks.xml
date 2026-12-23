@@ -1,0 +1,5 @@
+<resources>
+    <string name="NiagramDialogBookmarks">Bookmarks in This Chat</string>
+    <string name="NiagramRemoveDialogBookmarks">Remove Bookmarks in This Chat</string>
+    <string name="NiagramRemoveDialogBookmarksConfirm">Remove ordinary local bookmarks in this chat? Other chats and protected or disappearing media bookmarks are kept. Chat messages are unchanged.</string>
+</resources>

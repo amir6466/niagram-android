@@ -1,0 +1,8 @@
+<resources><string name="BiftorButtonsCat">دکمه ها</string>
+    <string name="BiftorHideChannelMuteButton">مخفی کردن دکمه بی صدا یا با صدا کردن کانال ها</string>
+    <string name="BiftorContextMenuCat">منوی زمینه</string>
+    <string name="BiftorHideChatPreViewClearButton">مخفی کردن دکمه پاک کردن تاریخچه چت</string>
+    <string name="BiftorHideChatPreViewClearButtonSub">مخفی کردن دکمه پاک کردن تاریخچه برای پیام های ذخیره شده, گروه ها و کانال های خودتون</string>
+    <string name="BiftorHideChatPreViewDeleteButton">مخفی کردن دکمه پاک کردن چت</string>
+    <string name="BiftorHideChatPreViewDeleteButtonSub">مخفی کردن دکمه پاک کردن چت برای پیام های ذخیره شده, گروه ها و کانال های خودتون</string>
+    </resources>

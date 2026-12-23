@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramOwnDeleteReview">Review all my messages in this chat</string>
+    <string name="NiagramOwnDeleteTitle">Delete my messages</string>
+    <string name="NiagramOwnDeleteCount">Delete %1$d messages you sent in «%2$s»?\n\n%3$s</string>
+    <string name="NiagramOwnDeleteThisAccount">This affects only your account.</string>
+    <string name="NiagramOwnDeleteEveryone">This affects everyone in the chat.</string>
+    <string name="NiagramOwnDeleteSkipped">%1$d ineligible messages will be kept.</string>
+    <string name="NiagramOwnDeleteEmpty">No eligible outgoing messages were found in this chat.</string>
+    <string name="NiagramOwnDeleteUnverified">The complete list could not be verified. Try again from the chat.</string>
+    <string name="NiagramOwnDeleteChanged">The list changed. Review the count again before deleting.</string>
+    <string name="NiagramOwnDeleteWorking">Waiting for the server to confirm deletion…</string>
+    <string name="NiagramOwnDeleteStop">Stop after this batch</string>
+    <string name="NiagramOwnDeleteComplete">The server accepted the deletion request for %1$d messages.</string>
+    <string name="NiagramOwnDeletePartial">The server accepted deletion requests covering %1$d of %2$d messages. The remaining messages have no confirmation.</string>
+    <string name="NiagramOwnDeleteScanning">Checking your messages… Scanned: %1$d · Eligible: %2$d</string>
+    <string name="NiagramOwnDeleteWorkingCount">Deleting messages… Confirmed: %1$d of %2$d</string>
+    <string name="NiagramOwnDeleteTimeout">The server took too long to respond. Please check your connection and try again.</string>
+    <string name="NiagramOwnDeleteFloodWait">Telegram asked to wait %1$d seconds before searching again.</string>
+    <string name="NiagramOwnDeleteInexactNote">Note: Telegram returned a partial or history-scanned view; if more messages remain, run the review again.</string>
+    <string name="NiagramOwnDeleteChoiceBody">Found your outgoing messages in «%1$s»:\n• Delete for you: %2$d\n• Delete for everyone (within Telegram limit): %3$d</string>
+    <string name="NiagramOwnDeleteBtnEveryone">Everyone (%1$d)</string>
+    <string name="NiagramOwnDeleteBtnMe">For me (%1$d)</string>
+</resources>

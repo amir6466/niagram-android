@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="niagram_xf_open_map_provider">Interactive map provider</string>
+  <string name="niagram_xf_open_dns">DNS resolver</string>
+  <string name="niagram_xf_open_push">Push service</string>
+</resources>

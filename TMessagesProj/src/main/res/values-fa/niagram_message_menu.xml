@@ -1,0 +1,5 @@
+<resources><string name="BiftorMsgContextMenu">شخصی سازی منوی پیام ها</string>
+    <string name="BiftorMsgContextMenuSub">بر روی ایکون انتخاب همه لمس طولانی کنید تا به حالت اولیه باز گردد</string>
+    <string name="BiftorSortMsgContextMenu">مرتب کردن منوی پیام ها</string>
+    <string name="BiftorSelectAll">انتخاب همه</string>
+    </resources>

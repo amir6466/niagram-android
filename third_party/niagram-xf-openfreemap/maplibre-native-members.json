@@ -1,0 +1,47 @@
+[
+  {
+    "path": "jni/",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "jni/arm64-v8a/",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "jni/arm64-v8a/libmaplibre.so",
+    "bytes": 10521768,
+    "sha256": "38a10c49d15e685a2890b766d8ea03a5e6ac3be2a189267115f3ac43492b0f74"
+  },
+  {
+    "path": "jni/armeabi-v7a/",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "jni/armeabi-v7a/libmaplibre.so",
+    "bytes": 7622144,
+    "sha256": "6d183e0cb998eb9402a218010def16ef1f8f85512d28f86dc44eb8cc57fbdd0b"
+  },
+  {
+    "path": "jni/x86/",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "jni/x86/libmaplibre.so",
+    "bytes": 10572996,
+    "sha256": "0e26299f9afb81336f84388edea8da1e7f2f342f1957bd849c61159804680c6e"
+  },
+  {
+    "path": "jni/x86_64/",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "jni/x86_64/libmaplibre.so",
+    "bytes": 10820168,
+    "sha256": "ec051e9ca9dbab4edc7cc3b47ee9fd16e629d37c6effa9791a392124c011bdb9"
+  }
+]

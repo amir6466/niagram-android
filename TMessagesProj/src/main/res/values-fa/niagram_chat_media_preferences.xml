@@ -1,0 +1,9 @@
+<resources><string name="BiftorSendConfirmCat">تایید فرستادن</string>
+    <string name="BiftorConfirmToSendVoice">تایید قبل از فرستادن پیام صوتی</string>
+    <string name="BiftorConfirmToSendRoundVideo">تایید قبل از فرستادن پیام ویدویی</string>
+    <string name="BiftorEnableCameraAttachMenu">نمایش دوربین در منوی پیوست</string>
+    <string name="BiftorEnableAutoDownloadNextMedia">دانلود خودکار رسانه بعدی</string>
+    <string name="EnableSwipeLeftReply">کشیدن به چپ برای جواب دادن</string>
+    <string name="DisableSwipeBack">غیرفعال کردن برگشت با کشیدن به راست</string>
+    <string name="DisableSwipeBackSub">اگر شما از کشیدن به راست برای هدایت پیام استفاده می کنید شاید نیاز داشته باشید این گزینه را فعال کنید برای جلوگیری از برگشت به عقب ناخواسته در زمان کشیدن به راست</string>
+    </resources>

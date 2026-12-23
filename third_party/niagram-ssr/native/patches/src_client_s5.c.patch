@@ -1,0 +1,232 @@
+--- a/src/client/s5.c
++++ b/src/client/s5.c
+@@ -25,11 +25,7 @@
+ #include <stdint.h>
+ #include <stdlib.h>  /* abort() */
+ #include <string.h>  /* memset() */
+-#if defined(_MSC_VER)
+-#include <winsock2.h> /* ntohs */
+-#else
+-#include <netinet/in.h>  /* ntohs */
+-#endif // defined(_MSC_VER)
++
+ 
+ enum s5_stage {
+     s5_stage_version,
+@@ -77,7 +73,7 @@
+ }
+ 
+ void s5_ctx_release(struct s5_ctx *cx) {
+-    free(cx);
++    if(cx){volatile unsigned char *secret=(volatile unsigned char*)cx;size_t count=sizeof(*cx);while(count--)*secret++=0;free(cx);}
+ }
+ 
+ enum s5_result s5_parse(struct s5_ctx *cx, uint8_t **data, size_t *size) {
+@@ -86,7 +82,7 @@
+     uint8_t c;
+     size_t i;
+     size_t n;
+-    uint8_t port[2 + 1] = { 0 };
++
+ 
+     p = *data;
+     n = *size;
+@@ -105,6 +101,7 @@
+             break;
+ 
+         case s5_stage_nmethods:
++            if(c==0){result=s5_result_bad_cmd;goto out;}
+             cx->arg0 = 0;
+             cx->arg1 = (uint32_t)c;  /* Number of bytes to read. */
+             cx->stage = s5_stage_methods;
+@@ -143,6 +140,7 @@
+             break;
+ 
+         case s5_stage_auth_pw_userlen:
++            if(c==0){result=s5_result_bad_cmd;goto out;}
+             cx->arg0 = 0;
+             cx->userlen = c;
+             cx->stage = s5_stage_auth_pw_username;
+@@ -160,6 +158,7 @@
+             break;
+ 
+         case s5_stage_auth_pw_passlen:
++            if(c==0){result=s5_result_bad_cmd;goto out;}
+             cx->arg0 = 0;
+             cx->passlen = c;
+             cx->stage = s5_stage_auth_pw_password;
+@@ -205,6 +204,7 @@
+             break;
+ 
+         case s5_stage_req_reserved:
++            if(c!=0){result=s5_result_bad_cmd;goto out;}
+             cx->stage = s5_stage_req_atyp;
+             break;
+ 
+@@ -233,12 +233,14 @@
+             break;
+ 
+         case s5_stage_req_atyp_host:
++            if(c==0){result=s5_result_bad_cmd;goto out;}
+             cx->arg1 = (uint32_t)c;
+             cx->stage = s5_stage_req_daddr;
+             break;
+ 
+         case s5_stage_req_daddr:
+             if (cx->arg0 < cx->arg1) {
++                if(cx->atyp==s5_atyp_host&&(c<=32||c==127)){result=s5_result_bad_atyp;goto out;}
+                 cx->daddr[cx->arg0] = c;
+                 cx->arg0 += 1;
+             }
+@@ -249,22 +251,14 @@
+             break;
+ 
+         case s5_stage_req_dport0:
+-            port[0] = c;
+-            cx->stage = s5_stage_req_dport1;
+-            break;
+-
++            cx->dport=(uint16_t)((uint16_t)c<<8);
++            cx->stage=s5_stage_req_dport1;
++            break;
+         case s5_stage_req_dport1:
+-            port[1] = c;
+-#if !defined(_MSC_VER)
+-#pragma GCC diagnostic push
+-#pragma GCC diagnostic ignored "-Wstrict-aliasing"
+-#endif // _MSC_VER
+-            cx->dport = (uint16_t) ntohs(*(uint16_t *)port);
+-#if !defined(_MSC_VER)
+-#pragma GCC diagnostic pop
+-#endif // _MSC_VER
+-            cx->stage = s5_stage_dead;
+-            result = s5_result_exec_cmd;
++            cx->dport=(uint16_t)(cx->dport|c);
++            if(cx->dport==0){result=s5_result_bad_cmd;goto out;}
++            cx->stage=s5_stage_dead;
++            result=s5_result_exec_cmd;
+             goto out;
+ 
+         case s5_stage_dead:
+@@ -330,6 +324,37 @@
+     return "Unknown error.";
+ }
+ 
++
++/* Niagram owns RFC1929 verification; parser byte state remains the pinned upstream implementation. */
++bool niagram_s5_verify_password(struct s5_ctx *cx,const uint8_t *user,size_t user_length,const uint8_t *password,size_t password_length){
++    size_t i;unsigned int different;
++    if(!cx||!user||!password||!user_length||user_length>255||!password_length||password_length>255)return false;
++    different=(unsigned int)(cx->userlen^user_length)|(unsigned int)(cx->passlen^password_length);
++    for(i=0;i<255;i++){different|=(unsigned int)(cx->username[i]^(i<user_length?user[i]:0));different|=(unsigned int)(cx->password[i]^(i<password_length?password[i]:0));}
++    {volatile uint8_t *u=cx->username,*p=cx->password;for(i=0;i<sizeof(cx->username);i++)u[i]=0;for(i=0;i<sizeof(cx->password);i++)p[i]=0;}
++    cx->userlen=0;cx->passlen=0;return different==0;
++}
++
++
++/* Exact-size, alignment-independent packaging shared by production and core-only host contracts. */
++uint8_t *s5_address_package_create(const struct s5_ctx *parser,void*(*allocator)(size_t),size_t *size){
++    size_t address_length,total,at=0;uint8_t *out;
++    if(size)*size=0;
++    if(!parser||!allocator||parser->stage!=s5_stage_dead||!parser->dport)return NULL;
++    switch(parser->atyp){case s5_atyp_ipv4:address_length=4;break;case s5_atyp_ipv6:address_length=16;break;case s5_atyp_host:address_length=parser->arg1;if(!address_length||address_length>255)return NULL;break;default:return NULL;}
++    total=1+(parser->atyp==s5_atyp_host?1:0)+address_length+2;
++    out=(uint8_t*)allocator(total);if(!out)return NULL;
++    out[at++]=(uint8_t)parser->atyp;if(parser->atyp==s5_atyp_host)out[at++]=(uint8_t)address_length;
++    memcpy(out+at,parser->daddr,address_length);at+=address_length;out[at++]=(uint8_t)(parser->dport>>8);out[at++]=(uint8_t)parser->dport;
++    if(size)*size=at;return out;
++}
++uint8_t *s5_connect_response_package(const struct s5_ctx *parser,void*(*allocator)(size_t),size_t *size){
++    uint8_t *out;if(size)*size=0;
++    if(!parser||!allocator||parser->stage!=s5_stage_dead||!parser->dport)return NULL;
++    out=(uint8_t*)allocator(10);if(!out)return NULL;memset(out,0,10);out[0]=5;out[3]=1;if(size)*size=10;return out;
++}
++
++#if !defined(NIAGRAM_SSR_PARSER_CORE_ONLY)
+ #include "sockaddr_universal.h"
+ uint8_t * s5_build_udp_assoc_package(bool allow, const char *addr_str, int port, void*(*allocator)(size_t size), size_t *size) {
+     uint8_t *buf;
+@@ -376,77 +401,6 @@
+     }
+     if (size) {
+         *size = buf_len;
+-    }
+-    return buf;
+-}
+-
+-uint8_t * s5_address_package_create(const struct s5_ctx *parser, void*(*allocator)(size_t size), size_t *size) {
+-    uint8_t *buffer, *iter;
+-    uint8_t len;
+-
+-    assert(parser);
+-    assert(allocator);
+-    if (parser==NULL || allocator==NULL) {
+-        return NULL;
+-    }
+-
+-    buffer = (uint8_t *) allocator(0x100);
+-    memset(buffer, 0, 0x100);
+-    iter = buffer;
+-
+-    iter[0] = (uint8_t)parser->atyp;
+-    iter++;
+-
+-    switch (parser->atyp) {
+-    case s5_atyp_ipv4:  // IPv4
+-        memcpy(iter, parser->daddr, sizeof(struct in_addr));
+-        iter += sizeof(struct in_addr);
+-        break;
+-    case s5_atyp_ipv6:  // IPv6
+-        memcpy(iter, parser->daddr, sizeof(struct in6_addr));
+-        iter += sizeof(struct in6_addr);
+-        break;
+-    case s5_atyp_host:
+-        len = (uint8_t)strlen((char *)parser->daddr);
+-        iter[0] = len;
+-        iter++;
+-        memcpy(iter, parser->daddr, len);
+-        iter += len;
+-        break;
+-    default:
+-        assert(0);
+-        break;
+-    }
+-    *((unsigned short *)iter) = htons(parser->dport);
+-    iter += sizeof(unsigned short);
+-
+-    if (size) {
+-        *size = iter - buffer;
+-    }
+-
+-    return buffer;
+-}
+-
+-uint8_t * s5_connect_response_package(const struct s5_ctx *parser, void*(*allocator)(size_t size), size_t *size) {
+-    uint8_t *buf, *addr_pkg;
+-    size_t addr_size = 0;
+-    assert(parser);
+-    assert(allocator);
+-    addr_pkg = s5_address_package_create(parser, &malloc, &addr_size);
+-    buf = (uint8_t *)allocator(3 + addr_size + 1);
+-    memset(buf, 0, 3 + addr_size + 1);
+-    buf[0] = 5;  // Version.
+-    buf[1] = 0;  // Success.
+-    buf[2] = 0;  // Reserved.
+-#if 0
+-    memcpy(buf + 3, addr_pkg, addr_size);
+-#else
+-    assert(addr_size >= 7);
+-    buf[3] = 1;  addr_size = 7; /* to fit a Privoxy bug. sadly */
+-#endif
+-    free(addr_pkg);
+-    if (size) {
+-        *size = addr_size + 3;
+     }
+     return buf;
+ }
+@@ -527,3 +481,5 @@
+     } while (false);
+     return result;
+ }
++
++#endif /* NIAGRAM_SSR_PARSER_CORE_ONLY */

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramDeletedRemoveLocal">Remove saved copy from this device</string>
+    <string name="NiagramDeletedInlineMore">Load older deleted messages</string>
+</resources>

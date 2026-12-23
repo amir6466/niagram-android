@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramLauncherWeather">Weather</string>
+    <string name="NiagramLauncherClock">Clock</string>
+    <string name="NiagramLauncherCalculator">Calculator</string>
+    <string name="NiagramLauncherCustomShortcut">Home-screen shortcut with a custom name</string>
+    <string name="NiagramLauncherIdentityHelp">Weather, Clock and Calculator change the launcher icon and its preset label; they still open Niagram. The app name in Android Settings stays Niagram. A custom name creates a separate home-screen shortcut after your launcher confirms it.</string>
+    <string name="NiagramLauncherShortcutHelp">Enter a name of up to 40 characters. The shortcut uses the currently selected icon and opens Niagram, without choosing an account or chat. Your launcher may shorten the name or add an app badge. This does not rename the app in Android Settings or the app drawer.</string>
+    <string name="NiagramLauncherShortcutName">Shortcut name</string>
+    <string name="NiagramLauncherShortcutRequest">Ask launcher to add</string>
+    <string name="NiagramLauncherShortcutRequested">Request sent to your launcher. Confirm there to add the shortcut.</string>
+    <string name="NiagramLauncherShortcutUnavailable">This launcher does not support adding a shortcut here. Android 8 or later and a compatible launcher are required.</string>
+    <string name="NiagramLauncherShortcutInvalid">Use 1–40 visible characters on one line. Persian and other RTL names are supported.</string>
+    <string name="NiagramLauncherShortcutFailed">The launcher could not accept the request. No shortcut was confirmed.</string>
+</resources>

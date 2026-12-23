@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramHidePhotoCounter">Hide photo counter</string>
+    <string name="NiagramHidePhotoCounterInfo">Hide the position and total count shown over photos in the media viewer.</string>
+</resources>

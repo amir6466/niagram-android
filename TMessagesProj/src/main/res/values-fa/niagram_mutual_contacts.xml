@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramMutualContacts">مخاطبان دوطرفه</string>
+    <string name="NiagramMutualContactsInfoTitle">دربارهٔ مخاطبان دوطرفه</string>
+    <string name="NiagramMutualContactConfirmed">مخاطب دوطرفه با تأیید تلگرام</string>
+    <string name="NiagramMutualContactUnknown">وضعیت دوطرفه نامشخص</string>
+    <string name="NiagramMutualContactsEmpty">در اطلاعات فعلی مخاطبان، مخاطب دوطرفه‌ای تأیید نشده است.</string>
+    <string name="NiagramMutualContactsInfo">این فهرست از وضعیت رسمی تلگرام برای مخاطبان موجود همین حساب استفاده می‌کند. ↔ یعنی تلگرام دوطرفه‌بودن را تأیید کرده است. ? یعنی اطلاعات کامل در دسترس نیست. نبودن علامت ثابت نمی‌کند که فرد شمارهٔ شما را ذخیره نکرده است. این فیلتر شماره‌ای را جست‌وجو یا وارد نمی‌کند. برای دیدن همه به صفحهٔ مخاطبان برگردید.</string>
+</resources>

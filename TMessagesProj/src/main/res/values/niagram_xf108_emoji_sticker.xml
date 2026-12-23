@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_xf_SendLockedCustomEmojiAsSticker">Send locked emoji as static stickers</string>
+    <string name="niagram_xf_SendLockedCustomEmojiAsSticker_info">For non-Premium accounts, eligible locked WEBP emoji are resized into a new 512-pixel static sticker. Video emoji require confirmation to send a static first frame. Downloads may be needed; unsupported or failed conversion sends nothing. TGS, Saved Messages and group-granted emoji keep native behavior. Premium emoji in text stay locked.</string>
+</resources>

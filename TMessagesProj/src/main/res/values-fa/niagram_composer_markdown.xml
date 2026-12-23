@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramDisableComposerMarkdown">غیرفعال‌کردن مارک‌داون خودکار</string>
+    <string name="NiagramDisableComposerMarkdownInfo">نشانه‌های تایپ‌شدهٔ مارک‌داون به‌شکل متن ارسال می‌شوند. قالب‌بندی منوی متن حفظ می‌شود.</string>
+    <string name="NiagramSendWithMarkdown">ارسال با مارک‌داون</string>
+    <string name="NiagramSendWithoutMarkdown">ارسال بدون مارک‌داون</string>
+</resources>

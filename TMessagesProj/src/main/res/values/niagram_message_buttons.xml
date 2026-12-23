@@ -1,0 +1,10 @@
+<resources><string name="BiftorShowDirectSaveToCloud">Show save message button in chat</string>
+    <string name="BiftorShowDirectEdit">Show edit button in chat</string>
+    <string name="BiftorShowDirectShare">Show direct share button in chat</string>
+    <string name="SaveToCloud">Save to cloud</string>
+    <string name="SaveToCloudAlert">Save with or without quotation?</string>
+    <string name="BiftorSaveToCloudDefaultAction">Quoting when saving message</string>
+    <string name="BiftorSaveToCloudAskAlways">Always ask</string>
+    <string name="BiftorSaveWithQuot">With quote</string>
+    <string name="BiftorSaveWithOutQuot">Without quote</string>
+    </resources>

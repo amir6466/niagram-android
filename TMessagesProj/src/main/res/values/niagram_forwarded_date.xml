@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_show_forwarded_message_date">Show the original date on forwarded messages</string>
+    <string name="niagram_forwarded_date_short_title">Forwarded</string>
+</resources>

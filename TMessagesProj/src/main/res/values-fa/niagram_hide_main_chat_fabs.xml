@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramHideMainChatFabs">پنهان‌کردن دکمه‌های شناور گفتگوها</string>
+    <string name="NiagramHideMainChatFabsInfo">دکمه‌های پیام جدید و دوربین استوری را در فهرست اصلی گفتگوها پنهان می‌کند.</string>
+</resources>

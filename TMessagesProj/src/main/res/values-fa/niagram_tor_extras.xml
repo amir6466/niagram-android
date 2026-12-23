@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramTorConnectOnNotification">اتصال تور با دریافت اعلان</string>
+    <string name="NiagramTorAddTile">افزودن تور به تنظیمات سریع</string>
+    <string name="NiagramTorTileUnlock">برای تغییر تور قفل نیاگرام را باز کنید</string>
+    <string name="NiagramTorAnotherTransport">شدوساکس فعال است</string>
+    <string name="NiagramTorNotificationAndTileInfo">با روشن‌بودن این گزینه، پوش معتبر یا اعلان پیام ورودی تازه می‌تواند هنگام اتصال تلگرام، تور را دوباره وصل کند. حساب جاری، قفل برنامه و تنظیم وی‌پی‌ان رعایت می‌شود. اندروید ممکن است شروع سرویس در پس‌زمینه را محدود کند. کاشی تور را از بخش ویرایش تنظیمات سریع اضافه کنید؛ در اندروید ۱۳ به بعد، دکمهٔ بالا هم در دسترس است.</string>
+</resources>

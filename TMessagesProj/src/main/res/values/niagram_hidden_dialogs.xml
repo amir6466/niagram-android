@@ -1,0 +1,8 @@
+<resources><string name="BiftorAddToHiddenChat">Add to hidden chat</string>
+    <string name="BiftorDeleteHiddenChats">Delete from hidden chat</string>
+    <string name="BiftorHiddenChats">Hidden chats</string>
+    <string name="BiftorHiddenChatsButton">Hidden chats button</string>
+    <string name="BiftorHiddenChatsButtonNewMessages">Long press on floating button</string>
+    <string name="BiftorHiddenChatsButtonOpenDrawer">Long press on menu button</string>
+    <string name="BiftorRemoveHiddenChatsFromSearch">Remove hidden chats from search</string>
+    </resources>

@@ -1,0 +1,11 @@
+<resources><string name="BiftorChatBotButton">Bot button action</string>
+    <string name="BiftorChatBotShow">Bot commands ( / )</string>
+    <string name="BiftorReplaceBotWithMentionBtn">Mention group member ( @ )</string>
+    <string name="BiftorChatBotHide">Hide</string>
+    <string name="BiftorUserMentionListLongTap">Mention list long press</string>
+    <string name="BiftorUserMentionListLongTapSub">Action by long press on a name in drop-down list after typing @ in group.</string>
+    <string name="BiftorUserMentionInsertName">Insert mention by name</string>
+    <string name="BiftorUserMentionInsertCustomName">Editing mention popup</string>
+    <string name="BiftorCustomUserMention">Custom user mention</string>
+    <string name="BiftorCustomUserMentionName">Enter user name</string>
+    </resources>

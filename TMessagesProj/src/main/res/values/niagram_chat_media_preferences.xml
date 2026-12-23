@@ -1,0 +1,9 @@
+<resources><string name="BiftorSendConfirmCat">Sending confirmation</string>
+    <string name="BiftorConfirmToSendVoice">Voice messages</string>
+    <string name="BiftorConfirmToSendRoundVideo">Video messages</string>
+    <string name="BiftorEnableCameraAttachMenu">Enable camera in attach panel</string>
+    <string name="BiftorEnableAutoDownloadNextMedia">Auto download next media</string>
+    <string name="EnableSwipeLeftReply">Swipe left to reply</string>
+    <string name="DisableSwipeBack">Disable swipe back</string>
+    <string name="DisableSwipeBackSub">If you are using Swipe right to forward you may need to enable this option, to disable unwanted close chats when swipe right</string>
+    </resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramHidePremiumSettings">Hide Premium in Settings</string>
+    <string name="NiagramHideHelpSettings">Hide Help in Settings</string>
+</resources>

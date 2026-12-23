@@ -1,0 +1,8 @@
+<resources><string name="BiftorAddToHiddenChat">مخفی کردن این چت</string>
+    <string name="BiftorDeleteHiddenChats">حذف کردن از چت های مخفی</string>
+    <string name="BiftorHiddenChats">چت های مخفی</string>
+    <string name="BiftorHiddenChatsButton">دکمه دسترسی به چت های مخفی</string>
+    <string name="BiftorHiddenChatsButtonNewMessages">لمس طولانی بر روی دکمه پیام جدید</string>
+    <string name="BiftorHiddenChatsButtonOpenDrawer">لمس طولانی بر روی دکمه منوی کشویی</string>
+    <string name="BiftorRemoveHiddenChatsFromSearch">پاک کردن چت مخفی شده از جستجو</string>
+    </resources>

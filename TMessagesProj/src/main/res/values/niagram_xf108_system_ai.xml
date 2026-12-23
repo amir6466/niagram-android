@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_xf_UseSystemAiService">System AI actions</string>
+    <string name="niagram_xf_UseSystemAiService_info">Adds a System AI action for selected text and downloaded ordinary photos on supported HyperOS and ColorOS devices. Only a tap sends the selection to the installed system app. Protected content is excluded.</string>
+    <string name="niagram_xf_system_ai_action">System AI</string>
+</resources>

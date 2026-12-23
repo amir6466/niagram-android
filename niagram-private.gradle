@@ -1,0 +1,34 @@
+// Read existing owner-managed files. Never copy values or private keys into source control.
+def ownerWorkspace = rootProject.file(providers.gradleProperty('niagramOwnerWorkspace').getOrElse('../..'))
+def privateApiFile = new File(ownerWorkspace, 'outputs/Niagram/app/niagram.local.properties')
+def firebaseFile = new File(ownerWorkspace, 'work/google-message-notifications/private/google-services.json')
+if (!privateApiFile.isFile() || !firebaseFile.isFile()) {
+    throw new GradleException('Niagram local API / Firebase inputs are missing')
+}
+def api = new Properties()
+privateApiFile.withInputStream { api.load(it) }
+def apiId = api.getProperty('TELEGRAM_API_ID', '')
+def apiHash = api.getProperty('TELEGRAM_API_HASH', '')
+if (!(apiId ==~ /[1-9][0-9]*/) || !(apiHash ==~ /[0-9a-fA-F]{32}/)) {
+    throw new GradleException('Niagram local API inputs failed format validation')
+}
+def firebase = new groovy.json.JsonSlurper().parse(firebaseFile)
+def client = firebase.client.find { it.client_info.android_client_info.package_name == 'org.niagram.messenger.classic' }
+if (client == null) throw new GradleException('Niagram Firebase package does not match')
+def values = [
+    google_app_id: client.client_info.mobilesdk_app_id,
+    gcm_defaultSenderId: firebase.project_info.project_number,
+    project_id: firebase.project_info.project_id,
+    google_storage_bucket: firebase.project_info.storage_bucket,
+    google_api_key: client.api_key[0].current_key,
+    google_crash_reporting_api_key: client.api_key[0].current_key
+]
+def webClient = client.oauth_client?.find { it.client_type == 3 }
+if (webClient != null) values.default_web_client_id = webClient.client_id
+android.defaultConfig {
+    buildConfigField 'int', 'NIAGRAM_API_ID', apiId
+    buildConfigField 'String', 'NIAGRAM_API_HASH', groovy.json.JsonOutput.toJson(apiHash)
+    values.each { key, value ->
+        if (value != null && !value.toString().isEmpty()) resValue 'string', key, value.toString()
+    }
+}

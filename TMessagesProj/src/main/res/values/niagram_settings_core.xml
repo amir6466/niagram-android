@@ -1,0 +1,27 @@
+<resources><string name="BiftorAbout">Info</string>
+    <string name="BiftorAppearance">View</string>
+    <string name="BiftorChatListCat">Chat list</string>
+    <string name="BiftorHideSponsorProxy">Hide sponsor</string>
+    <string name="BiftorHideSponsorProxySub">Hide proxy sponsor from chat list</string>
+    <string name="BiftorChatting">Chat</string>
+    <string name="BiftorDisableVoiceProximitySensor">Disable proximity sensor</string>
+    <string name="BiftorDisableVoiceProximitySensorSub">Disable proximity sensor when audio is playing</string>
+    <string name="BiftorDrawerShowNameType">Name row</string>
+    <string name="BiftorDrawerShowPhoneType">Phone number row</string>
+    <string name="BiftorHide">Hide</string>
+    <string name="BiftorHideOffAccounts">Hide disabled</string>
+    <string name="BiftorHideOffAccountsSub">Do not show disabled accounts in the list</string>
+    <string name="BiftorKeepScreenOn">Keep screen on</string>
+    <string name="BiftorKeepScreenOnSub">Restrict screen from being off when the app is open.</string>
+    <string name="BiftorMain">Main</string>
+    <string name="BiftorName">Name</string>
+    <string name="BiftorOthersCat">Other</string>
+    <string name="BiftorPhone">Phone</string>
+    <string name="BiftorShowTabsAtBottom">Show at bottom</string>
+    <string name="BiftorShowTabsAtTop">Show at top</string>
+    <string name="BiftorSidebarCat">Sidebar</string>
+    <string name="BiftorTabsStyle">Tab Style</string>
+    <string name="BiftorUserId">Telegram ID</string>
+    <string name="BiftorUserName">Username (if exist)</string>
+    <string name="BiftorUserPhotoAsProfileCellBG">Use avatar as background</string>
+    </resources>

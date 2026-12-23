@@ -1,0 +1,5 @@
+<resources><string name="BiftorAdsHideFor">این تبلیغ با دیدن شما به مدت %s، مخفی میشود</string>
+    <string name="BiftorAdsTypeAdMob">AdMob</string>
+    <string name="BiftorAdsTitle">BGram Ads</string>
+    <string name="BiftorAdsSubTitle">با تماشای تبلیغ، از بیگرام حمایت کنید</string>
+    </resources>

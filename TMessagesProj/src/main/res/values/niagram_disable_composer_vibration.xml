@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramDisableComposerVibration">Disable composer vibration</string>
+    <string name="NiagramDisableComposerVibrationInfo">Silence vibration from controls and errors in the message composer.</string>
+</resources>

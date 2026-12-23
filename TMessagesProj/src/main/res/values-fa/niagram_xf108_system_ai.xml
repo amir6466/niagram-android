@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_xf_UseSystemAiService">گزینه‌های هوش مصنوعی سیستم</string>
+    <string name="niagram_xf_UseSystemAiService_info">در دستگاه‌های پشتیبانی‌شدهٔ HyperOS و ColorOS، گزینهٔ هوش مصنوعی سیستم را برای متن انتخاب‌شده و عکس عادیِ دانلودشده اضافه می‌کند. فقط با لمس این گزینه، محتوا به برنامهٔ نصب‌شدهٔ سیستم داده می‌شود. محتوای محافظت‌شده شامل نمی‌شود.</string>
+    <string name="niagram_xf_system_ai_action">هوش مصنوعی سیستم</string>
+</resources>

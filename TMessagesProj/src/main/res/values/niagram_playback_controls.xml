@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramDoubleTapVideoSkip">Double-tap video skip</string>
+    <string name="NiagramVideoSkip5Seconds">5 seconds</string>
+    <string name="NiagramVideoSkip10Seconds">10 seconds</string>
+    <string name="NiagramVideoSkip15Seconds">15 seconds</string>
+    <string name="NiagramVideoSkip30Seconds">30 seconds</string>
+    <string name="NiagramKeepVideoMutedOnVolumeKey">Keep video muted when changing volume</string>
+    <string name="NiagramSkipNextTrackPreloadOnRepeat">Skip preloading the next song while repeating one</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramHideDividers">پنهان‌کردن جداکننده‌ها</string>
+    <string name="NiagramFabShape">شکل دکمهٔ شناور</string>
+    <string name="NiagramFabRoundedSquare">مربع گوشه‌گرد</string>
+</resources>

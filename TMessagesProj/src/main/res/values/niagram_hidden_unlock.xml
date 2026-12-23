@@ -1,0 +1,4 @@
+<resources><string name="FingerprintHelp">Touch sensor</string>
+    <string name="FingerprintInfo">Confirm fingerprint to continue</string>
+    <string name="FingerprintNotRecognized">Fingerprint not recognized. Try again.</string>
+    </resources>

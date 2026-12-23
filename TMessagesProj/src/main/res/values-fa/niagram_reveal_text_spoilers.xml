@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramRevealTextSpoilers">نمایش مستقیم متن اسپویلر</string>
+    <string name="NiagramRevealTextSpoilersInfo">متن پنهان‌شده با اسپویلر را در پیام‌ها و کپشن‌های معمولی نشان بده.</string>
+</resources>

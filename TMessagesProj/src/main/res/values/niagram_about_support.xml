@@ -1,0 +1,19 @@
+<resources><string name="BGramChangeLog">ChangeLog</string>
+    <string name="BGramOfficialChannel">Official channel</string>
+    <string name="BGramOfficialChannelSub">BGram news and updates</string>
+    <string name="BGramOfficialGroups">Official Supporting Groups</string>
+    <string name="BGramOfficialGroupsAR">Arabic</string>
+    <string name="BGramOfficialGroupsEN">English</string>
+    <string name="BGramOfficialGroupsES">Spanish</string>
+    <string name="BGramOfficialGroupsFA">Persian</string>
+    <string name="BGramOfficialGroupsIT">Italian</string>
+    <string name="BGramOfficialGroupsRU">Russian</string>
+    <string name="BGramOfficialGroupsSub">All bug reports and ideas are welcome.</string>
+    <string name="BGramOfficialGroupsUZ">Uzbek</string>
+    <string name="BGramRateApp">Rate app</string>
+    <string name="BGramRateAppSub">If you like the app, we appreciate your high score on Google Play. In case of any problems, before giving a low score, feel free to ask a question in the official group.</string>
+    <string name="BiftorAppCredits">Credits</string>
+    <string name="BiftorAppCreditsSub">Credits to who helped for making this application</string>
+    <string name="BiftorAppHintsSub">Video guide and action list by clicking on interface elements.</string>
+    <string name="BiftorSupport">Support</string>
+    <string name="niagram_support_version">Niagram</string><string name="niagram_support_unavailable">This support resource could not be loaded. Please try again later.</string><string name="niagram_support_original_store">This opens the original BGram listing on Google Play. Niagram does not currently have a Google Play listing.</string></resources>

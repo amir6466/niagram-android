@@ -1,0 +1,3 @@
+<resources><string name="BiftorChangeDrawerMenuToAvatar">Show avatar on menu</string>
+    <string name="BiftorChangeDrawerMenuToAvatarSub">Show current account avatar on sidebar menu button</string>
+    </resources>

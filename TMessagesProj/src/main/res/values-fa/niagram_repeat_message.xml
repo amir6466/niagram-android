@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="NiagramRepeatMessage">تکرار پیام</string>
+  <string name="NiagramRepeatText">متن پیام</string>
+  <string name="NiagramRepeatCount">تعداد پیام‌ها</string>
+  <string name="NiagramRepeatDelay">فاصلهٔ پیام‌ها (ثانیه)</string>
+  <string name="NiagramRepeatHelp">همین متن در گفتگوی فعلی تکرار می‌شود. توقف، تکرارهای باقی‌مانده را لغو می‌کند؛ پیام‌های ارسال‌شده باقی می‌مانند.</string>
+  <string name="NiagramRepeatStart">شروع</string>
+  <string name="NiagramRepeatStop">توقف</string>
+  <string name="NiagramRepeatProgress">%1$d از %2$d پیام ارسال شد</string>
+  <string name="NiagramRepeatInvalid">متن، تعداد ۱ تا ۱۰٬۰۰۰ پیام و فاصلهٔ ۱ تا ۸۶٬۴۰۰ ثانیه را وارد کن. طول متن باید در حد یک پیام معمولی باشد.</string>
+  <string name="NiagramRepeatUnavailable">تکرار متن در وضعیت فعلی ارسال در دسترس نیست.</string>
+  <string name="NiagramRepeatStopped">تکرار به‌دلیل تغییر وضعیت ارسال یا خطای یک پیام متوقف شد.</string>
+</resources>

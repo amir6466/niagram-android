@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramRestrictedRoot">Selected chats</string>
+    <string name="NiagramRestrictedReadOnly">Restricted access · read only</string>
+    <string name="NiagramRestrictedUnlockFull">Unlock full access</string>
+    <string name="NiagramRestrictedRefresh">Refresh messages</string>
+    <string name="NiagramRestrictedRetry">Could not load. Tap to retry.</string>
+    <string name="NiagramRestrictedChat">Selected chat</string>
+    <string name="NiagramRestrictedSending">Sending…</string>
+    <string name="NiagramRestrictedSent">Sent</string>
+    <string name="NiagramRestrictedWait">Please wait before sending again.</string>
+    <string name="NiagramRestrictedUnknown">Delivery is unconfirmed. Check the chat before sending again.</string>
+    <string name="NiagramRestrictedSendUnavailable">Could not send. Check your connection and chat permissions.</string>
+    <string name="NiagramRestrictedEndCall">End the current call before using restricted access.</string>
+</resources>

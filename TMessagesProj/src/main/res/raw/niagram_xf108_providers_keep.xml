@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/niagram_xf_open_map_provider,@string/niagram_xf_open_dns,@string/niagram_xf_open_push" />

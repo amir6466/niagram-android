@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramXray">V2Ray (VMess / VLESS / Trojan)</string>
+    <string name="NiagramXrayImport">واردکردن لینک V2Ray</string>
+    <string name="NiagramXrayProfile">پروفایل مشترک اتصال</string>
+    <string name="NiagramXrayNoProfile">وارد نشده</string>
+    <string name="NiagramXrayProfileUnavailable">خواندن پروفایل ذخیره‌شدهٔ V2Ray ممکن نشد</string>
+    <string name="NiagramXrayEnable">اتصال با V2Ray</string>
+    <string name="NiagramXrayStatus">وضعیت</string>
+    <string name="NiagramXrayConnected">اتصال محلی آماده است</string>
+    <string name="NiagramXrayStarting">در حال شروع</string>
+    <string name="NiagramXrayStopping">در حال توقف</string>
+    <string name="NiagramXrayFailed">اتصال متوقف شده است</string>
+    <string name="NiagramXrayOff">خاموش</string>
+    <string name="NiagramXrayStop">توقف</string>
+    <string name="NiagramXrayStopOnClose">توقف پس از بستن نیاگرام از برنامه‌های اخیر</string>
+    <string name="NiagramXrayRunAsService">اجرا به‌صورت سرویس پیش‌زمینه</string>
+    <string name="NiagramXrayInfo">لینک vmess://، vless:// یا trojan:// خود را وارد کنید و سپس اتصال را روشن کنید. لینک‌های TCP/TLS، وب‌سوکت، gRPC و XHTTP پشتیبانی می‌شوند. برای VLESS می‌توان از REALITY روی TCP، gRPC و XHTTP هم استفاده کرد. بررسی گواهی همیشه فعال است. پروفایل و اتصال میان حساب‌های نیاگرام مشترک‌اند. پیش از شروع، تور یا شدوساکس را متوقف کنید. سرویس پیش‌زمینه اتصال را مستقل از صفحهٔ برنامه نگه می‌دارد؛ گزینهٔ توقف هنگام بستن، جداگانه حذف از برنامه‌های اخیر را کنترل می‌کند.</string>
+    <string name="NiagramXrayImportFirst">ابتدا یک لینک معتبر V2Ray وارد کنید.</string>
+    <string name="NiagramXrayInvalid">این لینک V2Ray معتبر نیست.</string>
+    <string name="NiagramXrayUnsupported">روش انتقال، رمزنگاری یا گزینهٔ امنیتی این لینک پشتیبانی نمی‌شود. غیرفعال‌کردن بررسی گواهی پشتیبانی نمی‌شود.</string>
+    <string name="NiagramXrayStoreFailed">ذخیرهٔ رمزگذاری‌شدهٔ پروفایل اتصال انجام نشد.</string>
+    <string name="NiagramXrayStopBeforeImport">پیش از واردکردن لینک دیگر، اتصال فعلی V2Ray را متوقف کنید.</string>
+    <string name="NiagramXrayOtherTransport">پیش از اتصال با V2Ray، تور و شدوساکس را متوقف کنید.</string>
+    <string name="NiagramXrayDelete">حذف اتصال ذخیره‌شده</string>
+    <string name="NiagramXrayDeleteConfirm">پروفایل مشترک V2Ray از همهٔ حساب‌های نیاگرام حذف شود؟</string>
+    <string name="NiagramXrayBlockedByVpn">به‌دلیل تنظیم پروکسی، هنگام فعال‌بودن VPN غیرفعال است</string>
+    <string name="NiagramXrayActive">اتصال V2Ray فعال است. پیش از شروع اتصال محلی دیگر، آن را متوقف کنید.</string>
+    <string name="NiagramXrayTestRoute">آزمون دسترسی به تلگرام با این پروکسی</string>
+    <string name="NiagramXrayTestingRoute">در حال بررسی دسترسی به تلگرام از طریق پروکسی…</string>
+    <string name="NiagramXrayRouteReachable">تلگرام از طریق پروکسی پاسخ داد</string>
+    <string name="NiagramXrayRouteUnreachable">پروکسی محلی راه افتاد، اما تلگرام از این مسیر پاسخ نداد</string>
+</resources>

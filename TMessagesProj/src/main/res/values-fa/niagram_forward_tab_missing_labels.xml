@@ -1,0 +1,5 @@
+<resources><string name="All">همه</string>
+    <string name="Channels">کانال ها</string>
+    <string name="BiftorTabsFitToScreen">فیت کردن تب های فوروارد به اندازه صفحه</string>
+    <string name="BiftorTabsFitToScreenSub">اگر شما این آپشن را فعال کنید نمیتوانید تب ها را در وسط قرار دهید.</string>
+    </resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramRestrictedRoot">گفتگوهای انتخاب‌شده</string>
+    <string name="NiagramRestrictedReadOnly">دسترسی محدود · فقط مشاهده</string>
+    <string name="NiagramRestrictedUnlockFull">بازکردن دسترسی کامل</string>
+    <string name="NiagramRestrictedRefresh">تازه‌کردن پیام‌ها</string>
+    <string name="NiagramRestrictedRetry">بارگیری انجام نشد. برای تلاش دوباره لمس کنید.</string>
+    <string name="NiagramRestrictedChat">گفتگوی انتخاب‌شده</string>
+    <string name="NiagramRestrictedSending">در حال ارسال…</string>
+    <string name="NiagramRestrictedSent">ارسال شد</string>
+    <string name="NiagramRestrictedWait">پیش از ارسال دوباره کمی صبر کنید.</string>
+    <string name="NiagramRestrictedUnknown">تحویل پیام تأیید نشده است. پیش از ارسال دوباره، گفتگو را بررسی کنید.</string>
+    <string name="NiagramRestrictedSendUnavailable">ارسال انجام نشد. اتصال و مجوز ارسال در گفتگو را بررسی کنید.</string>
+    <string name="NiagramRestrictedEndCall">پیش از ورود با دسترسی محدود، تماس جاری را پایان دهید.</string>
+</resources>

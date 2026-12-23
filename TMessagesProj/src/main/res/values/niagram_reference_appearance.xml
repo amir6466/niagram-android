@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramAvatarCorners">Avatar corners</string>
+    <string name="NiagramAvatarCornerSharp">Sharp</string>
+    <string name="NiagramAvatarCornerRound">Round</string>
+    <string name="NiagramAvatarCornerSharpBadge">SHARP</string>
+    <string name="NiagramAvatarCornerRoundBadge">ROUND</string>
+    <string name="NiagramUnifiedAvatarCorners">Unified corner radius</string>
+    <string name="NiagramUnifiedAvatarCornersInfo">Topic groups will use the same avatar shape as chat messages.</string>
+    <string name="NiagramAppearanceDialogs">Dialogs</string>
+    <string name="NiagramCenterDialogTitle">Use Centered Title</string>
+    <string name="NiagramFolderNameAsTitle">Use Folder Name as Title</string>
+    <string name="NiagramUserNicknameAsTitle">Use User Nickname as Title</string>
+    <string name="NiagramCustomDialogTitle">Custom Title</string>
+    <string name="NiagramSortDialogsByUnread">Sort by Unread</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramDisableGreetingSticker">غیرفعال کردن استیکر خوشامدگویی</string>
+    <string name="NiagramDisableGreetingStickerInfo">پیشنهاد استیکر خوشامدگویی را در گفتگوهای خالی پنهان می‌کند.</string>
+</resources>

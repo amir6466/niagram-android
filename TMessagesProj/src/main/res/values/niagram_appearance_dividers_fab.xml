@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramHideDividers">Hide dividers</string>
+    <string name="NiagramFabShape">Floating button shape</string>
+    <string name="NiagramFabRoundedSquare">Rounded square</string>
+</resources>

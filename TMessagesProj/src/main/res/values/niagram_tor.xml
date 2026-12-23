@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramTor">Tor connection</string>
+    <string name="NiagramTorEnable">Use Tor for Niagram</string>
+    <string name="NiagramTorStatus">Status</string>
+    <string name="NiagramTorOff">Off</string>
+    <string name="NiagramTorStarting">Connecting to Tor…</string>
+    <string name="NiagramTorConnected">Connected to Tor</string>
+    <string name="NiagramTorStopping">Stopping Tor…</string>
+    <string name="NiagramTorInterrupted">Tor interrupted; messages remain waiting</string>
+    <string name="NiagramTorStop">Stop Tor</string>
+    <string name="NiagramTorRetry">Retry Tor connection</string>
+    <string name="NiagramTorStopRestore">Stop and restore previous connection</string>
+    <string name="NiagramTorInfo">Tor applies to the proxy connection of all Niagram accounts. Stopping restores the previous connection. If Tor is interrupted, messages wait until Retry or Stop.</string>
+    <string name="NiagramTorRequiresAndroid7">Tor requires Android 7 or later.</string>
+    <string name="NiagramTorRestoreFailed">Previous connection could not be restored; try Stop again</string>
+    <string name="NiagramTorDrawerLabel">Use Tor</string>
+    <string name="NiagramTorReplaceDrawer">Replace Proxy with Tor in the side menu</string>
+    <string name="NiagramTorReplaceDrawerInfo">Tap to start or stop Tor. Hold to open Tor settings.</string>
+    <string name="NiagramTorDirect">Direct</string>
+    <string name="NiagramTorConnectionMethod">Connection method</string>
+    <string name="NiagramTorBlockedByVpn">Tor is off while your VPN is active</string>
+</resources>

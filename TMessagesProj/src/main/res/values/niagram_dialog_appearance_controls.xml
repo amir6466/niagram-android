@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_group_composer_hint">Show group name in the message field</string>
+    <string name="niagram_always_show_downloads">Always show Downloads shortcut</string>
+    <string name="niagram_photo_default_hd">Start photo selection in HD</string>
+</resources>

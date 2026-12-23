@@ -1,0 +1,4 @@
+<resources><string name="niagram_move_format_panel">Move formatting panel</string><string name="EnableCustomMarkDown">Advanced formatting</string>
+    <string name="EnableCustomMarkDownSub">Extended formatting panel when you select text.</string>
+    <string name="BiftorCustomUserMentionId">Enter user ID</string>
+    </resources>

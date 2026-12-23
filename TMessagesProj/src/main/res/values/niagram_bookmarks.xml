@@ -1,0 +1,7 @@
+<resources><string name="BiftorSetMarkOnMsg">Add bookmark</string>
+    <string name="BiftorRemoveMarkedMsg">Remove bookmark</string>
+    <string name="BiftorShowInChat">Show in chat</string>
+    <string name="BiftorUpdateMarkMessages">Update bookmarks</string>
+    <string name="BiftorRemoveAllMarkedMsg">Remove all bookmarks</string>
+    <string name="BiftorRemoveAllMarkedMsgConfirm">Are you sure you want to remove all bookmarks?</string>
+    </resources>

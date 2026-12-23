@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_group_composer_hint">نمایش نام گروه در کادر پیام</string>
+    <string name="niagram_always_show_downloads">نمایش همیشگی میان‌بر دانلودها</string>
+    <string name="niagram_photo_default_hd">کیفیت پیش‌فرض HD برای عکس‌ها</string>
+</resources>

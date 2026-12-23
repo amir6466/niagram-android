@@ -1,0 +1,5 @@
+<resources><string name="BiftorAdsHideFor">Watch this to hide for %s</string>
+    <string name="BiftorAdsTypeAdMob">AdMob</string>
+    <string name="BiftorAdsTitle">BGram Ads</string>
+    <string name="BiftorAdsSubTitle">Support BGram by watching an ad</string>
+    </resources>

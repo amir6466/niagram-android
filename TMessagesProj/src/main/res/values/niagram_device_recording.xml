@@ -1,0 +1,11 @@
+<resources><string name="BiftorSetTabletMode">Tablet mode</string>
+    <string name="BiftorSetTabletModeAuto">Auto</string>
+    <string name="BiftorSetTabletModeAlwaysTablet">Always tablet (landscape)</string>
+    <string name="BiftorSetTabletModeAlwaysPhone">Always phone (portrait)</string>
+    <string name="BiftorDisablePerformanceDetection">Ignore device performance</string>
+    <string name="BiftorDisablePerformanceDetectionSub">Enable blur in chat and extra animations in unsupported devices. May cause performance issues.</string>
+    <string name="BiftorAudioBitrate">Voice messages bitrate</string>
+    <string name="BiftorBitrateKbps">%s Kbps</string>
+    <string name="BiftorVoiceEnhancements">Voice messages enhancements</string>
+    <string name="BiftorVoiceEnhancementsSub">Noise Suppression and voice normalization</string>
+    </resources>

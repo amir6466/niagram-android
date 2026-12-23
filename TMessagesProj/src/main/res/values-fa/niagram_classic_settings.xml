@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="BiftorSortAccounts">مرتب کردن حساب ها</string>
+    <string name="BiftorLongClickSetDefault">بر روی آن لمس طولانی کنید تا به حالت اولیه باز گردد</string>
+    <string name="BiftorLongClickOnEachOneToReset">بر روی هر کدام لمس طولانی کنید تا به حالت اولیه بازگردد</string>
+    <string name="BiftorRestoredToDef">به تظیمات اولیه بازگشت.</string>
+</resources>

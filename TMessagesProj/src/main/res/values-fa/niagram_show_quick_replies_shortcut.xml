@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramShowQuickRepliesShortcut">نمایش پاسخ سریع در فرمان‌های بات</string>
+    <string name="NiagramShowQuickRepliesShortcutInfo">اگر این حساب پاسخ سریع دارد، میانبر / را در گفتگوهای خصوصی نشان بده.</string>
+</resources>

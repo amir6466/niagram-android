@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_local_pin">سنجاق کردن در این دستگاه</string>
+    <string name="niagram_local_unpin">برداشتن سنجاق از این دستگاه</string>
+</resources>

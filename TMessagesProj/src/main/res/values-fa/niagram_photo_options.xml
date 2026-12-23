@@ -1,0 +1,4 @@
+<resources><string name="BiftorFullWidthMsgs">تمام عرض کردن عکس ها</string>
+    <string name="BiftorFullWidthThreshold">تنظیم اندازه تصاویر</string>
+    <string name="BiftorSendingPhotoQuality">تنظیم کیفیت عکس های ارسالی</string>
+    </resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_xf_inapp_notification_title">اتصال پس‌زمینهٔ نیاگرام</string>
+    <string name="niagram_xf_inapp_notification_text">اتصال پس‌زمینه فعال است. برای باز کردن نیاگرام لمس کنید.</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramConfirmInlineLinks">Ask before opening inline links</string>
+    <string name="NiagramConfirmInlineLinksInfo">Confirm before opening a link from a bot message button, including Telegram links.</string>
+</resources>

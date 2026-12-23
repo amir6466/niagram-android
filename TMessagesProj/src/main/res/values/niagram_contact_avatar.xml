@@ -1,0 +1,3 @@
+<resources><string name="BiftorOpenAvatarPhoto">Open avatar by tap</string>
+    <string name="BiftorOpenAvatarPhotoSub">Open photo when tap on avatar in contacts and group members list.</string>
+    </resources>

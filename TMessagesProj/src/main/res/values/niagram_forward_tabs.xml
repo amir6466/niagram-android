@@ -1,0 +1,15 @@
+<resources><string name="niagram_forward_tabs">Forward tabs</string><string name="Users">Users</string>
+    <string name="AllGroups">All groups</string>
+    <string name="AdminGroups">Admin groups</string>
+    <string name="OwnGroups">Own groups</string>
+    <string name="OwnChannels">Own channels</string>
+    <string name="Bots">Bots</string>
+    <string name="AllAdmins">All admins</string>
+    <string name="Secrets">Secrets</string>
+    <string name="BiftorForwardTabStyle">Forward tab style</string>
+    <string name="BiftorForwardTabStyleNormal">Normal</string>
+    <string name="BiftorForwardTabStyleFolders">Folders</string>
+    <string name="BiftorForwardTabStyleHide">Hide</string>
+    <string name="BiftorNumberOfVisibleTabs">Number of visible tabs</string>
+    <string name="SetAsDefaultTab">Set as default tab</string>
+    </resources>

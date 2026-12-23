@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramAskBeforeSendingBotCommand">Ask Before Sending Bot Command</string>
+    <string name="NiagramBotCommandConfirmTitle">Send Bot Command?</string>
+    <string name="NiagramBotCommandConfirmText">Send the command %1$s?</string>
+</resources>

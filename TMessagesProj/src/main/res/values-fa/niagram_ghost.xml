@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramGhostControls">گزینه‌های حالت روح</string>
+    <string name="NiagramGhostLocked">قفل‌شده</string>
+    <string name="NiagramGhostRead">خوانده‌نشده نگه‌داشتن پیام‌ها</string>
+    <string name="NiagramGhostStoryRead">نفرستادن رسید بازدید استوری</string>
+    <string name="NiagramGhostOnline">ارسال‌نکردن وضعیت آنلاین</string>
+    <string name="NiagramGhostTyping">ارسال‌نکردن وضعیت تایپ</string>
+    <string name="NiagramGhostOffline">آفلاین‌شدن خودکار</string>
+    <string name="NiagramGhostInteract">خواندن هنگام تعامل</string>
+    <string name="NiagramGhostInteractInfo">پس از ارسال موفق متن، رسانه، فوروارد یا واکنش در گفتگوی خصوصی، گروه یا کانال معمولی، رسید خواندن فقط برای پیام‌های از قبل مشاهده‌شده فرستاده می‌شود. پیام‌های زمان‌بندی‌شده، موضوع‌دار، محرمانه و زمان‌دار پوشش داده نمی‌شوند.</string>
+    <string name="NiagramGhostSchedule">زمان‌بندی خودکار پیام‌های خصوصی</string>
+    <string name="NiagramGhostScheduleInfo">از صف زمان‌بندی تلگرام برای متن، عکس، ویدئو، فایل و پیام صوتی معمولی در گفتگوهای خصوصی موجود استفاده می‌کند. زمان پس از آپلود تازه می‌شود. رسانهٔ نیمه‌کاره پس از راه‌اندازی دوباره به تلاش مجدد نیاز دارد؛ پیام‌های محرمانه، زمان‌دار و ویژه پوشش داده نمی‌شوند.</string>
+    <string name="NiagramGhostSilent">ارسال بی‌صدا</string>
+    <string name="SendWithSound">ارسال با صدا</string>
+    <string name="NiagramGhostSilentNever">هرگز</string>
+    <string name="NiagramGhostSilentAlways">همیشه</string>
+    <string name="NiagramGhostSilentWhenActive">فقط در حالت روح</string>
+    <string name="NiagramGhostStoryAlert">هشدار پیش از دیدن استوری</string>
+    <string name="NiagramGhostStoryViewTitle">پیش از دیدن استوری</string>
+    <string name="NiagramGhostStoryViewMessage">با روشن‌بودن گزینهٔ استوری در حالت روح، این برنامه رسید بازدید را نمی‌فرستد. واکنش یا پاسخ ممکن است بازدیدت را آشکار کند.</string>
+    <string name="NiagramGhostStoryLikeTitle">به این استوری واکنش بدهی؟</string>
+    <string name="NiagramGhostStoryLikeMessage">واکنش ممکن است بازدیدت از این استوری را آشکار کند.</string>
+    <string name="NiagramGhostReset">بازنشانی حالت روح</string>
+    <string name="NiagramGhostResetInfo">گزینه‌ها و قفل‌های حالت روح این حساب به حالت پیش‌فرض برگردند؟ رسیدهای ثبت‌شده در تلگرام باقی می‌مانند.</string>
+    <string name="NiagramLoginCodeGuard">لغو خودکار کدهای ورود</string>
+    <string name="NiagramLoginCodeGuardOn">روشن</string>
+    <string name="NiagramLoginCodeGuardOff">خاموش</string>
+    <string name="NiagramLoginCodeGuardConfirm">کدهایی که خودت برای ورود درخواست می‌کنی هم باطل می‌شوند. برای ورود به دستگاه جدید، اول این گزینه را خاموش کن.</string>
+    <string name="NiagramLoginCodeWaiting">روشن، منتظر کد جدید</string>
+    <string name="NiagramLoginCodePending">در انتظار لغو کد</string>
+    <string name="NiagramLoginCodeConfirmed">آخرین لغو تأیید شد</string>
+    <string name="NiagramLoginCodeRejected">آخرین لغو رد شد</string>
+    <string name="NiagramLoginCodeNetworkError">خطای اتصال در آخرین لغو</string>
+    <string name="NiagramLoginCodeServerError">خطای سرور در آخرین لغو</string>
+    <string name="NiagramLoginCodeRateLimited">محدودیت زمانی در آخرین لغو</string>
+</resources>

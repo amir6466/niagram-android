@@ -1,0 +1,16 @@
+<resources><string name="QuickBarCat">Quick bar</string>
+    <string name="ShowQuickBar">Enable quick bar</string>
+    <string name="VerticalQuickBar">Vertical quick bar</string>
+    <string name="CenterQuickBarButton">Center quick bar button</string>
+    <string name="DoNotCloseQuickBar">"Don't close quick bar"</string>
+    <string name="AlwaysBackToMain">Always back to main screen</string>
+    <string name="HideQuickBarOnScroll">Hide when scrolling</string>
+    <string name="ShowMembersOnQuickBar">Show members in groups</string>
+    <string name="BiftorQuickBarClickAction">Avatar click action</string>
+    <string name="BiftorQuickBarLongClickAction">Avatar long press action</string>
+    <string name="BiftorQuickBarLongClickActionOnMembersList">Group members long press action</string>
+    <string name="BiftorMention">Mention</string>
+    <string name="ShowUserMessages">Show user messages</string>
+    <string name="ShowUserMedia">Show user media</string>
+    <string name="NiagramChooseAction">Ask on long press</string><string name="Favorites">Favorites</string>
+    </resources>

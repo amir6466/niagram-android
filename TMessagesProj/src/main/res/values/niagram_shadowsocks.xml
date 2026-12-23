@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramShadowsocks">Shadowsocks</string>
+    <string name="NiagramShadowsocksImport">Import Shadowsocks link</string>
+    <string name="NiagramShadowsocksProfile">Connection profile</string>
+    <string name="NiagramShadowsocksNoProfile">Not imported</string>
+    <string name="NiagramShadowsocksEnable">Connect with Shadowsocks</string>
+    <string name="NiagramShadowsocksStatus">Status</string>
+    <string name="NiagramShadowsocksConnected">Local connection ready</string>
+    <string name="NiagramShadowsocksStarting">Starting</string>
+    <string name="NiagramShadowsocksStopping">Stopping</string>
+    <string name="NiagramShadowsocksFailed">Connection interrupted</string>
+    <string name="NiagramShadowsocksOff">Off</string>
+    <string name="NiagramShadowsocksStop">Stop</string>
+    <string name="NiagramShadowsocksStopOnClose">Stop when removing Niagram from recent apps</string>
+    <string name="NiagramShadowsocksRunAsService">Run as a foreground service</string>
+    <string name="NiagramShadowsocksInfo">Import your ss:// connection link. With foreground service enabled, Android shows a connection notification and keeps the transport separate from the app’s screen. When disabled, the connection stays bound to Niagram’s process; Home and camera transitions do not stop it, but Android may end it with the app process. The stop-on-close option separately controls removal from recent apps.</string>
+    <string name="NiagramShadowsocksImportFirst">Import a valid Shadowsocks link for this account first.</string>
+    <string name="NiagramShadowsocksInvalid">This Shadowsocks link is invalid.</string>
+    <string name="NiagramShadowsocksUnsupported">This cipher or plugin is not supported by the included connection engine.</string>
+    <string name="NiagramShadowsocksStoreFailed">The encrypted connection profile could not be saved.</string>
+    <string name="NiagramShadowsocksStopBeforeImport">Stop the current Shadowsocks connection before importing another link.</string>
+    <string name="NiagramShadowsocksOtherTransport">Stop Tor before connecting with Shadowsocks.</string>
+    <string name="NiagramShadowsocksDelete">Remove saved connection</string>
+    <string name="NiagramShadowsocksDeleteConfirm">Remove this account’s saved Shadowsocks connection?</string>
+    <string name="NiagramShadowsocksBlockedByVpn">Disabled by the proxy policy while VPN is active</string>
+</resources>

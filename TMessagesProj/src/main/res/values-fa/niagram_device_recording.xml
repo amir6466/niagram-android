@@ -1,0 +1,11 @@
+<resources><string name="BiftorSetTabletMode">تنظیم وضعیت تبلت</string>
+    <string name="BiftorSetTabletModeAuto">خودکار</string>
+    <string name="BiftorSetTabletModeAlwaysTablet">همیشه تبلت</string>
+    <string name="BiftorSetTabletModeAlwaysPhone">همیشه معمولی</string>
+    <string name="BiftorDisablePerformanceDetection">غیرفعال کردن تشخیص عملکرد خودکار</string>
+    <string name="BiftorDisablePerformanceDetectionSub">تاری در چت و انیمیشن های اضافی را در دستگاه های پشتیبانی نشده فعال کنید. ممکن است باعث مشکلات عملکردی شود.</string>
+    <string name="BiftorAudioBitrate">بیت ریت پیام صوتی</string>
+    <string name="BiftorBitrateKbps">%s Kbps</string>
+    <string name="BiftorVoiceEnhancements">بهبودهای پیام صوتی</string>
+    <string name="BiftorVoiceEnhancementsSub">حذف نویز و بهبود صدا</string>
+    </resources>

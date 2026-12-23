@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramHideOwnPhone">Hide my phone numbers in the app</string>
+    <string name="NiagramHideOwnPhoneInfo">Hide the numbers of all accounts signed in here from account headers, profiles and phone display or copy sheets. This is a local display setting. Telegram privacy rules and contact-sharing payloads keep their normal behavior.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramContactTools">ابزار مخاطبان</string>
+    <string name="NiagramContactPhoneLookup">شماره‌یاب</string>
+    <string name="NiagramContactIdLookup">آیدی‌یاب</string>
+    <string name="NiagramContactPhoneHelp">یک شمارهٔ تلفن را با قالب بین‌المللی وارد کنید. تلگرام فقط پروفایلی را برمی‌گرداند که برای این حساب قابل مشاهده باشد.</string>
+    <string name="NiagramContactIdHelp">نام کاربری عمومی یا شناسهٔ عددی کاربری را وارد کنید که این حساب از قبل می‌شناسد.</string>
+    <string name="NiagramContactIdHint">نام کاربری یا شناسهٔ عددی</string>
+    <string name="NiagramContactInvalidPhone">شماره را با علامت + و کد کشور وارد کنید.</string>
+    <string name="NiagramContactInvalidId">نام کاربری عمومی یا شناسهٔ عددی معتبر وارد کنید.</string>
+    <string name="NiagramContactNoVisibleResult">تلگرام پروفایل قابل مشاهده‌ای برنگرداند.</string>
+    <string name="NiagramContactNoKnownId">پروفایلی با این شناسه در اطلاعات محلی این حساب پیدا نشد.</string>
+    <string name="NiagramContactLookupFailed">جست‌وجو انجام نشد. پس از اتصال دوباره تلاش کنید.</string>
+    <string name="NiagramContactChanges">تغییرات مخاطبان</string>
+    <string name="NiagramContactChangesHelp">وقتی این صفحه را باز می‌کنید، نام و نام کاربری عمومی مخاطبان قابل مشاهده مقایسه می‌شود. تا ۵۰ تغییر برای این حساب روی همین دستگاه می‌ماند.</string>
+    <string name="NiagramContactChangesStart">ثبت تغییرات</string>
+    <string name="NiagramContactChangesStop">توقف ثبت و پاک‌کردن تاریخچه</string>
+    <string name="NiagramContactChangesEmpty">هنوز تغییری در مخاطبان ثبت نشده است.</string>
+    <string name="NiagramContactChangesEntry">قبلی %1$s\nجدید %2$s</string>
+</resources>

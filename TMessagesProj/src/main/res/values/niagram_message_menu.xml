@@ -1,0 +1,5 @@
+<resources><string name="BiftorMsgContextMenu">Message context menu</string>
+    <string name="BiftorMsgContextMenuSub">Long press on select all icon, for reset to default</string>
+    <string name="BiftorSortMsgContextMenu">Sort message context menu</string>
+    <string name="BiftorSelectAll">Select all</string>
+    </resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="BiftorNow">حالا هست</string>
+    <string name="BiftorOffline">آفلاین</string>
+    <string name="BiftorOnline">آنلاین</string>
+</resources>

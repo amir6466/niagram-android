@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramPersianCalendarLatinDigits">Latin digits in the Persian calendar</string>
+    <string name="NiagramPersianCalendarLatinDigitsInfo">Use 0–9 in Persian calendar dates and times. Month and weekday names stay in Persian.</string>
+</resources>

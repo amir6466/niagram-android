@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Original geometric artwork authored for Niagram; no external icon asset. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#EFF7FA" android:pathData="M54,25a29,29 0,1 1 0,58a29,29 0,1 1 0,-58Z"/>
+    <path android:fillColor="#5BC0BE" android:pathData="M52,29h4v7h-4zM52,72h4v7h-4zM29,52h7v4h-7zM72,52h7v4h-7z"/>
+    <path android:fillColor="#173C4E" android:pathData="M51,51L39,40L42,37L56,50L68,39L71,42L56,57Z"/>
+    <path android:fillColor="#E88662" android:pathData="M54,50a4,4 0,1 1 0,8a4,4 0,1 1 0,-8Z"/>
+</vector>

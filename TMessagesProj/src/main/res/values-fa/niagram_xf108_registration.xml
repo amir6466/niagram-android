@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="niagram_xf_CenterActionBarTitle">وسط‌چین‌کردن عنوان صفحهٔ اصلی</string>
+  <string name="niagram_xf_CustomTitleUserName">نام خودم در عنوان صفحهٔ اصلی</string>
+  <string name="niagram_xf_SortByUnread">مرتب‌سازی گفتگوها بر اساس خوانده‌نشده</string>
+  <string name="niagram_xf_DisableDialogsFloatingButton">پنهان‌کردن دکمه‌های شناور صفحهٔ اصلی</string>
+  <string name="niagram_xf_HideHomeSearchField">پنهان‌کردن کادر جست‌وجوی صفحهٔ اصلی</string>
+  <string name="niagram_xf_SquareFloatingButton">دکمهٔ شناور با گوشه‌های گرد</string>
+  <string name="niagram_xf_DisableBotOpenButton">پنهان‌کردن دکمهٔ بازکردن بات</string>
+  <string name="niagram_xf_MediaPreview">پیش‌نمایش رسانه در فهرست گفتگوها</string>
+  <string name="niagram_xf_TabStyleStroke">حاشیهٔ نشانگر تب انتخاب‌شده</string>
+  <string name="niagram_xf_UserAvatarsInMessagePreview">آواتار فرستنده در پیش‌نمایش پیام</string>
+  <string name="niagram_xf_DoNotUnarchiveBySwipe">غیرفعال‌کردن سوایپ خروج از بایگانی</string>
+  <string name="niagram_xf_OpenArchiveOnPull">بازشدن بایگانی با پایین‌کشیدن فهرست</string>
+  <string name="niagram_xf_HideArchive">پنهان‌کردن ردیف بایگانی از فهرست</string>
+  <string name="niagram_xf_StrokeOnViews">افکت درخشش لبه‌ها</string>
+  <string name="niagram_xf_IconReplacements_v_0">پیش‌فرض نیاگرام</string>
+  <string name="niagram_xf_IconReplacements_v_1">Solar</string>
+  <string name="niagram_xf_IconReplacements_v_2">Remix</string>
+  <string name="niagram_xf_IconReplacements">مجموعهٔ آیکن‌های رابط</string>
+  <string name="niagram_xf_open_tab_content">نمایش روی تب‌های پوشه</string>
+  <string name="niagram_xf_open_drawer_controls">گزینه‌های منوی کناری</string>
+  <string name="niagram_xf_open_main_tabs">چیدمان تب‌های پایین</string>
+  <string name="niagram_xf_open_pill_stack">کپسول‌های اطلاعات</string>
+  <string name="niagram_xf_open_general_display">نمایش نقشه و اطلاعات کاربران</string>
+</resources>

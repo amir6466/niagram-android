@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_xf_navigation_animation">Navigation animation</string>
+    <string name="niagram_xf_navigation_native">Native default</string>
+    <string name="niagram_xf_navigation_classic">Classic</string>
+    <string name="niagram_xf_navigation_spring">Spring</string>
+    <string name="niagram_xf_navigation_predictive">Predictive (Android 14+)</string>
+    <string name="niagram_xf_navigation_animation_info">Applies after fully reopening Niagram. Native default preserves current gestures, including native predictive back on Android 14 and later. Spring keeps native custom fragment transitions.</string>
+    <string name="niagram_xf_navigation_crossfade">Crossfade Spring action bars</string>
+    <string name="niagram_xf_navigation_crossfade_info">Only with Spring, after fully reopening Niagram. Standard page headers crossfade. Photo or pill headers, search, message selection, stories and previews retain their current appearance.</string>
+</resources>

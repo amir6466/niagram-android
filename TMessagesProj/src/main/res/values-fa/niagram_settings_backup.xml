@@ -1,0 +1,16 @@
+<resources>
+  <string name="BiftorBackUpAndRestoreCat">پشتیبان و بازگردانی</string>
+  <string name="BiftorBackUp">پشتیبان گیری</string>
+  <string name="BiftorRestore">بازگردانی</string>
+  <string name="BiftorRestoreToDef">بازگردانی به حالت اولیه</string>
+  <string name="BiftorBackUpGlobal">پشتیبانگیری از تنظیمات عمومی برنامه</string>
+  <string name="BiftorBackUpMain">پشتیبانگیری از تنظیمات برنامه</string>
+  <string name="BiftorBackUpFav">پشتیبانگیری از چت های مورد علاقه</string>
+  <string name="BiftorBackUpHidden">پشتیبانگیری از چت های مخفی</string>
+  <string name="BiftorBackUpUnSuccessful">پشتیبان گیری موفق نبود</string>
+  <string name="BiftorRestoreSuccessful">بازگردانی موفقیت آمیز بود</string>
+  <string name="NiagramBackupSaved">پشتیبان ذخیره شد</string>
+  <string name="NiagramBackupInvalid">خواندن یا بازگردانی پشتیبان انجام نشد. اطلاعات ورود از فایل وارد نمی‌شود.</string>
+  <string name="NiagramBackupWrongAccount">این پشتیبان متعلق به حساب دیگری است.</string>
+  <string name="NiagramBackupConfirm">روی این حساب اعمال شود؟ رمزهای قفل فعلی، وضعیت فعال‌بودن حساب‌ها و حساب‌های واردشده حفظ می‌شوند.</string>
+</resources>

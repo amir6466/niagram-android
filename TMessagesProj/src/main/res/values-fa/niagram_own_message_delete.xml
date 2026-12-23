@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramOwnDeleteReview">بررسی همهٔ پیام‌های من در این گفتگو</string>
+    <string name="NiagramOwnDeleteTitle">حذف پیام‌های من</string>
+    <string name="NiagramOwnDeleteCount">%1$d پیام ارسالی خودتان را در «%2$s» حذف می‌کنید؟\n\n%3$s</string>
+    <string name="NiagramOwnDeleteThisAccount">پیام‌ها فقط از حساب شما حذف می‌شوند.</string>
+    <string name="NiagramOwnDeleteEveryone">پیام‌ها برای همهٔ افراد گفتگو حذف می‌شوند.</string>
+    <string name="NiagramOwnDeleteSkipped">تعداد پیام‌هایی که از این عملیات کنار گذاشته شده‌اند %1$d</string>
+    <string name="NiagramOwnDeleteEmpty">پیام ارسالی قابل حذف در این گفتگو پیدا نشد.</string>
+    <string name="NiagramOwnDeleteUnverified">فهرست کامل پیام‌ها تأیید نشد. دوباره از داخل گفتگو امتحان کنید.</string>
+    <string name="NiagramOwnDeleteChanged">فهرست تغییر کرده است. پیش از حذف، تعداد پیام‌ها را دوباره بررسی کنید.</string>
+    <string name="NiagramOwnDeleteWorking">در انتظار تأیید حذف از سرور…</string>
+    <string name="NiagramOwnDeleteStop">توقف پس از این دسته</string>
+    <string name="NiagramOwnDeleteComplete">سرور درخواست حذف %1$d پیام را پذیرفت.</string>
+    <string name="NiagramOwnDeletePartial">سرور درخواست حذف %1$d پیام از %2$d پیام را پذیرفت. برای بقیهٔ پیام‌ها تأیید دریافت نشد.</string>
+    <string name="NiagramOwnDeleteScanning">در حال بررسی پیام‌های شما… بررسی‌شده: %1$d · قابل حذف: %2$d</string>
+    <string name="NiagramOwnDeleteWorkingCount">در حال حذف پیام‌ها… تأییدشده: %1$d از %2$d</string>
+    <string name="NiagramOwnDeleteTimeout">پاسخ سرور بیش از حد طول کشید. اتصال اینترنت را بررسی کنید و دوباره امتحان کنید.</string>
+    <string name="NiagramOwnDeleteFloodWait">سرور تلگرام درخواست کرد %1$d ثانیه صبر کنید و دوباره امتحان کنید.</string>
+    <string name="NiagramOwnDeleteInexactNote">توجه: تلگرام فهرست تقریبی یا تاریخچهٔ اسکن‌شده برگرداند؛ اگر پیامی باقی ماند، دوباره بررسی را اجرا کنید.</string>
+    <string name="NiagramOwnDeleteChoiceBody">پیام‌های ارسالی شما در «%1$s» پیدا شدند:\n• حذف فقط برای من: %2$d\n• حذف برای همه (در محدودهٔ مجاز تلگرام): %3$d</string>
+    <string name="NiagramOwnDeleteBtnEveryone">برای همه (%1$d)</string>
+    <string name="NiagramOwnDeleteBtnMe">فقط برای من (%1$d)</string>
+</resources>

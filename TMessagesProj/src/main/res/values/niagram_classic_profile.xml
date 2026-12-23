@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="BanFromTheGroup">BAN FROM THE GROUP</string>
+    <string name="ReportReaction">Report reaction</string>
+    <string name="ReportReactionAndBan">Ban and Report</string>
+    <string name="BiftorGroupDeleteAllMyMsgs">Delete all my messages</string>
+    <string name="BiftorAreYouSureDeletedAllMsg">Are you sure you want to delete all your messages **%1$s**?</string>
+</resources>

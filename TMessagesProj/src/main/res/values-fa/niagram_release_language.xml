@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_hide_language_suggestion">پنهان کردن پیشنهاد خودکار زبان</string>
+    <string name="niagram_hide_optional_update_prompts">پنهان کردن اعلان به‌روزرسانی اختیاری</string>
+    <string name="niagram_hide_optional_update_prompts_info">به‌روزرسانی اجباری و بررسی دستی همچنان در دسترس‌اند.</string>
+    <string name="niagram_open_release_page">بررسی نسخه‌های نیاگرام</string>
+    <string name="niagram_open_release_page_info">صفحهٔ نسخه‌ها در مرورگر باز می‌شود. مشاهدهٔ مخزن خصوصی به دسترسی گیت‌هاب نیاز دارد.</string>
+</resources>

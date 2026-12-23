@@ -1,0 +1,7 @@
+<resources><string name="BiftorAutoProxySwitching">Proxy switching</string>
+    <string name="BiftorProxySwitchingManual">Manual</string>
+    <string name="BiftorProxySwitchingPing">Auto switching by ping</string>
+    <string name="BiftorProxySwitchingPingSpeed">Auto switching by ping and speed</string>
+    <string name="BiftorProxySwitchingSpeed">Auto switching by connection speed</string>
+    <string name="BiftorProxySwitchingToBest">Auto proxy switching to best</string>
+    </resources>

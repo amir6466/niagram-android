@@ -1,0 +1,16 @@
+Niagram XF OpenFreeMap port
+
+MapLibreMapsProvider.java is adapted from public Nagram XF commit
+14a29dd81f119cb88eb91b90fcef46932ab54030 (project GPLv2 or later).
+The exact donor hash and explicit ABI/min-SDK adaptations are recorded in the manifest.
+The dedicated settings page is newly constructed for the accepted Niagram102 lineage.
+
+MapLibre Android OpenGL 13.1.0 and Java/Kotlin sources are published by MapLibre:
+https://repo.maven.apache.org/maven2/org/maplibre/gl/android-sdk-opengl/13.1.0/
+https://github.com/maplibre/maplibre-native (BSD-2-Clause; see upstream LICENSE.md).
+The SDK transitive dependencies and license/source evidence are recorded separately.
+
+Map data attribution stays visible in the actual donor provider:
+OpenFreeMap, OpenMapTiles, OpenStreetMap; satellite imagery attribution: Esri.
+No donor API key, app credentials or secret is copied. All map requests occur through
+the interactive native map page only after the user opts in; no background job is added.

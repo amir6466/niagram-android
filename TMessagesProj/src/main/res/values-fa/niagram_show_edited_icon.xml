@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramShowEditedIcon">نمایش آیکون به‌جای «ویرایش‌شده»</string>
+    <string name="NiagramShowEditedIconInfo">کنار زمان پیام ویرایش‌شده، آیکون مداد را نشان بده.</string>
+</resources>

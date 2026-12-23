@@ -1,0 +1,11 @@
+Niagram G12/G13/G19 dependency-integration supplement
+
+This supplement leaves the original reviewed stage seals unchanged. Its two build.gradle records are the canonical combined provider integration relative to frozen107 and supersede the TMessagesProj/build.gradle edits in G12/G13/G19. Apply those original feature Java/native edits while skipping their build.gradle records/hunks. Then adopt this supplement's exact Gradle contexts and DNS UI clarification.
+
+The exact five new MapLibre/Java/gestures/Timber artifacts and original publisher POMs are installed into niagram-xf-maven. DNS/dnsjava3.6.4/SLF4J1.7.36 and UP3.3.2 owned inputs are included identically. Both Niagram and TMessagesProj contain the same eight includeVersion rules. SLF4J owned POM is flattened effective runtime metadata; the original embedded POM/license remain in G12 companion.
+
+Publisher dependency deviation: MapLibre's transitive Kotlin2.2.10, annotation1.8.2, Fragment1.8.9, core-ktx1.13.1, Gson2.10.1 and OkHttp4.12.0 edges are excluded only for this provider. Existing Niagram versions are retained: stdlib2.2.21, annotation-jvm1.8.1, Fragment1.5.7, core-ktx1.16.0, Gson2.11.0 and OkHttpJVM5.3.2; the old OkHttp artifact is excluded to avoid duplicate classes. Existing interpolator1.0.0 and JetBrains annotations stay under native owners. All626 provider classes/1149 external member descriptors were inspected against the baseline. No unresolved baseline API members;146 publisher AAR R.txt fields and2 Android desugaring bootstraps remain full-link gates. This is not exact publisher runtime closure.
+
+UP's transitive Kotlin2.3.0/Tink1.20.0 edges remain scoped exclusions retaining baseline stdlib2.2.21/tink-android1.5.0. Full descriptors, independent RFC8291 ciphertext, RFC5869 vector, crypto negative/roundtrip tests and D8 checks are recorded in original G19 evidence. No global dependencies are bumped.
+
+DNS fallback: failed public/custom hostname DoH tries system DNS. If system resolution also fails, lookup returns an empty list and the native task returns null; it does not rerun default Google hostname resolution. Emergency TXT DoH failure uses native Google then Mozilla TXT recovery. Native mode0 is unchanged. No live requests/registration or Android runtime acceptance is claimed.

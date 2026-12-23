@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramHideStickerActivity">Hide sticker selection status</string>
+    <string name="NiagramHideStickerActivityHelp">Other participants will no longer see when you choose a sticker. Your typing setting stays separate.</string>
+</resources>

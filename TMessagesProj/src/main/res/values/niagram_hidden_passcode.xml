@@ -1,0 +1,13 @@
+<resources><string name="BiftorChangePasscodeInfo">"When you set up an additional passcode for hidden chats each time you want get access to hidden chats property, will ask your password. also this is general in all your accounts. 
+
+Note: if you forget the passcode, you can not open your hidden chats, you'll need to delete and reinstall the app. All secret chats will be lost."</string>
+    <string name="BiftorHiddenChatsPass">Hidden chats Passcode Lock</string>
+    <string name="BiftorPrivacyCat">Privacy</string>
+    <string name="BiftorSetPassCodeForHiddenChats">Set your hidden chat password</string>
+    <string name="EnterCurrentPasscode">Enter your current passcode</string>
+    <string name="EnterNewFirstPasscode">Enter a passcode</string>
+    <string name="PasscodeDoNotMatch">Passcodes do not match</string>
+    <string name="PasscodePIN">PIN</string>
+    <string name="PasscodePassword">Password</string>
+    <string name="ReEnterYourPasscode">Re-enter your new passcode</string>
+    </resources>

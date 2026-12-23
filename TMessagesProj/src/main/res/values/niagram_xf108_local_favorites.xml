@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_xf_local_extra_favorites">Extra favorites on this device</string>
+    <string name="niagram_xf_local_extra_favorites_info">Keeps extra favorite stickers in this account’s local cache and merges server favorites. There is no fixed count limit; available device memory and storage still apply. While on, adding or removing favorites stays on this device. Turning it off restores native server syncing and may remove local extras from the cache.</string>
+</resources>

@@ -1,0 +1,15 @@
+<resources><string name="niagram_forward_tabs">تب‌های پنجرهٔ ارسال</string><string name="Users">کاربران</string>
+    <string name="AllGroups">همه گروه ها</string>
+    <string name="AdminGroups">همه گروه هایی که ادمین هستید</string>
+    <string name="OwnGroups">گروه های خودتون</string>
+    <string name="OwnChannels">کانال های خودتون</string>
+    <string name="Bots">ربات ها</string>
+    <string name="AllAdmins">همه ادمین ها</string>
+    <string name="Secrets">شخصی ها</string>
+    <string name="BiftorForwardTabStyle">حالت تب های فوروارد</string>
+    <string name="BiftorForwardTabStyleNormal">معمولی</string>
+    <string name="BiftorForwardTabStyleFolders">پوشه ها</string>
+    <string name="BiftorForwardTabStyleHide">مخفی کردن</string>
+    <string name="BiftorNumberOfVisibleTabs">تعداد تب های قابل نمایش</string>
+    <string name="SetAsDefaultTab">انتخاب به عنوان تب پیشفرض</string>
+    </resources>

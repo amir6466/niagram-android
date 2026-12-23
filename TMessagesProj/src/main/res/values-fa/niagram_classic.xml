@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="BGramSettings">تنظیمات نیاگرام</string>
+    <string name="BiftorAppHints">نکات و راهنمایی ها</string>
+    <string name="BiftorDrawerContactAndGroup">چت ها</string>
+    <string name="BiftorMarkedMsg">پیام های علامت زده شده</string>
+    <string name="NiagramPrivateNote">یادداشت خصوصی</string>
+</resources>

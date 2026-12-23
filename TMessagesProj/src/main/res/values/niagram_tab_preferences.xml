@@ -1,0 +1,4 @@
+<resources><string name="BiftorShowFolderNameInHeader">"Show folder's name in header"</string>
+    <string name="HideTabsCounters">Hide tabs counters</string>
+    <string name="BiftorDisableChangeTabSwipe">Disable tab switching by swipe</string>
+    </resources>

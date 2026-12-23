@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramHideFeaturedGifs">Hide Featured GIFs</string>
+    <string name="NiagramHideFeaturedGifsInfo">Hide featured GIFs from the keyboard. Recent GIFs and search stay available.</string>
+</resources>

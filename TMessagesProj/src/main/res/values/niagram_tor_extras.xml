@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramTorConnectOnNotification">Connect Tor when a notification arrives</string>
+    <string name="NiagramTorAddTile">Add Tor to Quick Settings</string>
+    <string name="NiagramTorTileUnlock">Unlock Niagram to change Tor</string>
+    <string name="NiagramTorAnotherTransport">Shadowsocks is active</string>
+    <string name="NiagramTorNotificationAndTileInfo">When enabled, an authenticated push or a new incoming notification can reconnect Tor while Telegram is connecting. The current account and the app lock and VPN policy are respected. Android may restrict background service starts. Add the Tor tile from Quick Settings editing; on Android 13 or later, use the button above.</string>
+</resources>

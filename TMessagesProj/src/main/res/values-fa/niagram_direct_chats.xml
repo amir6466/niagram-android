@@ -1,0 +1,8 @@
+<resources>
+  <string name="BiftorDirectChatsReset">ریست کردن چت مستقیم</string>
+  <string name="BiftorSetAsDirectChats">انخاب به عنوان چت مستقیم</string>
+  <string name="BiftorDisplayDirectChats">نمایش چت های مستقیم در</string>
+  <string name="BiftorDisplayDirectChatsSide">منوی کشویی</string>
+  <string name="BiftorDisplayDirectChatsTab">تب</string>
+  <string name="BiftorDisplayDirectChatsSideTab">منوی کشویی و تب</string>
+</resources>

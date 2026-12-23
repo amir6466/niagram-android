@@ -1,0 +1,4 @@
+<resources><string name="BiftorId">ID </string>
+    <string name="NiagramNumericId">Numeric ID</string>
+    <string name="NiagramNumericIdWithDc">Numeric ID · Data center %1$d</string>
+</resources>

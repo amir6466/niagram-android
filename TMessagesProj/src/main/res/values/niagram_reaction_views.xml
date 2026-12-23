@@ -1,0 +1,8 @@
+<resources><string name="BiftorReactionsPosition">Reactions position</string>
+    <string name="BiftorReactionsPositionSub">Set the position of the reactions for message context menu</string>
+    <string name="BiftorReactionsPositionTop">Show at top</string>
+    <string name="BiftorReactionsPositionBottom">Show at bottom</string>
+    <string name="BiftorReactionsPositionHide">Hide</string>
+    <string name="BiftorShowViewCount">Show views in chat list</string>
+    <string name="BiftorShowViewCountSub">Show view count instead of check marks for own channels in chat list.</string>
+    </resources>

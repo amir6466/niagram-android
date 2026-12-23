@@ -1,0 +1,16 @@
+<resources><string name="BiftorFontsPickerCat">Font Picker</string>
+    <string name="BiftorEnableCustomFont">Enable custom font</string>
+    <string name="BiftorEnableSystemCustomFont">Use device system font</string>
+    <string name="BiftorSystemFontBold">Select Bold font style</string>
+    <string name="BiftorSystemFontLight">Select Light font style</string>
+    <string name="BiftorFontsPickerLight">Pick as Light font</string>
+    <string name="BiftorFontsPickerBold">Pick as Bold font</string>
+    <string name="BiftorFontsPickerItalic">Pick as Italic font</string>
+    <string name="BiftorFontsPickerMono">Pick as Mono font</string>
+    <string name="BiftorFontsReset">Reset to default font</string>
+    <string name="BiftorFontPreviewTextEn">This is your picked font if you like then set it.</string>
+    <string name="BiftorFontPreviewTextFa">این فونت انتخابی شما هست اگر مورد پسند است آن را اعمال کنید.</string>
+    <string name="BiftorFontPreviewTextAr">هذا هو الخط الذي اخترته إذا أردت ثم تعيينه.</string>
+    <string name="BiftorFontPreviewTextRu">Выберите начертания для применения шрифта.</string>
+    <string name="BiftorYouNeedToRestartApp">Restart the app to apply font changes</string>
+    </resources>

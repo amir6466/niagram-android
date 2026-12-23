@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramRelativeLastSeen">نمایش نسبی آخرین بازدید</string>
+    <string name="NiagramRelativeLastSeenInfo">آخرین بازدید کمتر از ۲۴ ساعت پیش را به‌صورت زمانی مثل «۵ دقیقه پیش» نشان می‌دهد.</string>
+</resources>

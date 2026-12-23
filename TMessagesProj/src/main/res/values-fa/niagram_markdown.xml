@@ -1,0 +1,4 @@
+<resources><string name="niagram_move_format_panel">جابجایی پنل قالب‌بندی</string><string name="EnableCustomMarkDown">فعال کردن منوی تغییر نوشته</string>
+    <string name="EnableCustomMarkDownSub">اگر دستگاه شما منوی تغییر حالت های نوشته مثل بولد کردن را نشان نمی دهد باید این قسمت را فعال کنید</string>
+    <string name="BiftorCustomUserMentionId">آی دی عددی شخص را وارد کنید</string>
+    </resources>

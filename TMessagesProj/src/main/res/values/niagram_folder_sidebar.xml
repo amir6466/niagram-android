@@ -1,0 +1,10 @@
+<resources>
+  <string name="BiftorVerticalRightSideBar">Vertical right sidebar</string>
+  <string name="BiftorVerticalRightSideRoundSize">Rounds size</string>
+  <string name="BiftorRightSideAlwaysOpen">Always open</string>
+  <string name="BiftorRightSideHideWhenScroll">Hide rounds when scroll</string>
+  <string name="BiftorTabsCenterEachTabs">Tab width</string>
+  <string name="HeaderTabCounterCountChats">Count chats instead of messages</string>
+  <string name="HeaderTabCounterCountNotMuted">Count unmuted only</string>
+  <string name="NiagramHideAllTab">Hide the All chats tab</string>
+</resources>

@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/niagram_xf_navigation_animation,@string/niagram_xf_navigation_native,@string/niagram_xf_navigation_classic,@string/niagram_xf_navigation_spring,@string/niagram_xf_navigation_predictive,@string/niagram_xf_navigation_animation_info,@string/niagram_xf_navigation_crossfade,@string/niagram_xf_navigation_crossfade_info" />

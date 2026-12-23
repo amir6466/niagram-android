@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramShowEditedIcon">Show an icon instead of “edited”</string>
+    <string name="NiagramShowEditedIconInfo">Use a pencil next to the timestamp of edited messages.</string>
+</resources>

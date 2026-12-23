@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niagram_hide_sticker_timestamp">Hide timestamps on stickers</string>
+    <string name="niagram_stop_next_voice_autoplay">Stop autoplay of the next voice message</string>
+</resources>

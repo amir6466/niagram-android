@@ -1,0 +1,4 @@
+<resources><string name="EnableSwipeRightForward">Swipe right to forward</string>
+    <string name="BiftorKeepSelectionAfterForward">Keep selection after forward</string>
+    <string name="BiftorKeepSelectionAfterForwardSub">Do not deselect messages after forwarding (for further actions with selected).</string>
+    </resources>

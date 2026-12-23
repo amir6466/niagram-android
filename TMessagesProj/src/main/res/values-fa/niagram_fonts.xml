@@ -1,0 +1,16 @@
+<resources><string name="BiftorFontsPickerCat">انتخاب فونت</string>
+    <string name="BiftorEnableCustomFont">فعال کردن فونت شخصی</string>
+    <string name="BiftorEnableSystemCustomFont">استفاده از فونت سیستم</string>
+    <string name="BiftorSystemFontBold">انتخاب فونت بولد سیستمی</string>
+    <string name="BiftorSystemFontLight">انتخاب فونت نازک سیستمی</string>
+    <string name="BiftorFontsPickerLight">انتخاب یک فونت نازک</string>
+    <string name="BiftorFontsPickerBold">انتخاب یک فونت بولد متوسط</string>
+    <string name="BiftorFontsPickerItalic">انتخاب یک فونت ایتالیک متوسط</string>
+    <string name="BiftorFontsPickerMono">انتخاب یک فونت مونو</string>
+    <string name="BiftorFontsReset">برگشت به حالت اولیه</string>
+    <string name="BiftorFontPreviewTextEn">This is your picked font if you like then set it.</string>
+    <string name="BiftorFontPreviewTextFa">این فونت انتخابی شما هست اگر مورد پسند است آن را اعمال کنید.</string>
+    <string name="BiftorFontPreviewTextAr">هذا هو الخط الذي اخترته إذا أردت ثم تعيينه.</string>
+    <string name="BiftorFontPreviewTextRu">Выберите начертания для применения шрифта.</string>
+    <string name="BiftorYouNeedToRestartApp">شما برای تغییر کردن فونت برنامه نیاز به اجرای مجدد آن دارید</string>
+    </resources>

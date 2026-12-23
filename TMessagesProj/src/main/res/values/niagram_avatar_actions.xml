@@ -1,0 +1,9 @@
+<resources><string name="BiftorDialogsAvatarDefClickAction">Chat list avatar click action</string>
+    <string name="BiftorDialogsAvatarDefLongClickAction">Chat list avatar long press action</string>
+    <string name="BiftorChatPreViewCat">Chat preview</string>
+    <string name="BiftorOpenAvatar">Open avatar</string>
+    <string name="BiftorOpenOrChat">Go to chat</string>
+    <string name="BiftorCopyUsername">Copy username</string>
+    <string name="BiftorCopiedToClipBoard">copied to clipboard</string>
+    <string name="ShowProfile">Open profile</string>
+    </resources>

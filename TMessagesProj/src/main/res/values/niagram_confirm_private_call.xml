@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramAskBeforeCalling">Ask before calling</string>
+    <string name="NiagramAskBeforeCallingInfo">Ask before placing a private voice or video call.</string>
+    <string name="NiagramConfirmPrivateVoiceCall">Start a voice call with %1$s?</string>
+    <string name="NiagramConfirmPrivateVideoCall">Start a video call with %1$s?</string>
+</resources>

@@ -1,0 +1,5 @@
+<resources><string name="BiftorForwardAsAlbum">بصورت آلبوم</string>
+    <string name="BiftorForwardIndividually">بصورت تکی</string>
+    <string name="BiftorShowForwardConfirm">نمایش پنل تایید هدایت پیام ها</string>
+    <string name="BiftorShowForwardConfirmsSub">برای اطمینان از اینکه ببینید پیام ارسالی شما به کجا هدایت می شود این گزینه را فعال کنید</string>
+    </resources>

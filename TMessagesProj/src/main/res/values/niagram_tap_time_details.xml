@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramTapTimeDetails">Tap time for message details</string>
+    <string name="NiagramTapTimeDetailsInfo">Tap the visible timestamp on a regular message to open its details.</string>
+</resources>

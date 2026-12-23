@@ -1,0 +1,18 @@
+<resources><string name="BiftorGhostMod">Ghost Mode</string>
+    <string name="BiftorGhostModSub">"A user doesn't know that you read the message until you reply. In this mode, read messages may appear again as unread after a while.
+Enable: long press on header in chat list."</string>
+    <string name="BiftorGhostModDisabled">Hidden read is disabled</string>
+    <string name="BiftorGhostModIsEnable">Hidden read is enabled</string>
+    <string name="BiftorGhostModHeaderLongClick">Toggle by long press on header</string>
+    <string name="BiftorGhostModHeaderLongClickSub">Quick Hidden Read switching by tap and hold on title in chat list.</string>
+    <string name="BiftorGhostModHideStatus">Hide online status</string>
+    <string name="BiftorGhostModHideStatusSub">"Keep offline while hidden read is enabled.
+Note: when you send a message (even to Saved Messages), your status is temporarily “online”!"</string>
+    <string name="BiftorGhostModIndicator">Show hidden read indicator</string>
+    <string name="BiftorGhostModHideTyping">Hide typing</string>
+    <string name="BiftorGhostModHideTypingSub">"Don't send status like typing, sending etc…"</string>
+    <string name="NiagramConfirmStoryFeed">Confirm before opening story feeds</string>
+    <string name="NiagramConfirmStoryFeedInfo">Ask when opening someone else’s stories from an avatar or the stories bar.</string>
+    <string name="NiagramOpenStoryFeedTitle">Open stories?</string>
+    <string name="NiagramOpenStoryFeedMessage">Story authors may see that you viewed their stories.</string>
+</resources>

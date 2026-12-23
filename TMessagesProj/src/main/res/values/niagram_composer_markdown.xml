@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramDisableComposerMarkdown">Disable automatic Markdown</string>
+    <string name="NiagramDisableComposerMarkdownInfo">Send typed Markdown markers as text and keep formatting added using the formatting menu.</string>
+    <string name="NiagramSendWithMarkdown">Send with Markdown</string>
+    <string name="NiagramSendWithoutMarkdown">Send without Markdown</string>
+</resources>

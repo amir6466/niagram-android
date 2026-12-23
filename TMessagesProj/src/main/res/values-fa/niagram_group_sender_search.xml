@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramGroupSenderSearch">پیام‌ها و رسانه‌های کاربر</string>
+    <string name="NiagramGroupSenderSearchHint">شناسهٔ عددی کاربر یا ‎@username</string>
+    <string name="NiagramGroupSenderSearchUnavailable">این نام کاربری پیدا نشد.</string>
+    <string name="NiagramGroupSenderIdUnavailable">این شناسه در دسترس نیست. نام کاربری را با ‎@ وارد کنید.</string>
+</resources>

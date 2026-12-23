@@ -1,0 +1,13 @@
+<resources>
+    <string name="BiftorMessageDetails">جزئیات پیام</string>
+    <string name="BiftorMessageDetailsTitle">جزئیات پیام</string>
+    <string name="BiftorMessageDetailsText">پیام</string>
+    <string name="BiftorMessageDetailsId">ایدی پیام</string>
+    <string name="BiftorMessageDetailsTime">زمان پیام</string>
+    <string name="BiftorMessageDetailsEditTime">زمان ویرایش پیام</string>
+    <string name="BiftorMessageDetailsDocumentName">اسم فایل</string>
+    <string name="BiftorMessageDetailsReplyMessage">در پاسخ به</string>
+    <string name="BiftorMessageDetailsReplyCount">تعداد پاسخ ها</string>
+    <string name="BiftorMessageDetailsCommentCount">تعداد کامنت ها</string>
+    <string name="BiftorMessageDetailsViewsCount">تعداد ویو ها</string>
+</resources>

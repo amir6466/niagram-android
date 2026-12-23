@@ -1,0 +1,4 @@
+<resources><string name="BiftorShowFolderNameInHeader">نمایش نام پوشه در سربرگ</string>
+    <string name="HideTabsCounters">عدم نمایش شمارشگر تب ها</string>
+    <string name="BiftorDisableChangeTabSwipe">غیر فعال کردن تغییر تب ها با سویپ</string>
+    </resources>

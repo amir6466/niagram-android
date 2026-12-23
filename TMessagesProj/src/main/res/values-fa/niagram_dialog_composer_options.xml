@@ -1,0 +1,6 @@
+<resources><string name="TabsUnreadTextSize">تنظیم سایز نوشته تعداد پیام های تب ها</string>
+    <string name="BiftorChangeToSaveMsg">تغییر دادن دکمه شناور</string>
+    <string name="BiftorChangeToSaveMsgSub">تغییر حالت دکمه شناور به باز کردن پیام های ذخیره شده</string>
+    <string name="BiftorHideWriteAsChannel">مخفی کردن دکمه نوشتن از کانال</string>
+    <string name="BiftorHideWriteAsChannelSub">مخفی کردن دکمه نوشتن از کانال در قسمت نوشتن پیام در چت ها</string>
+    </resources>

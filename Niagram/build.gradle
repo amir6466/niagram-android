@@ -1,0 +1,72 @@
+apply plugin: 'com.android.application'
+apply plugin: 'org.telegram.build-app-plugin'
+
+repositories {
+    // Application transitive resolution needs the same pinned plugin closure as the library.
+    exclusiveContent {
+        forRepository { maven { name 'NiagramXfPinned'; url uri(rootProject.file('niagram-xf-maven')); metadataSources { mavenPom(); artifact(); ignoreGradleMetadataRedirection() } } }
+        filter {
+            includeVersion 'org.maplibre.gl', 'android-sdk-opengl', '13.1.0'
+            includeVersion 'org.maplibre.gl', 'android-sdk-geojson', '6.0.1'
+            includeVersion 'org.maplibre.gl', 'android-sdk-turf', '6.0.1'
+            includeVersion 'org.maplibre.gl', 'maplibre-android-gestures', '0.0.4'
+            includeVersion 'com.jakewharton.timber', 'timber', '5.0.1'
+            includeVersion 'dnsjava', 'dnsjava', '3.6.4'
+            includeVersion 'org.slf4j', 'slf4j-api', '1.7.36'
+            includeVersion 'org.unifiedpush.android', 'connector', '3.3.2'
+            includeVersion 'com.linkedin.dexmaker', 'dexmaker', '2.28.3'
+            includeVersion 'com.jakewharton.android.repackaged', 'dalvik-dx', '9.0.0_r3'
+            includeVersion 'org.mvel', 'mvel2', '2.5.2.Final'
+            includeVersion 'com.squareup.okhttp3', 'okhttp-jvm', '5.3.2'
+            includeVersion 'com.squareup.okio', 'okio-jvm', '3.16.4'
+            includeVersion 'org.jetbrains.kotlin', 'kotlin-stdlib', '2.2.21'
+            includeVersion 'org.jetbrains', 'annotations', '13.0'
+            includeVersion 'org.sonatype.oss', 'oss-parent', '7'
+        }
+    }
+    mavenCentral()
+    google()
+}
+
+// Debug builds use the Android SDK debug key. Release builds are signed externally.
+android {
+    namespace 'org.niagram.classic'
+    compileSdk 36
+    ndkVersion "27.2.12479018"
+    buildToolsVersion '36.0.0'
+    defaultConfig {
+        applicationId 'org.niagram.messenger.classic'
+        minSdk 23
+        targetSdk 36
+        versionCode 75180
+        versionName '1.2-engineering'
+        multiDexEnabled true
+        ndk { abiFilters 'arm64-v8a' }
+    }
+    buildTypes {
+        debug {
+            debuggable true
+            minifyEnabled false
+            shrinkResources false
+        }
+        release {
+            debuggable false
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), '../TMessagesProj/proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+        coreLibraryDesugaringEnabled true
+    }
+    packagingOptions { jniLibs { useLegacyPackaging = true } }
+    androidResources { noCompress += 'pack' }
+    lint { disable 'MissingTranslation', 'ExtraTranslation' }
+}
+dependencies {
+    implementation project(':TMessagesProj')
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.5'
+    implementation files('../TMessagesProj/libs/libgsaverification-client.aar')
+}

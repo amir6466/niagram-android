@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramDoubleTapVideoSkip">زمان پرش ویدیو با دو ضربه</string>
+    <string name="NiagramVideoSkip5Seconds">۵ ثانیه</string>
+    <string name="NiagramVideoSkip10Seconds">۱۰ ثانیه</string>
+    <string name="NiagramVideoSkip15Seconds">۱۵ ثانیه</string>
+    <string name="NiagramVideoSkip30Seconds">۳۰ ثانیه</string>
+    <string name="NiagramKeepVideoMutedOnVolumeKey">بی‌صدا ماندن ویدیو با دکمهٔ صدا</string>
+    <string name="NiagramSkipNextTrackPreloadOnRepeat">پیش‌بارگیری نکردن آهنگ بعدی در حالت تکرار یکی</string>
+</resources>

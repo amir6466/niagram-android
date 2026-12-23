@@ -1,0 +1,15 @@
+<resources>
+    <string name="NiagramRestrictedTitle">Secondary unlock</string>
+    <string name="NiagramRestrictedConfirmPrimary">Confirm your primary passcode</string>
+    <string name="NiagramRestrictedPrimaryInfo">Use the app’s primary passcode to change which chats are visible with the secondary passcode.</string>
+    <string name="NiagramRestrictedInfo">The primary passcode opens the full app. The secondary passcode shows only the chats and Saved Messages you choose for this account. It does not log out or delete any account.</string>
+    <string name="NiagramRestrictedCredential">Secondary passcode</string>
+    <string name="NiagramRestrictedRepeatCredential">Confirm secondary passcode</string>
+    <string name="NiagramRestrictedEnable">Enable secondary unlock</string>
+    <string name="NiagramRestrictedScope">Chosen chats / Saved Messages</string>
+    <string name="NiagramRestrictedChooseChats">Choose chats</string>
+    <string name="NiagramRestrictedChooseSaved">Choose Saved Messages</string>
+    <string name="NiagramRestrictedMedia">Media message</string>
+    <string name="NiagramRestrictedError">The settings could not be saved. Confirm the primary passcode again and use a different secondary passcode.</string>
+    <string name="NiagramRestrictedUnavailable">This feature is currently unavailable.</string>
+</resources>

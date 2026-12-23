@@ -1,0 +1,8 @@
+<resources><string name="BiftorReactionsPosition">موقعیت واکنش ها</string>
+    <string name="BiftorReactionsPositionSub">محل قرار گیری واکنش ها در منوی پیام ها</string>
+    <string name="BiftorReactionsPositionTop">بالا</string>
+    <string name="BiftorReactionsPositionBottom">پایین</string>
+    <string name="BiftorReactionsPositionHide">مخفی کردن</string>
+    <string name="BiftorShowViewCount">نمایش تعداد بازدید پست های کانال</string>
+    <string name="BiftorShowViewCountSub">نمایش تعداد ویو پست ها کانال خودتون بجای نمایش تیک.</string>
+    </resources>

@@ -1,0 +1,5 @@
+<resources><string name="BiftorConfirmToSendSticker">Stickers</string>
+    <string name="BiftorConfirmToSendGIF">GIF</string>
+    <string name="BiftorSendGif">Send GIF</string>
+    <string name="BiftorVibrationSwipeReply">Swipe vibration</string>
+    </resources>

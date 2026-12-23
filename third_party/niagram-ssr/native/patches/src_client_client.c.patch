@@ -1,0 +1,291 @@
+--- a/src/client/client.c
++++ b/src/client/client.c
+@@ -1,3 +1,4 @@
++#include "niagram_ssr_core.h"
+ #include "base64.h"
+ #include "common.h"
+ #include <c_stl_lib.h>
+@@ -77,6 +78,8 @@
+     struct buffer_t* first_client_pkg;
+     bool round_trip_saving_shortcut;
+     struct s5_ctx* parser; /* The SOCKS protocol parser. */
++    struct buffer_t *socks_pending;
++    unsigned int socks_phase;
+     enum tunnel_stage stage;
+     void (*original_tunnel_shutdown)(struct tunnel_ctx* tunnel); /* ptr holder */
+     char* sec_websocket_key;
+@@ -173,6 +176,7 @@
+     cstl_set_container_add(ctx->env->tunnel_set, tunnel);
+ 
+     ctx->parser = s5_ctx_create();
++    ctx->socks_pending=buffer_create(32768);
+     ctx->cipher = NULL;
+     ctx->stage = tunnel_stage_handshake;
+     ctx->target_address_pkg = buffer_create(SSR_BUFF_SIZE);
+@@ -316,11 +320,7 @@
+     case tunnel_stage_handshake_replied:
+         ASSERT(incoming->wrstate == socket_state_done);
+         incoming->wrstate = socket_state_stop;
+-        if (ctx->round_trip_saving_shortcut) {
+-            do_socks5_reply_success(tunnel);
+-        } else {
+-            do_wait_client_app_s5_request(tunnel);
+-        }
++        do_wait_client_app_s5_request(tunnel);
+         break;
+     case tunnel_stage_s5_request_from_client_app:
+         ASSERT(incoming->rdstate == socket_state_done);
+@@ -422,11 +422,7 @@
+     case tunnel_stage_handshake_replied:
+         ASSERT(incoming->wrstate == socket_state_done);
+         incoming->wrstate = socket_state_stop;
+-        if (ctx->round_trip_saving_shortcut) {
+-            do_socks5_reply_success(tunnel);
+-        } else {
+-            do_wait_client_app_s5_request(tunnel);
+-        }
++        do_wait_client_app_s5_request(tunnel);
+         break;
+     case tunnel_stage_s5_request_from_client_app:
+         ASSERT(incoming->rdstate == socket_state_done);
+@@ -476,204 +472,7 @@
+     }
+ }
+ 
+-static void do_s5_handshake(struct tunnel_ctx* tunnel) {
+-    enum s5_auth_method methods;
+-    struct socket_ctx* incoming = tunnel->incoming;
+-    struct client_ctx* ctx = (struct client_ctx*)tunnel->data;
+-    struct s5_ctx* parser = ctx->parser;
+-    uint8_t* data;
+-    size_t size;
+-    enum s5_result result;
+-
+-    ASSERT(incoming->rdstate == socket_state_stop);
+-    ASSERT(incoming->wrstate == socket_state_stop);
+-
+-    if (incoming->result < 0) {
+-        char buff[256] = { 0 };
+-        pr_err("read error: %s", uv_strerror_r((int)incoming->result, buff, sizeof(buff)));
+-        tunnel->tunnel_shutdown(tunnel);
+-        return;
+-    }
+-
+-    data = (uint8_t*)incoming->buf->base;
+-    size = (size_t)incoming->result;
+-    result = s5_parse(parser, &data, &size);
+-    if (result == s5_result_need_more) {
+-        /* Need more data. but we do NOT handle this situation */
+-        tunnel->tunnel_shutdown(tunnel);
+-        return;
+-    }
+-
+-    if (result != s5_result_auth_select) {
+-        pr_err("handshake error: %s", str_s5_result(result));
+-        tunnel->tunnel_shutdown(tunnel);
+-        return;
+-    }
+-
+-    methods = s5_get_auth_methods(parser);
+-    if ((methods & s5_auth_none) && can_auth_none(tunnel)) {
+-        s5_select_auth(parser, s5_auth_none);
+-
+-        if (size > 0) {
+-            /* A round-trip saving shortcut here if the requested auth method is s5_auth_none */
+-
+-            socks5_address_parse(data + 3, size - 3, tunnel->desired_addr, NULL);
+-
+-            result = s5_parse(parser, &data, &size);
+-            if (result == s5_result_need_more) {
+-                pr_err("%s", "junk in handshake");
+-                tunnel->tunnel_shutdown(tunnel);
+-                return;
+-            }
+-            if (result != s5_result_exec_cmd) {
+-                pr_err("request error: %s", str_s5_result(result));
+-                tunnel->tunnel_shutdown(tunnel);
+-                return;
+-            }
+-
+-            if (s5_get_cmd(parser) != s5_cmd_tcp_connect) {
+-                pr_err("%s", "connect command only, not support bind / udp_assoc.");
+-                tunnel->tunnel_shutdown(tunnel);
+-                return;
+-            }
+-            if (tunnel->desired_addr->addr.ipv4.s_addr == 0 &&
+-                tunnel->desired_addr->addr_type == SOCKS5_ADDRTYPE_IPV4) {
+-                pr_err("%s", "zero target address, dropped.");
+-                tunnel->tunnel_shutdown(tunnel);
+-                return;
+-            }
+-            if (size > 0) {
+-                buffer_store(ctx->first_client_pkg, data, size);
+-            }
+-            ctx->round_trip_saving_shortcut = true;
+-            pr_info("%s", "socks5 handshake round-trip saving shortcut");
+-        } else {
+-            pr_info("%s", "socks5 handshake normal style called");
+-        }
+-
+-        tunnel_socket_ctx_write(tunnel, incoming, "\5\0", 2); /* No auth required. */
+-        ctx->stage = tunnel_stage_handshake_replied;
+-        return;
+-    }
+-
+-    if ((methods & s5_auth_passwd) && can_auth_passwd(tunnel)) {
+-        tunnel->tunnel_shutdown(tunnel);
+-        return;
+-    }
+-
+-    tunnel_socket_ctx_write(tunnel, incoming, "\5\377", 2); /* No acceptable auth. */
+-    ctx->stage = tunnel_stage_kill;
+-}
+-
+-static void do_wait_client_app_s5_request(struct tunnel_ctx* tunnel) {
+-    struct client_ctx* ctx = (struct client_ctx*)tunnel->data;
+-    struct socket_ctx* incoming = tunnel->incoming;
+-
+-    ASSERT(incoming->rdstate == socket_state_stop);
+-    ASSERT(incoming->wrstate == socket_state_stop);
+-
+-    if (incoming->result < 0) {
+-        char buff[256] = { 0 };
+-        pr_err("write error: %s", uv_strerror_r((int)incoming->result, buff, sizeof(buff)));
+-        tunnel->tunnel_shutdown(tunnel);
+-        return;
+-    }
+-
+-    socket_ctx_read(incoming, true);
+-    ctx->stage = tunnel_stage_s5_request_from_client_app;
+-}
+-
+-static void do_parse_s5_request_from_client_app(struct tunnel_ctx* tunnel) {
+-    struct socket_ctx* incoming = tunnel->incoming;
+-    struct socket_ctx* outgoing = tunnel->outgoing;
+-    struct client_ctx* ctx = (struct client_ctx*)tunnel->data;
+-    struct s5_ctx* parser = ctx->parser;
+-    uint8_t* data;
+-    size_t size;
+-    enum s5_result result;
+-    struct server_env_t* env = ctx->env;
+-    struct server_config* config = env->config;
+-
+-    ASSERT(incoming->rdstate == socket_state_stop);
+-    ASSERT(incoming->wrstate == socket_state_stop);
+-    ASSERT(outgoing->rdstate == socket_state_stop);
+-    ASSERT(outgoing->wrstate == socket_state_stop);
+-
+-    if (incoming->result < 0) {
+-        char buff[256] = { 0 };
+-        pr_err("read error: %s", uv_strerror_r((int)incoming->result, buff, sizeof(buff)));
+-        tunnel->tunnel_shutdown(tunnel);
+-        return;
+-    }
+-
+-    data = (uint8_t*)incoming->buf->base;
+-    size = (size_t)incoming->result;
+-
+-    socks5_address_parse(data + 3, size - 3, tunnel->desired_addr, NULL);
+-
+-    result = s5_parse(parser, &data, &size);
+-    if (result == s5_result_need_more) {
+-        pr_err("%s", "More data is needed, but we are not going to continue.");
+-        tunnel->tunnel_shutdown(tunnel);
+-        return;
+-    }
+-
+-    if (size != 0) {
+-        const char *info = "Not supported yet";
+-        if (buffer_get_length(ctx->first_client_pkg)) {
+-            info = "Weird incoming data";
+-        }
+-        pr_err("junk in request, size = %u, reason = \"%s\"", (unsigned)size, info);
+-        tunnel->tunnel_shutdown(tunnel);
+-        return;
+-    }
+-
+-    if (result != s5_result_exec_cmd) {
+-        pr_err("request error: %s", str_s5_result(result));
+-        tunnel->tunnel_shutdown(tunnel);
+-        return;
+-    }
+-
+-    switch (s5_get_cmd(parser)) {
+-    case s5_cmd_tcp_bind:
+-        /* Not supported but relatively straightforward to implement. */
+-        pr_warn("BIND requests are not supported.");
+-        tunnel->tunnel_shutdown(tunnel);
+-        break;
+-    case s5_cmd_udp_assoc: {
+-        // UDP ASSOCIATE requests
+-        size_t len = 0;
+-        uint8_t* buf;
+-
+-        union sockaddr_universal sockname;
+-        int namelen = sizeof(sockname);
+-        char* addr;
+-        uint16_t port = 0;
+-
+-        VERIFY(0 == uv_tcp_getsockname(&incoming->handle.tcp, (struct sockaddr*)&sockname, &namelen));
+-
+-        addr = universal_address_to_string(&sockname, &malloc, false);
+-        port = universal_address_get_port(&sockname);
+-
+-        buf = s5_build_udp_assoc_package(config->udp, addr, port, &malloc, &len);
+-        free(addr);
+-        tunnel_socket_ctx_write(tunnel, incoming, buf, len);
+-        free(buf);
+-        ctx->stage = tunnel_stage_s5_udp_accoc;
+-    } break;
+-    case s5_cmd_tcp_connect:
+-        if (tunnel->desired_addr->addr.ipv4.s_addr == 0 && tunnel->desired_addr->addr_type == SOCKS5_ADDRTYPE_IPV4) {
+-            pr_err("%s", "zero target address, dropped.");
+-            tunnel->tunnel_shutdown(tunnel);
+-            return;
+-        }
+-        do_socks5_reply_success(tunnel);
+-        break;
+-    default:
+-        UNREACHABLE();
+-        break;
+-    }
+-}
++#include "niagram_ssr_socks_flow.inc"
+ 
+ static void _do_protect_socket(struct tunnel_ctx* tunnel, uv_os_sock_t fd) {
+ #if ANDROID
+@@ -758,8 +557,8 @@
+     else {
+         union sockaddr_universal remote_addr = { { 0 } };
+         if (universal_address_from_string_no_dns(config->remote_host, config->remote_port, &remote_addr) != 0) {
++            ctx->stage = tunnel_stage_resolve_ssr_server_host_done;
+             socket_ctx_getaddrinfo(outgoing, config->remote_host, config->remote_port);
+-            ctx->stage = tunnel_stage_resolve_ssr_server_host_done;
+             return;
+         }
+ 
+@@ -956,6 +755,7 @@
+     size_t size = 0;
+ 
+     buf = s5_connect_response_package(ctx->parser, &malloc, &size);
++    if(!buf||size!=10){free(buf);tunnel->tunnel_shutdown(tunnel);return;}
+ 
+     ASSERT(incoming->rdstate == socket_state_stop);
+     ASSERT(incoming->wrstate == socket_state_stop);
+@@ -1107,6 +907,7 @@
+     buffer_release(ctx->target_address_pkg);
+     buffer_release(ctx->first_client_pkg);
+     s5_ctx_release(ctx->parser);
++    buffer_release(ctx->socks_pending);
+     object_safe_free((void**)&ctx->sec_websocket_key);
+     buffer_release(ctx->server_delivery_cache);
+     buffer_release(ctx->local_write_cache);
+@@ -1515,7 +1316,7 @@
+ 
+ static bool can_auth_none(const struct tunnel_ctx* cx) {
+     (void)cx;
+-    return true;
++    return false;
+ }
+ 
+ static bool can_auth_passwd(const struct tunnel_ctx* cx) {

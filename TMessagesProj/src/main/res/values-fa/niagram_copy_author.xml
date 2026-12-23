@@ -1,0 +1,9 @@
+<resources><string name="BiftorCopyMsgOwnerName">نقل و قول در هنگام کپی</string>
+    <string name="BiftorCopyMsgWithOwnerName">با اسم فرستنده</string>
+    <string name="BiftorCopyMsgWithOutOwnerName">بدون اسم فرستنده</string>
+    <string name="BiftorCopyMsgAlwaysAsk">همیشه بپرس</string>
+    <string name="BiftorCopyMsgTitle">کپی کردن پیام</string>
+    <string name="BiftorCopyMsgAsk">کپی کردن با نام فرستنده؟</string>
+    <string name="BiftorCopyMsgWith">بله</string>
+    <string name="BiftorCopyOnlyText">فقط پیام</string>
+    </resources>

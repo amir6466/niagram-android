@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramReactionsBulk">Quick reaction to history</string>
+    <string name="NiagramReactionsMine">Posts I reacted to in this chat</string>
+    <string name="NiagramReactionsHelp">Uses your configured quick reaction and personal Send As identity. Reads each message first; keeps existing choices and skips full slots. Stop does not undo completed changes. Telegram limits and other-device changes can stop the run. No paid reactions.</string>
+    <string name="NiagramReactionsMineHelp">Scans only this readable chat/topic after you start. Shows your non-paid chosen reactions verified during this scan, with time and ID bounds. This is not a complete global history. Older continues the scan in pages of up to 100 matches.</string>
+    <string name="NiagramReactionsOrigin">Account: %1$s\nChat: %2$s\nTopic ID: %3$d</string>
+    <string name="NiagramReactionsQuick">Configured quick reaction: %1$s</string>
+    <string name="NiagramReactionsEntire">Entire readable history (anchored when started)</string>
+    <string name="NiagramReactionsRange">Message ID range in this chat</string>
+    <string name="NiagramReactionsFrom">First message ID (inclusive)</string>
+    <string name="NiagramReactionsTo">Last message ID (inclusive)</string>
+    <string name="NiagramReactionsScan">Scan this chat</string>
+    <string name="NiagramReactionsStart">Start</string>
+    <string name="NiagramReactionsStop">Stop</string>
+    <string name="NiagramReactionsOlder">Older matches</string>
+    <string name="NiagramReactionsReady">Ready. Nothing starts automatically.</string>
+    <string name="NiagramReactionsUnavailable">Quick reaction unavailable, not allowed, or personal Send As not active. Check native chat settings. No identity or Premium settings were changed.</string>
+    <string name="NiagramReactionsBadRange">Enter positive message IDs, with the first ID no greater than the last.</string>
+    <string name="NiagramReactionsConfirm">Chat: %1$s\nQuick reaction: %2$s\nScope: %3$s\n\nSend this reaction sequentially to eligible messages? Existing choices stay. Completed changes remain after Stop. Unknown submissions may have reached Telegram. Concurrent changes from other devices cannot be atomically protected.</string>
+    <string name="NiagramReactionsRunning">Running — keep this screen open</string>
+    <string name="NiagramReactionsDone">Reached the end of this scan. This is not a global history guarantee.</string>
+    <string name="NiagramReactionsPage">Verified matches for this page. Continue explicitly with Older.</string>
+    <string name="NiagramReactionsStopped">Stopped. Completed changes remain.</string>
+    <string name="NiagramReactionsProgress">Read: %1$d · Added and verified: %2$d · Already chosen: %3$d\nSkipped: %4$d · Unknown submissions: %5$d\nScanned message IDs: %6$d … %7$d</string>
+    <string name="NiagramReactionsRow">#%1$d · %2$s\nMessage date: %3$s · Verified: %4$s</string>
+    <string name="NiagramReactionsFlood">Telegram requested a wait. Stopped without automatic retry.</string>
+    <string name="NiagramReactionsCancelled">Cancelled. Pending work was retired; already submitted requests may still complete.</string>
+    <string name="NiagramReactionsStale">Account, lock, chat, permission, or quick reaction changed. Start a fresh run from the chat after checking it.</string>
+    <string name="NiagramReactionsError">Stopped on an error, incomplete state, or concurrent change. No automatic retry. Check the native chat before starting again.</string>
+</resources>

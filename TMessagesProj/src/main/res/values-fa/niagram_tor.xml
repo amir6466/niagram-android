@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramTor">اتصال Tor</string>
+    <string name="NiagramTorEnable">استفاده از Tor برای نیاگرام</string>
+    <string name="NiagramTorStatus">وضعیت</string>
+    <string name="NiagramTorOff">خاموش</string>
+    <string name="NiagramTorStarting">در حال اتصال به Tor…</string>
+    <string name="NiagramTorConnected">متصل به Tor</string>
+    <string name="NiagramTorStopping">در حال توقف Tor…</string>
+    <string name="NiagramTorInterrupted">اتصال Tor قطع شده؛ پیام‌ها در انتظار می‌مانند</string>
+    <string name="NiagramTorStop">توقف Tor</string>
+    <string name="NiagramTorRetry">تلاش دوباره برای اتصال Tor</string>
+    <string name="NiagramTorStopRestore">توقف و بازگرداندن اتصال قبلی</string>
+    <string name="NiagramTorInfo">Tor روی اتصال پروکسی همهٔ حساب‌های نیاگرام اعمال می‌شود. با توقف، اتصال قبلی بازمی‌گردد. اگر Tor قطع شود، پیام‌ها تا تلاش دوباره یا توقف در انتظار می‌مانند.</string>
+    <string name="NiagramTorRequiresAndroid7">Tor به اندروید ۷ یا بالاتر نیاز دارد.</string>
+    <string name="NiagramTorRestoreFailed">اتصال قبلی بازگردانده نشد؛ دوباره توقف را بزنید</string>
+    <string name="NiagramTorDrawerLabel">استفاده از تور</string>
+    <string name="NiagramTorReplaceDrawer">جایگزینی پروکسی با تور در منوی کناری</string>
+    <string name="NiagramTorReplaceDrawerInfo">برای شروع یا توقف تور بزنید. برای باز کردن تنظیمات تور نگه دارید.</string>
+    <string name="NiagramTorDirect">مستقیم</string>
+    <string name="NiagramTorConnectionMethod">روش اتصال</string>
+    <string name="NiagramTorBlockedByVpn">وقتی وی‌پی‌ان فعال است، تور خاموش است</string>
+</resources>

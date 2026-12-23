@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="NiagramRepeatMessage">Repeat message</string>
+  <string name="NiagramRepeatText">Message text</string>
+  <string name="NiagramRepeatCount">Number of messages</string>
+  <string name="NiagramRepeatDelay">Delay between messages (seconds)</string>
+  <string name="NiagramRepeatHelp">Repeat this text in the current conversation. Stop cancels remaining repetitions. Accepted messages stay in the conversation.</string>
+  <string name="NiagramRepeatStart">Start</string>
+  <string name="NiagramRepeatStop">Stop</string>
+  <string name="NiagramRepeatProgress">%1$d of %2$d messages accepted</string>
+  <string name="NiagramRepeatInvalid">Enter text, 1–10,000 messages, and a delay of 1–86,400 seconds. Keep the text within one normal message.</string>
+  <string name="NiagramRepeatUnavailable">Text repetition is unavailable in the current sending state.</string>
+  <string name="NiagramRepeatStopped">Repetition stopped because the sending state changed or a message failed.</string>
+</resources>

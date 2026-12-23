@@ -1,0 +1,20 @@
+{
+  "commit": "80686f477c280c6fc76f2413fa7d80360bcf280a",
+  "archive": "maplibre-native-android-v13.1.0-80686f477c28.zip",
+  "files": 26838,
+  "license_members": [
+    "maplibre-native-80686f477c280c6fc76f2413fa7d80360bcf280a/.gitmodules",
+    "maplibre-native-80686f477c280c6fc76f2413fa7d80360bcf280a/LICENSE.md",
+    "maplibre-native-80686f477c280c6fc76f2413fa7d80360bcf280a/platform/android/LICENSE.md",
+    "maplibre-native-80686f477c280c6fc76f2413fa7d80360bcf280a/platform/android/scripts/LICENSE.md",
+    "maplibre-native-80686f477c280c6fc76f2413fa7d80360bcf280a/platform/ios/LICENSE.md",
+    "maplibre-native-80686f477c280c6fc76f2413fa7d80360bcf280a/platform/ios/vendor/SMCalloutView/LICENSE",
+    "maplibre-native-80686f477c280c6fc76f2413fa7d80360bcf280a/vendor/csscolorparser/LICENSE",
+    "maplibre-native-80686f477c280c6fc76f2413fa7d80360bcf280a/vendor/icu/LICENSE",
+    "maplibre-native-80686f477c280c6fc76f2413fa7d80360bcf280a/vendor/maplibre-native-base/LICENSE",
+    "maplibre-native-80686f477c280c6fc76f2413fa7d80360bcf280a/vendor/nunicode/LICENSE",
+    "maplibre-native-80686f477c280c6fc76f2413fa7d80360bcf280a/vendor/tracy/LICENSE"
+  ],
+  "contains_submodule_build_closure": false,
+  "native_vendored_submodules": "PublicsourcearchivehasGit-submodule references; applicationbuildconsumespublisherAAR, notnativeSDKrebuild. See .gitmodules snapshot. Do notclaimnativeSDKreproduciblebuild."
+}

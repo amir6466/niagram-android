@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramContactTools">Contact tools</string>
+    <string name="NiagramContactPhoneLookup">Find by phone number</string>
+    <string name="NiagramContactIdLookup">Find by ID or username</string>
+    <string name="NiagramContactPhoneHelp">Enter a single phone number in international format. Telegram shows a profile only when it is visible to this account.</string>
+    <string name="NiagramContactIdHelp">Enter a public @username or a numeric user ID already known to this account.</string>
+    <string name="NiagramContactIdHint">@username or numeric user ID</string>
+    <string name="NiagramContactInvalidPhone">Start the number with + and the country code.</string>
+    <string name="NiagramContactInvalidId">Enter a valid public username or numeric user ID.</string>
+    <string name="NiagramContactNoVisibleResult">Telegram did not return a visible profile.</string>
+    <string name="NiagramContactNoKnownId">This account has no visible local profile for this ID.</string>
+    <string name="NiagramContactLookupFailed">The lookup could not be completed. Try again when connected.</string>
+    <string name="NiagramContactChanges">Contact changes</string>
+    <string name="NiagramContactChangesHelp">Compare visible names and public usernames when you open this screen. Up to 50 changes are kept on this device for this account.</string>
+    <string name="NiagramContactChangesStart">Track changes</string>
+    <string name="NiagramContactChangesStop">Stop tracking and clear history</string>
+    <string name="NiagramContactChangesEmpty">No contact changes recorded yet.</string>
+    <string name="NiagramContactChangesEntry">Previous %1$s\nNew %2$s</string>
+</resources>

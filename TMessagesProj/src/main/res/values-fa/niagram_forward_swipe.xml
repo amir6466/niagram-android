@@ -1,0 +1,4 @@
+<resources><string name="EnableSwipeRightForward">کشیدن به راست برای هدایت کردن</string>
+    <string name="BiftorKeepSelectionAfterForward">نگه نداشتن انتخاب شده ها</string>
+    <string name="BiftorKeepSelectionAfterForwardSub">پیام های انتخاب شده را بعد از هدایت غیرفعال نکن برای انجام کارهای آینده</string>
+    </resources>

@@ -1,0 +1,6 @@
+Niagram Shadowsocks transport
+ShadowsocksR-Live/shadowsocksr-native commit 17677abc3c3c0992244b732c7b62397022dbbe79
+Upstream: https://github.com/ShadowsocksR-Live/shadowsocksr-native
+Uses the corresponding pinned mbedTLS, libsodium, libuv, json-c and other dependency sources.
+Cryptography is upstream; local integration adds an authenticated loopback listener and owned lifecycle.
+Source and Android build recipe are in third_party/niagram-ssr. The local mbedTLS sample data omits private test keys.

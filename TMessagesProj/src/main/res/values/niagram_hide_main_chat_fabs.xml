@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramHideMainChatFabs">Hide Chat List Floating Buttons</string>
+    <string name="NiagramHideMainChatFabsInfo">Hide the New Message and story camera buttons on the main chat list.</string>
+</resources>

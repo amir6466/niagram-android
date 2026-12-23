@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramMutualContacts">Mutual contacts</string>
+    <string name="NiagramMutualContactsInfoTitle">About mutual contacts</string>
+    <string name="NiagramMutualContactConfirmed">Mutual contact confirmed by Telegram</string>
+    <string name="NiagramMutualContactUnknown">Mutual contact status unknown</string>
+    <string name="NiagramMutualContactsEmpty">No mutual contacts confirmed in the available contact information.</string>
+    <string name="NiagramMutualContactsInfo">This list uses Telegram’s mutual-contact flag for contacts already available in this account. ↔ means Telegram confirms a mutual contact. ? means complete information is unavailable. An absent badge does not prove someone has not saved your number. No phone numbers are probed or imported by this filter. Return to Contacts to view everyone.</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramConfirmInlineLinks">تأیید پیش از باز کردن پیوند دکمهٔ بات</string>
+    <string name="NiagramConfirmInlineLinksInfo">پیش از باز کردن پیوند دکمهٔ پیام بات، از جمله پیوندهای تلگرام، تأیید بگیر.</string>
+</resources>

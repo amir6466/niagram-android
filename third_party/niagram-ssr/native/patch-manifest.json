@@ -1,0 +1,54 @@
+{
+  "status": "Source patches prepared; no native compile/run. Immutable upstream originals untouched.",
+  "root_commit": "17677abc3c3c0992244b732c7b62397022dbbe79",
+  "files": [
+    {
+      "path": "src/client/s5.c",
+      "original_sha256": "d343e7f1eadfde42eab818aee25b9342776aee8d5e4ddc77f3e15802358dadb5",
+      "modified_sha256": "0fede564b7e23a9e9ca4fde7416003595db6ac16b18340df1572dabc5691a3c6",
+      "patch_sha256": "b04c4cd4c211f35b96381d13a9493d094a2540a6dc21a58e8759dfb51e8596e0"
+    },
+    {
+      "path": "src/client/s5.h",
+      "original_sha256": "3c30d32203b9102a5b340b552eebb3fba45fa7b01eabfd84d174e0a6afcc1697",
+      "modified_sha256": "a7ac9763632a03a55906a289aa40bb21d6ed85d131b1937c5e96dc28cb6479a1",
+      "patch_sha256": "fdd21f38bbb0846908432bce90099cfad5e28fc3fd0b39010e81dc0044ea983d"
+    },
+    {
+      "path": "src/client/client.c",
+      "original_sha256": "d8ea9896d7499a81026b3544438cc467f21b1d2bdf62e9e50473f9628efa46d2",
+      "modified_sha256": "2b1efb8cecb9f31fce9bff483fc65b2f4502ac1c9dadf504b15de37402644bcb",
+      "patch_sha256": "11b6ef65867ced095c738da8325e1cf1d5cd30a878b7acc486d88b9524550db8"
+    },
+    {
+      "path": "src/obfs/http_simple.c",
+      "original_sha256": "c826ea59c92392b3a1e3ce91b5196f5ca202523b1aa23c6ab4bac3738c42fa1d",
+      "modified_sha256": "c004c149248254d4d1dd6118cdbfd33eae13931668e4402b64918086fde79deb",
+      "patch_sha256": "d064e41c554b3c40a0dd74b3cdab0b8c03968177f66dc3be5a69969efd8f30a4"
+    },
+    {
+      "path": "src/ssrutils.h",
+      "original_sha256": "544eabeabeaf39b1df8de3faffe0c5eda96a3d03dca5b766a882eaa618931f40",
+      "modified_sha256": "4eb3a2f3510a372b1f8ea1fdf3ec2d5de436dba25cf17089e6ec6005794cd65b",
+      "patch_sha256": "00faabdbaef6c41e1e333fd3c183c880cfc84c663a74227dbbbdb98637dba5f4"
+    },
+    {
+      "path": "src/obfs/auth_chain.c",
+      "original_sha256": "d33098953f8d7f52cc212a9af3266773237dd6cdef027dde35f437a9ffdae2f8",
+      "modified_sha256": "5ddf38d6446333d1109c448144e7973753f13ee3b7c4b387509efb27c998d251",
+      "patch_sha256": "e83da94c523bf8fbd90a4923a750f10bf0f18a8932e80cf490f92625b69e2011"
+    },
+    {
+      "path": "src/tunnel.c",
+      "original_sha256": "187cb60760ce2c6fad6a8697a2938c62567e94210c7e5f337633fb5de3831c1f",
+      "modified_sha256": "c72fd4cfeb791bd0289b04dcf165a66ebeb8037bfdb512e505235538b14b3475",
+      "patch_sha256": "464737be335e409f83ff65de61aeeb69653730da3e13e0d0073640b490da1c18"
+    }
+  ],
+  "notes": [
+    "Port high byte is retained across reads; no stack-local two-byte accumulator.",
+    "Partial greeting/auth/request bytes survive; coalesced following frames wait until preceding reply completes.",
+    "Only ephemeral RFC1929 auth is negotiated; no no-auth local listener.",
+    "Only TCP CONNECT is accepted; UDP/SSRoTLS remain disabled."
+  ]
+}

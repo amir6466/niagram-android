@@ -1,0 +1,68 @@
+--- a/src/tunnel.c
++++ b/src/tunnel.c
+@@ -208,64 +208,7 @@
+     }
+ }
+ 
+-static void uv_socket_on_getaddrinfo_cb(uv_getaddrinfo_t* req, int status, struct addrinfo* ai) {
+-    struct socket_ctx* socket = CONTAINER_OF(req, struct socket_ctx, req.getaddrinfo);
+-    socket->result = status;
+-
+-    socket->on_getaddrinfo_pending = false;
+-
+-    socket_ctx_timer_stop(socket);
+-
+-    if (status == 0) {
+-        uint16_t port = socket->addr.addr4.sin_port;
+-#if 0
+-        bool found = false;
+-        struct addrinfo* iter;
+-        for (iter = ai; iter != NULL; iter = iter->ai_next) {
+-            if (iter->ai_family == AF_INET) {
+-                socket->addr.addr4 = *(const struct sockaddr_in*)iter->ai_addr;
+-                found = true;
+-                break;
+-            }
+-        }
+-        if (found == false) {
+-            for (iter = ai; iter != NULL; iter = iter->ai_next) {
+-                if (iter->ai_family == AF_INET6) {
+-                    socket->addr.addr6 = *(const struct sockaddr_in6*)iter->ai_addr;
+-                    found = true;
+-                    break;
+-                }
+-            }
+-        }
+-        ASSERT(found);
+-#else
+-        if (ai->ai_family == AF_INET) {
+-            socket->addr.addr4 = *(const struct sockaddr_in*)ai->ai_addr;
+-        } else if (ai->ai_family == AF_INET6) {
+-            socket->addr.addr6 = *(const struct sockaddr_in6*)ai->ai_addr;
+-        } else {
+-            UNREACHABLE();
+-        }
+-#endif
+-        socket->addr.addr4.sin_port = port;
+-    }
+-
+-    if (socket->on_getaddrinfo) {
+-        socket->on_getaddrinfo(socket, status, ai, socket->on_getaddrinfo_p);
+-    }
+-
+-    uv_freeaddrinfo(ai);
+-}
+-
+-void socket_ctx_getaddrinfo(struct socket_ctx* socket, const char* hostname, uint16_t port) {
+-    uv_loop_t* loop = socket->handle.tcp.loop;
+-
+-    socket->addr.addr4.sin_port = htons(port);
+-
+-    VERIFY(0 == uv_getaddrinfo(loop, &socket->req.getaddrinfo, uv_socket_on_getaddrinfo_cb, hostname, NULL, NULL));
+-    socket_ctx_timer_start(socket);
+-    socket->on_getaddrinfo_pending = true;
+-}
++#include "niagram_ssr_dns_flow.inc"
+ 
+ static void uv_socket_write_done_cb(uv_write_t* req, int status) {
+     struct socket_ctx* socket = CONTAINER_OF(req->handle, struct socket_ctx, handle.stream);

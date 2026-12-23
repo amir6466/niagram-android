@@ -1,0 +1,15 @@
+<resources>
+    <string name="NiagramRestrictedTitle">بازکردن با رمز دوم</string>
+    <string name="NiagramRestrictedConfirmPrimary">رمز اصلی برنامه را تأیید کنید</string>
+    <string name="NiagramRestrictedPrimaryInfo">برای تغییر گفتگوهای قابل نمایش با رمز دوم، رمز اصلی برنامه را وارد کنید.</string>
+    <string name="NiagramRestrictedInfo">رمز اصلی همهٔ برنامه را باز می‌کند. رمز دوم فقط گفتگوها و پیام‌های ذخیره‌شده‌ای را نشان می‌دهد که برای این حساب انتخاب می‌کنید. هیچ حسابی خارج یا حذف نمی‌شود.</string>
+    <string name="NiagramRestrictedCredential">رمز دوم</string>
+    <string name="NiagramRestrictedRepeatCredential">تأیید رمز دوم</string>
+    <string name="NiagramRestrictedEnable">فعال‌کردن بازشدن با رمز دوم</string>
+    <string name="NiagramRestrictedScope">گفتگوها / پیام‌های ذخیره‌شدهٔ انتخاب‌شده</string>
+    <string name="NiagramRestrictedChooseChats">انتخاب گفتگوها</string>
+    <string name="NiagramRestrictedChooseSaved">انتخاب پیام‌های ذخیره‌شده</string>
+    <string name="NiagramRestrictedMedia">پیام رسانه‌ای</string>
+    <string name="NiagramRestrictedError">تنظیمات ذخیره نشد. رمز اصلی را دوباره تأیید کنید و رمز دوم متفاوتی انتخاب کنید.</string>
+    <string name="NiagramRestrictedUnavailable">این قابلیت فعلاً در دسترس نیست.</string>
+</resources>

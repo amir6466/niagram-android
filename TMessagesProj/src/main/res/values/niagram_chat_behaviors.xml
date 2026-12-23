@@ -1,0 +1,7 @@
+<resources><string name="BiftorShowExactNumberOfMembers">Show exact counts</string>
+    <string name="BiftorShowExactNumberOfMembersSub">Show full member, subscriber, view, and marked message counts</string>
+    <string name="BiftorSyncChatTheme">Sync chat theme</string>
+    <string name="BiftorSyncChatThemeSub">Sync chat theme for both sides</string>
+    <string name="BiftorGoToNextChannel">Go to next channel</string>
+    <string name="BiftorGoToNextChannelSub">Go to next channel by swipe up</string>
+    </resources>

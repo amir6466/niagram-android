@@ -1,0 +1,11 @@
+Niagram Direct Tor uses the Guardian Project tor-android 0.4.9.14 ARM64
+runtime and the JTorCtl 0.4.5.7 Java library. The JNI Java service is based
+on Guardian Project tor-android commit 38ff08def31741a8211e3ed26af6cc1f92484e9c
+with Niagram integration changes.
+
+https://github.com/guardianproject/tor-android/tree/38ff08def31741a8211e3ed26af6cc1f92484e9c
+https://github.com/guardianproject/gpmaven/tree/master/info/guardianproject/tor-android/0.4.9.14
+https://archive.torproject.org/tor-package-archive/tor-0.4.9.14.tar.gz
+https://central.sonatype.com/artifact/info.guardianproject/jtorctl/0.4.5.7
+
+See tor-android-LICENSE.txt, tor-LICENSE.txt, and jtorctl-LICENSE.txt.

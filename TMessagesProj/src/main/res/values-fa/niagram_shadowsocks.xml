@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="NiagramShadowsocks">شدوساکس</string>
+    <string name="NiagramShadowsocksImport">واردکردن لینک شدوساکس</string>
+    <string name="NiagramShadowsocksProfile">پروفایل اتصال</string>
+    <string name="NiagramShadowsocksNoProfile">وارد نشده</string>
+    <string name="NiagramShadowsocksEnable">اتصال با شدوساکس</string>
+    <string name="NiagramShadowsocksStatus">وضعیت</string>
+    <string name="NiagramShadowsocksConnected">اتصال محلی آماده است</string>
+    <string name="NiagramShadowsocksStarting">در حال شروع</string>
+    <string name="NiagramShadowsocksStopping">در حال توقف</string>
+    <string name="NiagramShadowsocksFailed">اتصال متوقف شده است</string>
+    <string name="NiagramShadowsocksOff">خاموش</string>
+    <string name="NiagramShadowsocksStop">توقف</string>
+    <string name="NiagramShadowsocksStopOnClose">توقف پس از بستن نیاگرام از برنامه‌های اخیر</string>
+    <string name="NiagramShadowsocksRunAsService">اجرا به‌صورت سرویس پیش‌زمینه</string>
+    <string name="NiagramShadowsocksInfo">لینک اتصال ss:// خود را وارد کنید. با روشن‌کردن سرویس پیش‌زمینه، اعلان اتصال نمایش داده می‌شود و اتصال مستقل از صفحهٔ برنامه ادامه دارد. در حالت خاموش، اتصال به فرایند نیاگرام وابسته است؛ رفتن به خانه یا دوربین آن را قطع نمی‌کند، ولی اندروید ممکن است همراه فرایند برنامه آن را متوقف کند. گزینهٔ توقف هنگام بستن، جداگانه حذف از برنامه‌های اخیر را کنترل می‌کند.</string>
+    <string name="NiagramShadowsocksImportFirst">ابتدا یک لینک معتبر شدوساکس برای این حساب وارد کنید.</string>
+    <string name="NiagramShadowsocksInvalid">این لینک شدوساکس معتبر نیست.</string>
+    <string name="NiagramShadowsocksUnsupported">این روش رمزنگاری یا افزونه در موتور اتصال فعلی پشتیبانی نمی‌شود.</string>
+    <string name="NiagramShadowsocksStoreFailed">ذخیرهٔ رمزگذاری‌شدهٔ پروفایل اتصال انجام نشد.</string>
+    <string name="NiagramShadowsocksStopBeforeImport">پیش از واردکردن لینک دیگر، اتصال فعلی شدوساکس را متوقف کنید.</string>
+    <string name="NiagramShadowsocksOtherTransport">پیش از اتصال شدوساکس، تور را متوقف کنید.</string>
+    <string name="NiagramShadowsocksDelete">حذف اتصال ذخیره‌شده</string>
+    <string name="NiagramShadowsocksDeleteConfirm">اتصال شدوساکس ذخیره‌شدهٔ این حساب حذف شود؟</string>
+    <string name="NiagramShadowsocksBlockedByVpn">به‌دلیل تنظیم پروکسی، هنگام فعال‌بودن VPN غیرفعال است</string>
+</resources>

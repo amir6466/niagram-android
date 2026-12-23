@@ -1,0 +1,6 @@
+<resources><string name="TabsUnreadTextSize">Counter text size</string>
+    <string name="BiftorChangeToSaveMsg">Saved Messages on floating</string>
+    <string name="BiftorChangeToSaveMsgSub">Change New Chat (floating button in main screen) to open Saved Messages. To start a new chat, just type the name in search.</string>
+    <string name="BiftorHideWriteAsChannel">Hide write as channel</string>
+    <string name="BiftorHideWriteAsChannelSub">Hide write as channel selector button in text editor</string>
+    </resources>
